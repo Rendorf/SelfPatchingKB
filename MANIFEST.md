@@ -4,12 +4,12 @@ name: Self-Patching OKF Lite
 version: "3.2.0"
 framework_source_version: "1.1"
 format: markdown_and_source_artifacts
-entrypoint: runtime/ENTRYPOINT.md
-owner_memory: owner/
-package_directory: packages/installed/
-program_directory: program/
-resource_directory: resources/
-habit_directory: habits/
+entrypoint: 99-runtime/ENTRYPOINT.md
+owner_memory: 01-owner/
+package_directory: 08-packages/installed/
+program_directory: 12-program/
+resource_directory: 11-resources/
+habit_directory: 10-habits/
 ---
 
 # Manifest

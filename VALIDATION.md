@@ -13,7 +13,7 @@ None.
 
 ## Layer integrity
 
-- Canonical theory remains in `core/`, `domains/`, `system/`, and `inventory/`.
-- Uploaded program and resource content is integrated into `program/`, `resources/`, and `habits/`.
-- Original uploaded files are preserved in `source/uploads/`.
+- Canonical theory remains in `02-core/`, `03-domains/`, `04-system/`, and `05-inventory/`.
+- Uploaded program and resource content is integrated into `12-program/`, `11-resources/`, and `10-habits/`.
+- Original uploaded files are preserved in `09-source/uploads/`.
 - Operational content is identified as curated or draft rather than canonical.

@@ -19,14 +19,14 @@ A compact, AI-native knowledge repository for operating the Self-Patching Approa
 
 ## Start
 
-- Agent/Hermes: [`runtime/ENTRYPOINT.md`](runtime/ENTRYPOINT.md)
-- Human owner: [`owner/README.md`](owner/README.md)
+- Agent/Hermes: [`99-runtime/ENTRYPOINT.md`](99-runtime/ENTRYPOINT.md)
+- Human owner: [`01-owner/README.md`](01-owner/README.md)
 - Full index: [`INDEX.md`](INDEX.md)
-- Program: [`program/README.md`](program/README.md)
-- Resources: [`resources/README.md`](resources/README.md)
-- Habits: [`habits/README.md`](habits/README.md)
-- Packages: [`packages/README.md`](packages/README.md)
-- Package tools: [`tools/package-manager/README.md`](tools/package-manager/README.md)
+- Program: [`12-program/README.md`](12-program/README.md)
+- Resources: [`11-resources/README.md`](11-resources/README.md)
+- Habits: [`10-habits/README.md`](10-habits/README.md)
+- Packages: [`08-packages/README.md`](08-packages/README.md)
+- Package tools: [`13-tools/package-manager/README.md`](13-tools/package-manager/README.md)
 
 ## Architectural boundary
 

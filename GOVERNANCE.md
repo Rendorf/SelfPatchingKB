@@ -24,10 +24,10 @@ Core versions and package versions are independent. Installing or removing a pac
 
 The following layers are non-canonical and may be revised independently:
 
-- `habits/`
-- `resources/`
-- `program/`
-- `workflows/`
+- `10-habits/`
+- `11-resources/`
+- `12-program/`
+- `06-workflows/`
 - installed methodology packages
 
 Every operational module must identify its provenance and remain subordinate to canonical theory and safety rules.

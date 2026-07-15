@@ -1,0 +1,15 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime/private owner data
+owner/private/
+owner/archive/
+*.backup
+*.removed
+
+# Python
+__pycache__/
+*.pyc
