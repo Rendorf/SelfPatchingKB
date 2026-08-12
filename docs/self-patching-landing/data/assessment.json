@@ -1,0 +1,340 @@
+{
+  "version": "1.0.0",
+  "canonicalVersion": "1.1",
+  "id": "self-patching-inventory",
+  "source": {
+    "path": "../../05-inventory/core-inventory.md",
+    "sections": [
+      "7. Self-Patching Inventory",
+      "7.1 Physical Awareness Assessment",
+      "7.2 Intellectual Awareness Assessment",
+      "7.3 Existential Awareness Assessment"
+    ]
+  },
+  "resultType": "reflection-profile",
+  "scoring": {
+    "method": "domain-mean",
+    "lowestTopicDetection": "ascending-question-score",
+    "recommendationCount": {
+      "minimum": 3,
+      "maximum": 5
+    },
+    "clinicalInterpretation": false,
+    "objectiveAwarenessMeasurement": false
+  },
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "values": [
+      {
+        "value": 1,
+        "label": "Rarely true"
+      },
+      {
+        "value": 2,
+        "label": "Occasionally true"
+      },
+      {
+        "value": 3,
+        "label": "Sometimes true"
+      },
+      {
+        "value": 4,
+        "label": "Usually true"
+      },
+      {
+        "value": 5,
+        "label": "Consistently true"
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "physical",
+      "questionIds": [
+        "physical-01",
+        "physical-02",
+        "physical-03",
+        "physical-04",
+        "physical-05",
+        "physical-06",
+        "physical-07",
+        "physical-08",
+        "physical-09",
+        "physical-10"
+      ]
+    },
+    {
+      "id": "intellectual",
+      "questionIds": [
+        "intellectual-01",
+        "intellectual-02",
+        "intellectual-03",
+        "intellectual-04",
+        "intellectual-05",
+        "intellectual-06",
+        "intellectual-07",
+        "intellectual-08",
+        "intellectual-09",
+        "intellectual-10"
+      ]
+    },
+    {
+      "id": "existential",
+      "questionIds": [
+        "existential-01",
+        "existential-02",
+        "existential-03",
+        "existential-04",
+        "existential-05",
+        "existential-06",
+        "existential-07",
+        "existential-08",
+        "existential-09",
+        "existential-10"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "physical-01",
+      "domain": "physical",
+      "topic": "nutrition-awareness",
+      "patchId": "patch-observe-food-choices",
+      "resourceTags": ["nutrition", "food-choices", "mindful-eating"],
+      "text": "How consciously do I nourish my body, and what drives my food choices?"
+    },
+    {
+      "id": "physical-02",
+      "domain": "physical",
+      "topic": "balanced-nutrition",
+      "patchId": "patch-balanced-meal-check",
+      "resourceTags": ["nutrition", "balanced-nutrition"],
+      "text": "Do I maintain balanced nutrition and avoid extremes in eating behavior?"
+    },
+    {
+      "id": "physical-03",
+      "domain": "physical",
+      "topic": "physical-activity",
+      "patchId": "patch-movement-log",
+      "resourceTags": ["movement", "exercise", "physical-activity"],
+      "text": "How consistent am I in maintaining physical activity or exercise?"
+    },
+    {
+      "id": "physical-04",
+      "domain": "physical",
+      "topic": "strength-flexibility",
+      "patchId": "patch-strength-flexibility-balance",
+      "resourceTags": ["strength", "flexibility", "mobility"],
+      "text": "Do I balance strength and flexibility in my physical practice?"
+    },
+    {
+      "id": "physical-05",
+      "domain": "physical",
+      "topic": "body-signals",
+      "patchId": "patch-body-scan",
+      "resourceTags": ["body-awareness", "energy", "fatigue", "tension"],
+      "text": "How aware am I of my body’s energy level, fatigue, or tension throughout the day?"
+    },
+    {
+      "id": "physical-06",
+      "domain": "physical",
+      "topic": "sleep-quality",
+      "patchId": "patch-sleep-log",
+      "resourceTags": ["sleep", "recovery", "routine"],
+      "text": "How would I rate the quality and regularity of my sleep?"
+    },
+    {
+      "id": "physical-07",
+      "domain": "physical",
+      "topic": "breathing-awareness",
+      "patchId": "patch-breath-check",
+      "resourceTags": ["breathing", "stress-awareness", "calm"],
+      "text": "Do I notice how my breathing patterns change under stress or calm?"
+    },
+    {
+      "id": "physical-08",
+      "domain": "physical",
+      "topic": "professional-checkup",
+      "patchId": "patch-checkup-review",
+      "resourceTags": ["medical-checkup", "professional-care", "preventive-health"],
+      "text": "When was the last time I completed a professional medical check-up?"
+    },
+    {
+      "id": "physical-09",
+      "domain": "physical",
+      "topic": "early-warning-signals",
+      "patchId": "patch-early-signal-log",
+      "resourceTags": ["body-signals", "pain", "fatigue", "restlessness", "professional-care"],
+      "text": "Do I observe early signals of imbalance (pain, tiredness, restlessness) before they become problems?"
+    },
+    {
+      "id": "physical-10",
+      "domain": "physical",
+      "topic": "physical-experiment-review",
+      "patchId": "patch-review-physical-change",
+      "resourceTags": ["habit-change", "physical-awareness", "review"],
+      "text": "What small physical changes have I implemented recently, and what impact have they had?"
+    },
+    {
+      "id": "intellectual-01",
+      "domain": "intellectual",
+      "topic": "thought-patterns",
+      "patchId": "patch-thought-pattern-log",
+      "resourceTags": ["thought-patterns", "metacognition", "reflection"],
+      "text": "How clearly do I recognize my recurring thought patterns or mental habits?"
+    },
+    {
+      "id": "intellectual-02",
+      "domain": "intellectual",
+      "topic": "source-verification",
+      "patchId": "patch-verify-one-source",
+      "resourceTags": ["critical-thinking", "source-verification", "information-literacy"],
+      "text": "Do I regularly challenge my assumptions and verify my sources of information?"
+    },
+    {
+      "id": "intellectual-03",
+      "domain": "intellectual",
+      "topic": "learning-method",
+      "patchId": "patch-define-learning-session",
+      "resourceTags": ["learning", "learning-goals", "study-methods"],
+      "text": "How consciously do I learn? Do I have defined learning goals and a structured method?"
+    },
+    {
+      "id": "intellectual-04",
+      "domain": "intellectual",
+      "topic": "cognitive-biases",
+      "patchId": "patch-bias-pause",
+      "resourceTags": ["cognitive-biases", "decision-making", "metacognition"],
+      "text": "Do I notice cognitive biases influencing my decisions?"
+    },
+    {
+      "id": "intellectual-05",
+      "domain": "intellectual",
+      "topic": "focus-attention",
+      "patchId": "patch-focus-block",
+      "resourceTags": ["focus", "attention", "digital-distraction"],
+      "text": "How effectively do I manage focus and attention in a world of distractions?"
+    },
+    {
+      "id": "intellectual-06",
+      "domain": "intellectual",
+      "topic": "uncertainty-response",
+      "patchId": "patch-curiosity-question",
+      "resourceTags": ["uncertainty", "curiosity", "emotional-regulation"],
+      "text": "When facing uncertainty, do I respond with curiosity or emotional reaction?"
+    },
+    {
+      "id": "intellectual-07",
+      "domain": "intellectual",
+      "topic": "emotion-reason-balance",
+      "patchId": "patch-pause-name-analyze",
+      "resourceTags": ["emotional-intelligence", "emotional-regulation", "rational-analysis"],
+      "text": "How well do I balance emotional regulation with rational analysis?"
+    },
+    {
+      "id": "intellectual-08",
+      "domain": "intellectual",
+      "topic": "values-alignment",
+      "patchId": "patch-values-action-check",
+      "resourceTags": ["values", "goals", "alignment", "direction"],
+      "text": "How aligned are my current actions with my defined values and long-term direction?"
+    },
+    {
+      "id": "intellectual-09",
+      "domain": "intellectual",
+      "topic": "intellectual-reflection",
+      "patchId": "patch-weekly-learning-review",
+      "resourceTags": ["reflection", "learning-review", "journaling"],
+      "text": "Do I practice reflection daily or weekly on what I have learned or improved intellectually?"
+    },
+    {
+      "id": "intellectual-10",
+      "domain": "intellectual",
+      "topic": "challenging-feedback",
+      "patchId": "patch-seek-one-perspective",
+      "resourceTags": ["feedback", "dialogue", "perspective"],
+      "text": "How frequently do I engage in feedback or dialogue that challenges my perspective?"
+    },
+    {
+      "id": "existential-01",
+      "domain": "existential",
+      "topic": "identity-beyond-roles",
+      "patchId": "patch-role-free-reflection",
+      "resourceTags": ["identity", "roles", "self-reflection"],
+      "text": "How often do I reflect on who I am beyond my roles and achievements?"
+    },
+    {
+      "id": "existential-02",
+      "domain": "existential",
+      "topic": "meaning-purpose",
+      "patchId": "patch-meaning-note",
+      "resourceTags": ["meaning", "purpose", "direction"],
+      "text": "Do I have a clear sense of purpose or meaning guiding my decisions?"
+    },
+    {
+      "id": "existential-03",
+      "domain": "existential",
+      "topic": "values-daily-choices",
+      "patchId": "patch-daily-values-check",
+      "resourceTags": ["values", "daily-choices", "alignment"],
+      "text": "How aware am I of the connection between my values and daily choices?"
+    },
+    {
+      "id": "existential-04",
+      "domain": "existential",
+      "topic": "uncertainty-loss-perspective",
+      "patchId": "patch-perspective-pause",
+      "resourceTags": ["uncertainty", "loss", "perspective", "calm"],
+      "text": "When I experience uncertainty or loss, can I maintain a sense of calm and perspective?"
+    },
+    {
+      "id": "existential-05",
+      "domain": "existential",
+      "topic": "connection",
+      "patchId": "patch-connection-action",
+      "resourceTags": ["connection", "relationships", "life-context"],
+      "text": "Do I feel connected to others and to the broader context of life?"
+    },
+    {
+      "id": "existential-06",
+      "domain": "existential",
+      "topic": "present-moment-awareness",
+      "patchId": "patch-one-minute-presence",
+      "resourceTags": ["mindfulness", "presence", "attention"],
+      "text": "How regularly do I practice being fully attentive to the current moment?"
+    },
+    {
+      "id": "existential-07",
+      "domain": "existential",
+      "topic": "compassion-vs-judgment",
+      "patchId": "patch-curiosity-before-judgment",
+      "resourceTags": ["compassion", "understanding", "non-judgment"],
+      "text": "How often do I act with compassion or understanding rather than judgment?"
+    },
+    {
+      "id": "existential-08",
+      "domain": "existential",
+      "topic": "belief-word-action-coherence",
+      "patchId": "patch-coherence-check",
+      "resourceTags": ["coherence", "beliefs", "actions", "integrity"],
+      "text": "Do I experience coherence between what I believe, what I say, and what I do?"
+    },
+    {
+      "id": "existential-09",
+      "domain": "existential",
+      "topic": "introspection-solitude",
+      "patchId": "patch-scheduled-reflection",
+      "resourceTags": ["introspection", "meditation", "solitude", "reflection"],
+      "text": "Do I allocate time for introspection, meditation, or solitude?"
+    },
+    {
+      "id": "existential-10",
+      "domain": "existential",
+      "topic": "belief-inquiry",
+      "patchId": "patch-question-one-belief",
+      "resourceTags": ["beliefs", "truth", "inquiry", "open-mindedness"],
+      "text": "How open am I to questioning my beliefs and expanding my understanding of truth?"
+    }
+  ]
+}

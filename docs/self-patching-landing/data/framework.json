@@ -1,0 +1,160 @@
+{
+  "version": "1.0.0",
+  "canonicalVersion": "1.1",
+  "id": "self-patching",
+  "name": "Self-Patching",
+  "source": [
+    {
+      "path": "../../02-core/framework.md",
+      "sections": ["1. Introduction", "2. Purpose and Scope"]
+    },
+    {
+      "path": "../../02-core/three-pillars.md",
+      "sections": ["4. Framework Structure: The Three Pillars of Awareness"]
+    },
+    {
+      "path": "../../03-domains/physical.md",
+      "sections": ["4.1 Physical Awareness"]
+    },
+    {
+      "path": "../../03-domains/intellectual.md",
+      "sections": ["4.2 Intellectual Awareness"]
+    },
+    {
+      "path": "../../03-domains/existential.md",
+      "sections": ["4.3 Spiritual or Existential Awareness"]
+    },
+    {
+      "path": "../../04-system/awareness-growth-system.md",
+      "sections": ["5. Awareness Growth System"]
+    },
+    {
+      "path": "../../05-inventory/core-inventory.md",
+      "sections": ["7. Self-Patching Inventory"]
+    }
+  ],
+  "pillars": [
+    {
+      "id": "physical",
+      "order": 1,
+      "topicIds": [
+        "nutrition-awareness",
+        "balanced-nutrition",
+        "physical-activity",
+        "strength-flexibility",
+        "body-signals",
+        "sleep-quality",
+        "breathing-awareness",
+        "professional-checkup",
+        "early-warning-signals",
+        "physical-experiment-review"
+      ],
+      "questionIds": [
+        "physical-01",
+        "physical-02",
+        "physical-03",
+        "physical-04",
+        "physical-05",
+        "physical-06",
+        "physical-07",
+        "physical-08",
+        "physical-09",
+        "physical-10"
+      ]
+    },
+    {
+      "id": "intellectual",
+      "order": 2,
+      "topicIds": [
+        "thought-patterns",
+        "source-verification",
+        "learning-method",
+        "cognitive-biases",
+        "focus-attention",
+        "uncertainty-response",
+        "emotion-reason-balance",
+        "values-alignment",
+        "intellectual-reflection",
+        "challenging-feedback"
+      ],
+      "questionIds": [
+        "intellectual-01",
+        "intellectual-02",
+        "intellectual-03",
+        "intellectual-04",
+        "intellectual-05",
+        "intellectual-06",
+        "intellectual-07",
+        "intellectual-08",
+        "intellectual-09",
+        "intellectual-10"
+      ]
+    },
+    {
+      "id": "existential",
+      "order": 3,
+      "topicIds": [
+        "identity-beyond-roles",
+        "meaning-purpose",
+        "values-daily-choices",
+        "uncertainty-loss-perspective",
+        "connection",
+        "present-moment-awareness",
+        "compassion-vs-judgment",
+        "belief-word-action-coherence",
+        "introspection-solitude",
+        "belief-inquiry"
+      ],
+      "questionIds": [
+        "existential-01",
+        "existential-02",
+        "existential-03",
+        "existential-04",
+        "existential-05",
+        "existential-06",
+        "existential-07",
+        "existential-08",
+        "existential-09",
+        "existential-10"
+      ]
+    }
+  ],
+  "cycle": [
+    {
+      "id": "observe",
+      "order": 1
+    },
+    {
+      "id": "reflect",
+      "order": 2
+    },
+    {
+      "id": "adjust",
+      "order": 3
+    },
+    {
+      "id": "practice",
+      "order": 4
+    },
+    {
+      "id": "review",
+      "order": 5
+    }
+  ],
+  "principles": [
+    "incrementality",
+    "holistic-integration",
+    "authenticity",
+    "sustainability",
+    "self-exploration"
+  ],
+  "boundaries": [
+    "non-therapeutic",
+    "non-diagnostic",
+    "non-psychometric",
+    "not-objective-measurement",
+    "no-self-treatment",
+    "professional-support-when-needed"
+  ],
+  "resultType": "reflection-profile"
+}

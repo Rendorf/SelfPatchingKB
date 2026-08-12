@@ -1,0 +1,223 @@
+{
+  "version": "1.0",
+  "source": "../../../05-inventory/core-inventory.md",
+  "selection": {
+    "strategy": "lowest-rated-questions",
+    "maximumAreas": 5,
+    "minimumAreas": 3,
+    "resourceMatch": "any-tag",
+    "resourceLimitPerArea": 3
+  },
+  "mappings": [
+    {
+      "questionId": "physical-01",
+      "pillar": "physical",
+      "topicKey": "nutrition-awareness",
+      "patchKey": "patch-observe-food-choices",
+      "resourceTags": ["nutrition", "food-choices", "mindful-eating"]
+    },
+    {
+      "questionId": "physical-02",
+      "pillar": "physical",
+      "topicKey": "balanced-nutrition",
+      "patchKey": "patch-balanced-meal-check",
+      "resourceTags": ["balanced-nutrition", "nutrition", "food-choices"]
+    },
+    {
+      "questionId": "physical-03",
+      "pillar": "physical",
+      "topicKey": "physical-activity",
+      "patchKey": "patch-movement-log",
+      "resourceTags": ["physical-activity", "movement", "exercise"]
+    },
+    {
+      "questionId": "physical-04",
+      "pillar": "physical",
+      "topicKey": "strength-flexibility",
+      "patchKey": "patch-strength-flexibility-balance",
+      "resourceTags": ["strength", "flexibility", "mobility"]
+    },
+    {
+      "questionId": "physical-05",
+      "pillar": "physical",
+      "topicKey": "body-signals",
+      "patchKey": "patch-body-scan",
+      "resourceTags": ["body-signals", "energy", "fatigue", "tension"]
+    },
+    {
+      "questionId": "physical-06",
+      "pillar": "physical",
+      "topicKey": "sleep-quality",
+      "patchKey": "patch-sleep-log",
+      "resourceTags": ["sleep", "recovery", "routine"]
+    },
+    {
+      "questionId": "physical-07",
+      "pillar": "physical",
+      "topicKey": "breathing-awareness",
+      "patchKey": "patch-breath-check",
+      "resourceTags": ["breathing", "stress", "self-regulation"]
+    },
+    {
+      "questionId": "physical-08",
+      "pillar": "physical",
+      "topicKey": "professional-checkup",
+      "patchKey": "patch-checkup-review",
+      "resourceTags": ["professional-care", "check-up", "prevention"]
+    },
+    {
+      "questionId": "physical-09",
+      "pillar": "physical",
+      "topicKey": "early-warning-signals",
+      "patchKey": "patch-early-signal-log",
+      "resourceTags": ["early-warning", "body-signals", "fatigue", "pain"]
+    },
+    {
+      "questionId": "physical-10",
+      "pillar": "physical",
+      "topicKey": "physical-experiment-review",
+      "patchKey": "patch-review-physical-change",
+      "resourceTags": ["physical-review", "micro-patch", "kaizen"]
+    },
+    {
+      "questionId": "intellectual-01",
+      "pillar": "intellectual",
+      "topicKey": "thought-patterns",
+      "patchKey": "patch-thought-pattern-log",
+      "resourceTags": ["thought-patterns", "metacognition", "reflection"]
+    },
+    {
+      "questionId": "intellectual-02",
+      "pillar": "intellectual",
+      "topicKey": "source-verification",
+      "patchKey": "patch-verify-one-source",
+      "resourceTags": ["source-verification", "assumptions", "critical-thinking"]
+    },
+    {
+      "questionId": "intellectual-03",
+      "pillar": "intellectual",
+      "topicKey": "learning-method",
+      "patchKey": "patch-define-learning-session",
+      "resourceTags": ["learning-goals", "study-methods", "learning", "adaptability"]
+    },
+    {
+      "questionId": "intellectual-04",
+      "pillar": "intellectual",
+      "topicKey": "cognitive-biases",
+      "patchKey": "patch-bias-pause",
+      "resourceTags": ["cognitive-bias", "assumptions", "decision-making"]
+    },
+    {
+      "questionId": "intellectual-05",
+      "pillar": "intellectual",
+      "topicKey": "focus-attention",
+      "patchKey": "patch-focus-block",
+      "resourceTags": ["focus", "attention", "distraction"]
+    },
+    {
+      "questionId": "intellectual-06",
+      "pillar": "intellectual",
+      "topicKey": "uncertainty-response",
+      "patchKey": "patch-curiosity-question",
+      "resourceTags": ["uncertainty", "curiosity", "emotional-reactivity"]
+    },
+    {
+      "questionId": "intellectual-07",
+      "pillar": "intellectual",
+      "topicKey": "emotion-reason-balance",
+      "patchKey": "patch-pause-name-analyze",
+      "resourceTags": ["emotional-regulation", "rational-analysis", "self-regulation"]
+    },
+    {
+      "questionId": "intellectual-08",
+      "pillar": "intellectual",
+      "topicKey": "values-alignment",
+      "patchKey": "patch-values-action-check",
+      "resourceTags": ["values", "direction", "alignment"]
+    },
+    {
+      "questionId": "intellectual-09",
+      "pillar": "intellectual",
+      "topicKey": "intellectual-reflection",
+      "patchKey": "patch-weekly-learning-review",
+      "resourceTags": ["learning-review", "reflection", "learning"]
+    },
+    {
+      "questionId": "intellectual-10",
+      "pillar": "intellectual",
+      "topicKey": "challenging-feedback",
+      "patchKey": "patch-seek-one-perspective",
+      "resourceTags": ["feedback", "dialogue", "perspective"]
+    },
+    {
+      "questionId": "existential-01",
+      "pillar": "existential",
+      "topicKey": "identity-beyond-roles",
+      "patchKey": "patch-role-free-reflection",
+      "resourceTags": ["identity", "roles", "self-perception"]
+    },
+    {
+      "questionId": "existential-02",
+      "pillar": "existential",
+      "topicKey": "meaning-purpose",
+      "patchKey": "patch-meaning-note",
+      "resourceTags": ["meaning", "purpose", "direction"]
+    },
+    {
+      "questionId": "existential-03",
+      "pillar": "existential",
+      "topicKey": "values-daily-choices",
+      "patchKey": "patch-daily-values-check",
+      "resourceTags": ["values", "daily-choices", "alignment"]
+    },
+    {
+      "questionId": "existential-04",
+      "pillar": "existential",
+      "topicKey": "uncertainty-loss-perspective",
+      "patchKey": "patch-perspective-pause",
+      "resourceTags": ["uncertainty", "loss", "perspective", "stoicism"]
+    },
+    {
+      "questionId": "existential-05",
+      "pillar": "existential",
+      "topicKey": "connection",
+      "patchKey": "patch-connection-action",
+      "resourceTags": ["connection", "belonging", "broader-context"]
+    },
+    {
+      "questionId": "existential-06",
+      "pillar": "existential",
+      "topicKey": "present-moment-awareness",
+      "patchKey": "patch-one-minute-presence",
+      "resourceTags": ["mindfulness", "presence", "attention"]
+    },
+    {
+      "questionId": "existential-07",
+      "pillar": "existential",
+      "topicKey": "compassion-vs-judgment",
+      "patchKey": "patch-curiosity-before-judgment",
+      "resourceTags": ["compassion", "empathy", "non-judgment"]
+    },
+    {
+      "questionId": "existential-08",
+      "pillar": "existential",
+      "topicKey": "belief-word-action-coherence",
+      "patchKey": "patch-coherence-check",
+      "resourceTags": ["coherence", "integrity", "values-action", "alignment"]
+    },
+    {
+      "questionId": "existential-09",
+      "pillar": "existential",
+      "topicKey": "introspection-solitude",
+      "patchKey": "patch-scheduled-reflection",
+      "resourceTags": ["introspection", "meditation", "solitude", "reflection"]
+    },
+    {
+      "questionId": "existential-10",
+      "pillar": "existential",
+      "topicKey": "belief-inquiry",
+      "patchKey": "patch-question-one-belief",
+      "resourceTags": ["beliefs", "truth", "openness", "philosophy"]
+    }
+  ]
+}
