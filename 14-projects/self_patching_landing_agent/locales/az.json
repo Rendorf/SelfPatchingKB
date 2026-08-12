@@ -1,0 +1,737 @@
+{
+  "meta": {
+    "locale": "az",
+    "language": "Azərbaycan dili",
+    "languageShort": "AZ",
+    "direction": "ltr"
+  },
+  "brand": {
+    "name": "Self-Patching",
+    "approachName": "Self-Patching Yanaşması",
+    "tagline": "Bir nümunəni gör. Kiçik bir dəyişiklik sına. Nə baş verdiyindən öyrən."
+  },
+  "navigation": {
+    "home": "Ana səhifə",
+    "brandHome": "Self-Patching ana səhifəsi",
+    "primaryLabel": "Əsas naviqasiya",
+    "approach": "Necə işləyir",
+    "test": "Refleksiya",
+    "startReflection": "Refleksiyaya başla",
+    "resources": "Resurslar",
+    "whitePaper": "Ağ sənəd",
+    "contact": "Əlaqə",
+    "openMenu": "Menyunu aç",
+    "closeMenu": "Menyunu bağla",
+    "language": "Dil"
+  },
+  "common": {
+    "back": "Geri",
+    "next": "Növbəti",
+    "continue": "Davam et",
+    "finish": "Profilimi göstər",
+    "close": "Bağla",
+    "search": "Axtar",
+    "clear": "Təmizlə",
+    "all": "Hamısı",
+    "required": "Məcburi",
+    "optional": "İstəyə bağlı",
+    "download": "Yüklə",
+    "open": "Aç",
+    "submit": "Göndər",
+    "sending": "Göndərilir…",
+    "tryAgain": "Yenidən cəhd et",
+    "learnMore": "Ətraflı öyrən"
+  },
+  "home": {
+    "hero": {
+      "boundariesLabel": "Nə gözləmək olar",
+      "eyebrow": "Mənalı inkişaf üçün praktik çərçivə",
+      "title": "Öz istiqamətini tap, bir sahəni yaxşılaşdır və daha çox nəzarətdə hiss et.",
+      "description": "Əvvəlcə tam sənədi oxu. Sonra bədən, ağıl və mənaya aid seçilmiş kitab, alət, təcrübə və media resurslarını araşdır.",
+      "primaryCta": "Sənədi oxu",
+      "secondaryCta": "Resursları araşdır",
+      "resourcesCta": "Resursları araşdır"
+    },
+    "whatIs": {
+      "eyebrow": "Self-Patching nədir?",
+      "title": "Mərhələli inkişaf üçün reflektiv sistem",
+      "body": "Self-Patching insanın özünü daha şüurlu müşahidə etməsinə, təkrarlanan nümunələri anlamasına, fiziki, intellektual və ekzistensial fərqindəlik sahələrində məna və balans mənbələrini araşdırmasına kömək edən qeyri-terapevtik inkişaf yanaşmasıdır. Patch təcrübə və nəzərdən keçirmə yolu ilə sınaqdan keçirilən kiçik, davamlı düzəlişdir. Məqsəd şəxsi qüsurları “düzəltmək” deyil, təcrübəni maraq, özünə qarşı dürüstlük və mərhələli inkişaf əsasında araşdırmaqdır."
+    },
+    "pillars": {
+      "eyebrow": "Üç baxış bucağı, bir həyat",
+      "title": "Bədən, zehin və məna nadir hallarda ayrı-ayrılıqda dəyişir.",
+      "description": "Özünüzü hissələrə bölmək üçün deyil, mənzərəni geniş görmək üçün bu sütunlardan istifadə edin. Bir sahədə fərq etdiyiniz başqa sahədə baş verəni anlamağa kömək edə bilər."
+    },
+    "cycle": {
+      "eyebrow": "Fərqindəliyin İnkişaf Sistemi",
+      "title": "Real həyatdan öyrənmək üçün beşaddımlı dövr.",
+      "description": "Baş verəni müşahidə edin, onu mənalandırın, kiçik düzəliş seçin, real həyatda tətbiq edin və nəyin dəyişdiyini nəzərdən keçirin. Proses göstərişverici deyil, çevikdir."
+    },
+    "assessment": {
+      "eyebrow": "Self-Patching İnventarı",
+      "title": "Refleksiya profilinizi yaradın",
+      "description": "Üç sütun üzrə araşdırmağa dəyər ola biləcək sahələri görmək üçün 30 reflektiv sualdan istifadə edin.",
+      "cta": "Testə başla"
+    },
+    "resources": {
+      "eyebrow": "Resurs kitabxanası",
+      "title": "Araşdırmanı davam etdirin",
+      "description": "Sütun və mövzular üzrə təşkil edilmiş kitabları, alətləri, təcrübələri və öyrənmə materiallarını nəzərdən keçirin.",
+      "cta": "Resurslara bax"
+    },
+    "whitePaper": {
+      "eyebrow": "Çərçivəni oxuyun",
+      "title": "Self-Patching Ağ sənədini yükləyin",
+      "description": "Yanaşma, onun üç sütunu və Fərqindəliyin İnkişaf Sistemi ilə daha dərindən tanış olun.",
+      "cta": "Ağ sənədi yüklə"
+    }
+  },
+  "approach": {
+    "eyebrow": "Self-Patching necə işləyir",
+    "title": "Fərq etdiyinizi sınaqdan keçirə biləcəyiniz bir şeyə çevirin.",
+    "intro": "Self-Patching öz təcrübənizdən öyrənmək üçün qeyri-terapevtik çərçivədir. Üç baxışdan — bədən, zehin və məna — istifadə edin, sonra kiçik və geri qaytarıla bilən bir düzəliş edin və əslində nəyin dəyişdiyini nəzərdən keçirin.",
+    "notFixingTitle": "Bu, özünüzü düzəltmək layihəsi deyil.",
+    "notFixingBody": "Təkrarlanan davranış, ehtiyac, reaksiya və ya fərziyyə aradan qaldırılmalı qüsur deyil. Onu müşahidə edə, sorğulaya və ondan öyrənə bilərsiniz.",
+    "principlesTitle": "İş prinsipləri",
+    "principles": {
+      "incrementality": {
+        "title": "Mərhələlilik",
+        "description": "Davamlı inkişaf kəskin müdaxilələrdən deyil, kiçik və ardıcıl hərəkətlərdən yaranır."
+      },
+      "holisticIntegration": {
+        "title": "Bütöv inteqrasiya",
+        "description": "Fiziki, intellektual və ekzistensial fərqindəlik bir-birindən asılıdır və onları birlikdə araşdırmaq daha faydalıdır."
+      },
+      "authenticity": {
+        "title": "Autentiklik",
+        "description": "Təcrübələr insanın kontekstinə, temperamentinə, dəyərlərinə və məqsədlərinə uyğun olmalıdır."
+      },
+      "sustainability": {
+        "title": "Davamlılıq",
+        "description": "Sadə, əlçatan və uzun müddət davam etdirilə bilən hərəkətlər seçin."
+      },
+      "selfExploration": {
+        "title": "Özünü araşdırma",
+        "description": "Yanaşma necə yaşamaq barədə tam göstəriş deyil, istiqamət və suallar təqdim edir."
+      }
+    },
+    "boundaryTitle": "Klinik xidmət deyil, inkişaf alətidir",
+    "boundaryBody": "Self-Patching qeyri-terapevtikdir və ixtisaslı tibbi, psixoloji, psixiatrik və ya klinik dəstəyi əvəz etmir."
+  },
+  "pillars": {
+    "physical": {
+      "name": "Fiziki fərqindəlik",
+      "shortName": "Bədən",
+      "description": "Günlərinizi formalaşdıran siqnalları müşahidə edin: enerji, gərginlik, yuxu, iştaha, hərəkət, nəfəs və peşəkar yardımın uyğun ola biləcəyi məqamlar.",
+      "mainTopics": "Qidalanma · Hərəkət · Yuxu · Nəfəs · Bədən siqnalları · Peşəkar qayğı"
+    },
+    "intellectual": {
+      "name": "İntellektual fərqindəlik",
+      "shortName": "Zehin və hisslər",
+      "description": "Diqqət, emosiyalar, fərziyyələr, məlumat və dəyərlərin öyrənmə, qərarvermə və reaksiya tərzinizi necə formalaşdırdığını müşahidə edin.",
+      "mainTopics": "Öyrənmə · Emosiyalar · Qərəzlər · Qərarlar · Diqqət · Dəyərlər"
+    },
+    "existential": {
+      "name": "Ekzistensial fərqindəlik",
+      "shortName": "Məna və dəyərlər",
+      "description": "Həyatınıza istiqamət verənləri araşdırın: kimlik, dəyərlər, məna, indiki anda olmaq, bağlılıq və sizin üçün önəmli olanla yaşama tərziniz arasındakı əlaqə.",
+      "mainTopics": "Kimlik · Məna · Məqsəd · İndiki an · Bağlılıq · Refleksiya"
+    }
+  },
+  "cycle": {
+    "name": "Self-Patching dövrü",
+    "sequence": "Müşahidə et → Düşün və mənalandır → Tənzimlə → Tətbiq et → Nəzərdən keçir",
+    "description": "Baş verəni müşahidə edin. Ona nəyin təsir edə biləcəyini düşünün. Bir şeyi tənzimləyin. Onu real şəraitdə tətbiq edin. Nəyin dəyişdiyini nəzərdən keçirin — sonra davam etmək, yenidən işləmək və ya dayandırmaq qərarını verin.",
+    "steps": {
+      "observe": {
+        "name": "Müşahidə et",
+        "description": "Bədəninizdə, düşüncələrinizdə, hisslərinizdə, seçimlərinizdə və ya rutinlərinizdə təkrarlanan siqnalı yaxalayın."
+      },
+      "reflect": {
+        "name": "Düşün və mənalandır",
+        "description": "Ona nəyin təsir edə biləcəyini və hələ nəyi bilmədiyinizi soruşun."
+      },
+      "adjust": {
+        "name": "Tənzimlə",
+        "description": "Geri qaytara biləcəyiniz kiçik və aşağı riskli bir dəyişiklik seçin."
+      },
+      "practice": {
+        "name": "Tətbiq et",
+        "description": "Faydalı dəlil toplamaq üçün onu kifayət qədər ardıcıl sınaqdan keçirin."
+      },
+      "review": {
+        "name": "Nəzərdən keçir",
+        "description": "Öyrəndiklərinizə əsasən davam etdirin, yenidən işləyin və ya dayandırın."
+      }
+    }
+  },
+  "assessment": {
+    "eyebrow": "Məxfi başlanğıc nöqtəniz",
+    "title": "Hazırda nəyin diqqətinizə dəyər ola biləcəyini görün.",
+    "intro": "Olmalı olduğunuzu düşündüyünüz insana görə deyil, adətən yaşadığınız təcrübəyə görə cavab verin. Sonda üç sahə üzrə məxfi profilinizi və nəzərdən keçirə biləcəyiniz bir neçə kiçik sınağı görəcəksiniz.",
+    "estimatedTime": "Təxminən 6–7 dəqiqə",
+    "disclaimer": "Self-Patching İnventarı reflektiv inkişaf alətidir. O, klinik, tibbi, psixoloji və ya psixometrik diaqnostika vasitəsi deyil.",
+    "privacyNote": "E-poçt tələb olunmur. Cavablarınız bu səhifədən kənara çıxmır və heç vaxt yükləmə qeydi ilə əlaqələndirilmir.",
+    "progressLabel": "Testin gedişatı",
+    "questionProgress": "Sual {current} / {total}",
+    "domainProgress": "{domain}: {current} / {total}",
+    "selectAnswer": "Davam etmək üçün bir cavab seçin.",
+    "unanswered": "Davam etməzdən əvvəl bir cavab seçin.",
+    "scale": [
+      {
+        "value": 1,
+        "label": "Nadir hallarda doğrudur"
+      },
+      {
+        "value": 2,
+        "label": "Arabir doğrudur"
+      },
+      {
+        "value": 3,
+        "label": "Bəzən doğrudur"
+      },
+      {
+        "value": 4,
+        "label": "Adətən doğrudur"
+      },
+      {
+        "value": 5,
+        "label": "Davamlı olaraq doğrudur"
+      }
+    ],
+    "questions": {
+      "physical-01": "Bədənimi nə dərəcədə şüurlu şəkildə qidalandırıram və qida seçimlərimi nə yönləndirir?",
+      "physical-02": "Balanslı qidalanmanı qoruyur və qidalanma davranışında ifrat hallardan qaçırammı?",
+      "physical-03": "Fiziki aktivliyi və ya məşqləri davam etdirməkdə nə dərəcədə ardıcıl və davamlıyam?",
+      "physical-04": "Fiziki məşqlərimdə güc və elastiklik arasında balans yaradırammı?",
+      "physical-05": "Gün ərzində bədənimin enerji səviyyəsini, yorğunluğunu və ya gərginliyini nə dərəcədə fərq edirəm?",
+      "physical-06": "Yuxumun keyfiyyətini və müntəzəmliyini necə qiymətləndirərdim?",
+      "physical-07": "Stress və ya sakitlik zamanı nəfəs alma tərzimin necə dəyişdiyini fərq edirəmmi?",
+      "physical-08": "Sonuncu dəfə nə vaxt peşəkar tibbi müayinədən keçmişəm?",
+      "physical-09": "Balanssızlığın ilkin siqnallarını (ağrı, yorğunluq, narahatlıq) problemə çevrilməzdən əvvəl müşahidə edirəmmi?",
+      "physical-10": "Son vaxtlar hansı kiçik fiziki dəyişiklikləri tətbiq etmişəm və onların təsiri nə olub?",
+      "intellectual-01": "Təkrarlanan düşüncə nümunələrimi və ya zehni vərdişlərimi nə dərəcədə aydın tanıyıram?",
+      "intellectual-02": "Fərziyyələrimi müntəzəm olaraq sorğulayır və məlumat mənbələrimi yoxlayırammı?",
+      "intellectual-03": "Nə dərəcədə şüurlu öyrənirəm? Müəyyən edilmiş öyrənmə məqsədlərim və strukturlaşdırılmış metodum varmı?",
+      "intellectual-04": "Qərarlarıma təsir edən koqnitiv qərəzləri fərq edirəmmi?",
+      "intellectual-05": "Diqqət yayındırıcılarla dolu bir dünyada fokusumu və diqqətimi nə dərəcədə səmərəli idarə edirəm?",
+      "intellectual-06": "Qeyri-müəyyənliklə üzləşəndə maraqla, yoxsa emosional reaksiya ilə cavab verirəm?",
+      "intellectual-07": "Emosional tənzimləmə ilə rasional təhlil arasında balansı nə dərəcədə yaxşı qoruyuram?",
+      "intellectual-08": "Cari hərəkətlərim müəyyən etdiyim dəyərlər və uzunmüddətli istiqamətlə nə dərəcədə uyğundur?",
+      "intellectual-09": "Öyrəndiklərim və ya intellektual baxımdan təkmilləşdirdiklərim barədə gündəlik və ya həftəlik refleksiya edirəmmi?",
+      "intellectual-10": "Baxış bucağımı sorğulayan geribildirimə və ya dialoqa nə qədər tez-tez qoşuluram?",
+      "existential-01": "Rollarım və nailiyyətlərimdən kənarda kim olduğum barədə nə qədər tez-tez düşünürəm?",
+      "existential-02": "Qərarlarıma istiqamət verən aydın məqsəd və ya məna hissim varmı?",
+      "existential-03": "Dəyərlərimlə gündəlik seçimlərim arasındakı əlaqəni nə dərəcədə dərk edirəm?",
+      "existential-04": "Qeyri-müəyyənlik və ya itki ilə üzləşəndə sakitliyimi və vəziyyətə daha geniş baxışımı qoruya bilirəmmi?",
+      "existential-05": "Başqaları və həyatın daha geniş konteksti ilə bağlılıq hiss edirəmmi?",
+      "existential-06": "İndiki anda tam diqqətli olmağı nə dərəcədə müntəzəm olaraq təcrübə edirəm?",
+      "existential-07": "Mühakimə etmək əvəzinə nə qədər tez-tez şəfqət və ya anlayışla davranıram?",
+      "existential-08": "İnandıqlarım, dediklərim və etdiklərim arasında uyğunluq hiss edirəmmi?",
+      "existential-09": "Daxili müşahidə, meditasiya və ya təklik üçün vaxt ayırırammı?",
+      "existential-10": "İnanclarımı sorğulamağa və həqiqət anlayışımı genişləndirməyə nə dərəcədə açığam?"
+    },
+    "controls": {
+      "start": "Refleksiyama başla",
+      "previous": "Geri",
+      "next": "Növbəti bənd",
+      "finish": "Profilimi göstər",
+      "restart": "Yenidən başla"
+    }
+  },
+  "results": {
+    "eyebrow": "Refleksiya profiliniz",
+    "title": "Başlanğıc nöqtəsi — hökm deyil.",
+    "intro": "Cavablarınız bugünkü vəziyyətin qısa görüntüsünü verir. Ondan özünüzə etiket vurmaq üçün deyil, hara daha yaxından baxacağınızı seçmək üçün istifadə edin.",
+    "disclaimer": "Bu, Refleksiya profilidir; diaqnoz və ya nə dərəcədə fərqində olduğunuzun obyektiv ölçüsü deyil. O, araşdırmağa dəyər ola biləcək sahələri görməyinizə kömək edə bilər.",
+    "domainScoresTitle": "Cavablarınız bu gün nəyi göstərir",
+    "scoreOutOf": "5 baldan {score}",
+    "areasTitle": "Nəyə daha yaxından baxmağa dəyər ola bilər",
+    "areasIntro": "Bu mövzular ən aşağı qiymətləndirdiyiniz cavablardan yaranır. Onlara nəticə kimi deyil, maraq üçün istiqamət kimi yanaşın.",
+    "recommendationsTitle": "Başlamaq üçün kiçik bir sınaq seçin.",
+    "recommendationsIntro": "Hər şey üzrə hərəkət etməyə ehtiyac yoxdur. Aşağı riskli, müşahidə edilə bilən bir addım seçin və nə öyrəndiyinizi nəzərdən keçirin.",
+    "patchLabel": "Təklif olunan patch",
+    "resourcesLabel": "Əlaqəli resurslar",
+    "noResources": "Hələ uyğun resurs yoxdur. Kiçik patch-i yenə də sınaqdan keçirə bilərsiniz.",
+    "retake": "Refleksiyanı yenidən keç",
+    "exploreResources": "Əlaqəli resursları araşdır",
+    "whitePaperCta": "Ağ sənədi əldə et",
+    "print": "Profili çap et"
+  },
+  "recommendations": {
+    "boundary": "Bunlar tibbi və ya psixoloji məsləhət deyil, reflektiv sınaqlardır. Sınaqları kiçik, müşahidə edilə bilən, geri qaytarıla bilən və aşağı riskli saxlayın.",
+    "patches": {
+      "patch-observe-food-choices": {
+        "title": "Qida seçimi siqnallarını müşahidə et",
+        "action": "7 gün ərzində bir qida seçimini və onu nə doğurduğunu, seçimi mühakimə etmədən qeyd edin."
+      },
+      "patch-balanced-meal-check": {
+        "title": "Mükəmməlliyi deyil, balansı müşahidə et",
+        "action": "7 gün ərzində gündə bir dəfə qidalanmanızın balanslı, yoxsa ifrat hiss olunduğunu və hansı kontekstin ona təsir etdiyini qısa qeyd edin."
+      },
+      "patch-movement-log": {
+        "title": "Hərəkəti görünən et",
+        "action": "7 gün ərzində etdiyiniz hərəkət və ya məşqi, heç nə etmədiyiniz günlər də daxil olmaqla qeyd edin. Nümunəni özünüzü mühakimə etmədən nəzərdən keçirin."
+      },
+      "patch-strength-flexibility-balance": {
+        "title": "Hərəkət tərkibini yoxla",
+        "action": "Bir həftə ərzində hər məşqdə güc, elastiklik, hər ikisi və ya heç birinin olub-olmadığını qeyd edin."
+      },
+      "patch-body-scan": {
+        "title": "Bir dəqiqəlik bədən skanı et",
+        "action": "Hər gün eyni vaxtda bir dəqiqəlik fasilə verib enerji, yorğunluq və gərginliyi qeyd edin."
+      },
+      "patch-sleep-log": {
+        "title": "Yuxu və oyanma vaxtlarını müşahidə et",
+        "action": "7 gün ərzində təxmini yatma və oyanma vaxtlarını, həmçinin nə qədər dincəldiyinizi bir sözlə qeyd edin."
+      },
+      "patch-breath-check": {
+        "title": "Nəfəsi iki şəraitdə müşahidə et",
+        "action": "Bir dəfə sakit, bir dəfə gərgin anda nəfəsinizi dəyişməyə çalışmadan onun sürətini və dərinliyini müşahidə edin."
+      },
+      "patch-checkup-review": {
+        "title": "Peşəkar qayğını nəzərdən keçir",
+        "action": "Son peşəkar tibbi müayinənizin nə vaxt olduğunu yoxlayın. Nəyin uyğun olduğuna əmin deyilsinizsə, ixtisaslı mütəxəssisdən soruşun."
+      },
+      "patch-early-signal-log": {
+        "title": "Bədənin ilkin siqnallarını qeyd et",
+        "action": "7 gün ərzində təkrarlanan ağrı, yorğunluq, gərginlik və ya narahatlığı və onun kontekstini qeyd edin. Xəbərdaredici siqnal və ya narahatlıq olduqda ixtisaslı yardıma müraciət edin."
+      },
+      "patch-review-physical-change": {
+        "title": "Son bir dəyişikliyi nəzərdən keçir",
+        "action": "Son fiziki dəyişikliklərdən birini seçin və nə gözlədiyinizi, nə baş verdiyini, davam etmək, dəyişmək və ya dayandırmaq qərarınızı yazın."
+      },
+      "patch-thought-pattern-log": {
+        "title": "Təkrarlanan bir düşüncəyə ad ver",
+        "action": "Tanış düşüncə yarandıqda vəziyyəti, düşüncəni və sonra nə etdiyinizi yazın. 7 gündən sonra nəzərdən keçirin."
+      },
+      "patch-verify-one-source": {
+        "title": "Qəbul etməzdən əvvəl yoxla",
+        "action": "Bu həftə bir iddia seçin və ona əsasən hərəkət etməzdən əvvəl müstəqil, etibarlı mənbə ilə yoxlayın."
+      },
+      "patch-define-learning-session": {
+        "title": "Bir öyrənmə sessiyası müəyyən et",
+        "action": "Bir konkret öyrənmə məqsədi qoyun, metod seçin və 25 dəqiqəlik fokuslanmış sessiya planlaşdırın."
+      },
+      "patch-bias-pause": {
+        "title": "Qərəz fasiləsi əlavə et",
+        "action": "Bir mühüm qərardan əvvəl soruşun: Hansı fərziyyəni fakt sayıram və hansı dəlil onu sorğulaya bilər?"
+      },
+      "patch-focus-block": {
+        "title": "Bir fokus blokunu qoru",
+        "action": "Bildirişləri və görünən diqqət yayındırıcıları aradan qaldıraraq 25 dəqiqəlik bir blok planlaşdırın; nəyin kömək və ya mane olduğunu qeyd edin."
+      },
+      "patch-curiosity-question": {
+        "title": "Əminliyi sualla əvəz et",
+        "action": "Qeyri-müəyyənlik reaksiya doğurduqda cavab verməzdən əvvəl fasilə verib bir maraq sualı yazın."
+      },
+      "patch-pause-name-analyze": {
+        "title": "Dayan, ad ver, sonra təhlil et",
+        "action": "Bir çətin cavabdan əvvəl emosiyanın adını qoyun, mövcud faktları sadalayın və sonra növbəti hərəkəti seçin."
+      },
+      "patch-values-action-check": {
+        "title": "Bir hərəkəti bir dəyərlə müqayisə et",
+        "action": "Bir vacib dəyər seçin və 7 gün ərzində gündəlik bir qərarı onunla müqayisə edin."
+      },
+      "patch-weekly-learning-review": {
+        "title": "Həftəlik öyrənmə icmalı et",
+        "action": "Həftənin sonunda nə öyrəndiyinizi, düşüncənizdə nəyin dəyişdiyini və bir növbəti addımı yazın."
+      },
+      "patch-seek-one-perspective": {
+        "title": "Fərqli bir baxış istə",
+        "action": "Etibar etdiyiniz şəxsdən baxışınızı sorğulaya biləcək bir müşahidə istəyin. Əvvəl dinləyin, nəyi qəbul edəcəyinizə sonra qərar verin."
+      },
+      "patch-role-free-reflection": {
+        "title": "Rollarınızdan kənara baxın",
+        "action": "Vəzifə, nailiyyət və sosial rolları kənara qoyaraq kim olduğunuz barədə yazmaq üçün 10 dəqiqə ayırın."
+      },
+      "patch-meaning-note": {
+        "title": "Mənalı bir anı müşahidə et",
+        "action": "7 gün ərzində mənalı hiss etdiyiniz bir fəaliyyəti və ya anı, həmçinin onu sizin üçün mənalı edən səbəbi qeyd edin."
+      },
+      "patch-daily-values-check": {
+        "title": "Dəyərləri seçimlərlə əlaqələndir",
+        "action": "7 gün ərzində hər axşam bir dəyərlə uyğun gələn və uyğun gəlməyən bir seçimi qeyd edin."
+      },
+      "patch-perspective-pause": {
+        "title": "Baxış fasiləsi yarat",
+        "action": "Bir qeyri-müəyyən anda məlum olanı, məlum olmayanı və nəzarətinizdə qalanı yazın."
+      },
+      "patch-connection-action": {
+        "title": "Bağlılığa doğru məqsədli addım at",
+        "action": "Bu həftə bir insan, icma və ya təbii mühitlə diqqətli bağlılıq yaradan kiçik bir hərəkət seçin."
+      },
+      "patch-one-minute-presence": {
+        "title": "Bir dəqiqə indiki anda ol",
+        "action": "Gündə bir dəfə adi bir fəaliyyətə bir dəqiqə tam diqqət verin və diqqətin nə vaxt yayındığını müşahidə edin."
+      },
+      "patch-curiosity-before-judgment": {
+        "title": "Mühakimə etməzdən əvvəl soruş",
+        "action": "Mühakimə yarandıqda fasilə verin və anlayışı artıra biləcək bir sual qurun."
+      },
+      "patch-coherence-check": {
+        "title": "İnanc, söz və hərəkəti yoxla",
+        "action": "Bir vacib vəziyyət seçin və inandığınızı, dediyinizi və etdiyinizi müqayisə edin. Özünüzü günahlandırmadan bir uyğunsuzluğu qeyd edin."
+      },
+      "patch-scheduled-reflection": {
+        "title": "Sakit refleksiya planlaşdır",
+        "action": "Bu həftə gündəlik, meditasiya və ya sakit düşüncə üçün cihazsız 10 dəqiqə ayırın."
+      },
+      "patch-question-one-belief": {
+        "title": "Bir inancı sorğula",
+        "action": "Güclü inandığınız bir fikir seçin və onu nəyin dəstəklədiyini, nəyin sorğulaya biləcəyini və nəyin qeyri-müəyyən qaldığını yazın."
+      }
+    }
+  },
+  "resources": {
+    "eyebrow": "Resurs kitabxanası",
+    "title": "Növbəti nəyi araşdırmaq istədiyinizi seçin.",
+    "intro": "Bədən, zehin, məna və ya formata görə süzgəcdən keçirin. Marağınızı çəkən kitab, təcrübə, video, kurs, alət və ya başqa resurs seçin. Siyahıya daxil edilmə klinik təsdiq deyil.",
+    "searchLabel": "Resurs kitabxanasında axtar",
+    "searchPlaceholder": "Başlıq, mövzu və ya formata görə axtar…",
+    "filterPillar": "Sütuna görə süzgəc",
+    "filterType": "Növə görə süzgəc",
+    "filterLanguage": "Dilə görə süzgəc",
+    "typeFilterLabel": "Formata görə süzgəc",
+    "allTypes": "Bütün növlər",
+    "typeGroups": {
+      "document": "Sənədlər",
+      "practice": "Təcrübələr",
+      "book": "Kitablar",
+      "course": "Kurslar",
+      "video": "Videolar",
+      "app": "Tətbiqlər",
+      "film": "Filmlər",
+      "presentation": "Təqdimatlar",
+      "website": "Veb-saytlar",
+      "music": "Musiqi",
+      "poetry": "Poeziya"
+    },
+    "resultsCount": "Araşdırmaq üçün {count} resurs",
+    "noResults": "Hələ bu süzgəclərə uyğun heç nə yoxdur.",
+    "clearFilters": "Süzgəcləri təmizlə",
+    "openResource": "Resursu aç",
+    "downloadResource": "Resursu yüklə",
+    "unknownAuthor": "Müəllif qeydə alınmayıb",
+    "types": {
+      "app": "Tətbiq",
+      "book": "Kitab",
+      "catalog": "Kataloq",
+      "course": "Kurs",
+      "document": "Sənəd",
+      "documentary": "Sənədli film",
+      "exercise": "Məşq",
+      "film": "Film",
+      "guide": "Bələdçi",
+      "lecture-series": "Mühazirə silsiləsi",
+      "music": "Musiqi",
+      "poetry": "Poeziya",
+      "practice": "Təcrübə",
+      "presentation": "Təqdimat",
+      "spreadsheet": "Elektron cədvəl",
+      "study-topic": "Öyrənmə mövzusu",
+      "video": "Video",
+      "video-series": "Video silsiləsi",
+      "website": "Veb-sayt",
+      "white-paper": "Ağ sənəd",
+      "article": "Məqalə",
+      "other": "Digər"
+    },
+    "suggest": {
+      "eyebrow": "Paylaşmağa dəyər bir resurs tanıyırsınız?",
+      "title": "Kiməsə faydalı növbəti addımı tapmaqda kömək edin.",
+      "description": "Kitab, təcrübə, video, kurs və ya alət təklif edin. Bu oflayn ilkin baxışda təklifiniz bu cihazda gözləmədə kimi saxlanılır və heç vaxt avtomatik yayımlanmır.",
+      "resourceTitle": "Resursun adı",
+      "pillar": "Hansı sütun daha uyğundur?",
+      "type": "Format",
+      "chooseType": "Format seçin",
+      "descriptionLabel": "Bu nədir?",
+      "url": "Resursun URL-i",
+      "tags": "Mövzular və ya teqlər",
+      "whyUseful": "Onu niyə tövsiyə edərdiniz?",
+      "email": "Əlaqə e-poçtu",
+      "titlePlaceholder": "Resursun adı",
+      "descriptionPlaceholder": "Resursu qısa təsvir edin",
+      "urlPlaceholder": "https://example.com",
+      "tagsPlaceholder": "diqqət, yuxu, məna",
+      "emailPlaceholder": "siz@example.com",
+      "submit": "Təklifi nəzərdən keçirilmək üçün saxla",
+      "success": "Bu cihazda gözləmədə kimi saxlanıldı. Təklif göndərilməyib və yayımlanmayıb.",
+      "error": "Məcburi sahələri doldurun və etibarlı http və ya https URL istifadə edin.",
+      "pending": "Nəzərdən keçirilmə gözlənilir",
+      "contributor": {
+        "revealLabel": "Bu resurs təsdiqlənərsə, adımı açıq göstərin.",
+        "revealHelp": "Anonim töhfə vermək üçün bunu seçməyin. Seçsəniz, aşağıdakı ad, keçid və qeyd resurs kartında görünə bilər.",
+        "nameLabel": "Açıq görünəcək ad",
+        "namePlaceholder": "Oxucuların görəcəyi ad",
+        "linkLabel": "Açıq profil və ya veb-sayt (istəyə bağlı)",
+        "linkPlaceholder": "https://example.com",
+        "readerMessageLabel": "Gələcək oxucular üçün qeyd (istəyə bağlı)",
+        "readerMessagePlaceholder": "Kimsə bu resursu açmazdan əvvəl nəyi bilməlidir?",
+        "privacy": "Təsdiqdən sonra yalnız seçdiyiniz ad, açıq keçid və oxuculara mesaj görünə bilər. E-poçtunuz yalnız nəzərdən keçirmə üçün istifadə olunur və heç vaxt göstərilmir. Bu yerli ilkin baxışda heç nə göndərilmir və yayımlanmır.",
+        "nameRequired": "Oxucuların görməsini istədiyiniz adı daxil edin.",
+        "linkInvalid": "Etibarlı http və ya https URL istifadə edin."
+      }
+    },
+    "contributor": {
+      "attribution": "{name} tərəfindən töhfə verilib",
+      "trigger": "{name} tərəfindən yazılmış qeydi oxu",
+      "messageLabel": "Niyə paylaşdı",
+      "messageHeading": "{name} tərəfindən qeyd",
+      "visitLink": "Töhfə verənin profilinə bax",
+      "close": "Töhfə verənin qeydini bağla"
+    },
+    "random": {
+      "button": "Mənim üçün birini seç",
+      "buttonAgain": "Başqasını seç",
+      "status": "Təsadüfi seçiminiz: {title}",
+      "empty": "Bu süzgəclərlə əlçatan resurs yoxdur.",
+      "ariaLabel": "Cari nəticələrdən təsadüfi resurs seç",
+      "badge": "Təsadüfi seçim"
+    }
+  },
+  "whitePaper": {
+    "eyebrow": "Tam çərçivə",
+    "title": "Self-Patching çərçivəsini bütövlükdə görün.",
+    "description": "Üç sütunun, beşaddımlı dövrün və Refleksiya İnventarının bir-biri ilə necə əlaqələndiyini, eləcə də fərq etdiyinizi kiçik və sınaqdan keçirilə bilən patch-ə necə çevirəcəyinizi oxuyun.",
+    "emailLabel": "E-poçt ünvanı (bu yerli demo üçün tələb olunur)",
+    "emailPlaceholder": "siz@example.com",
+    "languageLabel": "Seçilmiş dil",
+    "submit": "PDF-ə davam et",
+    "successTitle": "Ağ sənəd hazırdır.",
+    "successBody": "Hazır olduğunuzda PDF-i aça və ya yükləyə bilərsiniz.",
+    "download": "Ağ sənədi oxu",
+    "privacy": "E-poçtunuz yalnız bu yerli demoda giriş axınını sınaqdan keçirmək üçün istifadə olunur. O, bu brauzerdə qalır, heç yerə göndərilmir, marketinq üçün istifadə olunmur və refleksiyanızla əlaqələndirilmir.",
+    "invalidEmail": "Etibarlı e-poçt ünvanı daxil edin.",
+    "error": "Sorğu saxlanılmadı. Yenidən cəhd edin."
+  },
+  "contact": {
+    "eyebrow": "Suallar, ideyalar və əməkdaşlıq",
+    "title": "Sualınız və ya paylaşmağa dəyər bir töhfəniz var?",
+    "intro": "Rəy paylaşın, töhfə təklif edin, sual verin və ya Self-Patching ətrafında əməkdaşlıq imkanını araşdırın.",
+    "offlineTitle": "Yerli test rejimi",
+    "offlineNotice": "Bu ilkin baxış mesaj göndərə bilmir. Buraya daxil etdiyiniz hər şey yalnız test üçün bu brauzerdə saxlanılır.",
+    "disclaimer": "Yalnız test məlumatlarından istifadə edin. Məxfi, həssas, tibbi və ya digər şəxsi məlumat daxil etməyin.",
+    "submit": "Test mesajını yerli saxla",
+    "invalid": "Məcburi sahələri doldurun və etibarlı e-poçt ünvanı daxil edin.",
+    "successLocal": "Test üçün yerli saxlanıldı. Bu mesaj göndərilməyib.",
+    "successSession": "Yalnız bu sessiya üçün saxlanıldı. Mesaj göndərilməyib və səhifə bağlandıqda silinəcək.",
+    "storageLocal": "Saxlanılan mesajlar bu brauzerdə qalır və ötürülmür.",
+    "storageSession": "Brauzer yaddaşı əlçatan deyil, buna görə səhifə bağlandıqda bu mesaj silinəcək.",
+    "fields": {
+      "reason": "Nə etmək istərdiniz?",
+      "name": "Adınız",
+      "email": "E-poçt ünvanı",
+      "organization": "Təşkilat və ya icma (istəyə bağlı)",
+      "message": "Mesajınız"
+    },
+    "chooseReason": "Birini seçin",
+    "namePlaceholder": "Adınız",
+    "emailPlaceholder": "siz@example.com",
+    "organizationPlaceholder": "Təşkilat və ya icma",
+    "messagePlaceholder": "Nə paylaşmaq istərdiniz?",
+    "reasons": {
+      "question": "Sual vermək",
+      "feedback": "Rəy paylaşmaq",
+      "contribution": "Töhfə təklif etmək",
+      "collaboration": "Əməkdaşlıq imkanını araşdırmaq",
+      "other": "Digər"
+    }
+  },
+  "topics": {
+    "nutrition-awareness": "Qida seçiminin fərqindəliyi",
+    "balanced-nutrition": "Balanslı qidalanma",
+    "physical-activity": "Fiziki aktivlik",
+    "strength-flexibility": "Güc və elastiklik",
+    "body-signals": "Enerji, yorğunluq və gərginlik",
+    "sleep-quality": "Yuxunun keyfiyyəti və müntəzəmliyi",
+    "breathing-awareness": "Nəfəs fərqindəliyi",
+    "professional-checkup": "Peşəkar tibbi müayinə",
+    "early-warning-signals": "Bədənin ilkin siqnalları",
+    "physical-experiment-review": "Fiziki dəyişikliklərin nəzərdən keçirilməsi",
+    "thought-patterns": "Düşüncə nümunələri",
+    "source-verification": "Fərziyyələr və mənbələrin yoxlanması",
+    "learning-method": "Öyrənmə məqsədləri və metodları",
+    "cognitive-biases": "Koqnitiv qərəzlər",
+    "focus-attention": "Fokus və diqqət",
+    "uncertainty-response": "Qeyri-müəyyənliyə reaksiya",
+    "emotion-reason-balance": "Emosiya və rasional təhlil",
+    "values-alignment": "Dəyərlər və uzunmüddətli istiqamət",
+    "intellectual-reflection": "Öyrənmə refleksiyası",
+    "challenging-feedback": "Baxışı sorğulayan geribildirim",
+    "identity-beyond-roles": "Rollardan kənar kimlik",
+    "meaning-purpose": "Məna və məqsəd",
+    "values-daily-choices": "Dəyərlər və gündəlik seçimlər",
+    "uncertainty-loss-perspective": "Qeyri-müəyyənlik və itkidə baxış",
+    "connection": "Başqaları və həyatla bağlılıq",
+    "present-moment-awareness": "İndiki anın fərqindəliyi",
+    "compassion-vs-judgment": "Şəfqət və anlayış",
+    "belief-word-action-coherence": "İnanc, söz və hərəkətin uyğunluğu",
+    "introspection-solitude": "Daxili müşahidə və təklik",
+    "belief-inquiry": "İnancların sorğulanması"
+  },
+  "offlineUi": {
+    "meta": {
+      "title": "Self-Patching — Bir nümunəni gör. Kiçik bir dəyişiklik sına."
+    },
+    "a11y": {
+      "skip": "Əsas məzmuna keç",
+      "menu": "Naviqasiyanı aç"
+    },
+    "nav": {
+      "approach": "Necə işləyir",
+      "test": "Refleksiya",
+      "resources": "Resurslar",
+      "whitepaper": "Ağ sənəd"
+    },
+    "hero": {
+      "eyebrow": "Mənalı inkişaf üçün praktik çərçivə",
+      "title": "Öz istiqamətini tap, bir sahəni yaxşılaşdır və daha çox nəzarətdə hiss et.",
+      "lead": "Əvvəlcə tam sənədi oxu. Sonra bədən, zehin və mənaya aid seçilmiş kitab, alət, təcrübə və media resurslarını araşdır.",
+      "primaryCta": "Sənədi oxu",
+      "secondaryCta": "Resursları araşdır",
+      "pointOne": "Əvvəl oxu, sonra növbəti addımı seç",
+      "pointTwo": "Hesab tələb olunmur · oflayn demo",
+      "pointThree": "Diaqnoz deyil, inkişaf yönlü yanaşma",
+      "optionalSection": "İxtiyari refleksiya",
+      "optionalCta": "İstəsəniz, tez reflexiya edin",
+      "visualKicker": "Hər dəfə bir patch",
+      "visualCore": "əvvəlcə fərq et",
+      "visualNote": "Yeni dəlil yarandıqda istənilən addıma qayıdın.",
+      "scroll": "Necə işlədiyinə bax"
+    },
+    "cycle": {
+      "ariaLabel": "Self-Patching-in beşaddımlı öyrənmə dövrü",
+      "eyebrow": "Self-Patching dövrü",
+      "title": "Real həyatdan öyrənmək üçün beşaddımlı dövr.",
+      "intro": "Baş verəni müşahidə edin. Ona nəyin təsir edə biləcəyini düşünün. Bir şeyi tənzimləyin. Onu real şəraitdə tətbiq edin. Nəyin dəyişdiyini nəzərdən keçirin — sonra davam etmək, yenidən işləmək və ya dayandırmaq qərarını verin.",
+      "caption": "Patch vəd deyil, sınaqdır. Hər nəticə sizə məlumat verir.",
+      "stages": {
+        "observe": {
+          "title": "Müşahidə et",
+          "description": "Bədəninizdə, düşüncələrinizdə, hisslərinizdə, seçimlərinizdə və ya rutinlərinizdə təkrarlanan siqnalı yaxalayın."
+        },
+        "reflect": {
+          "title": "Düşün və mənalandır",
+          "description": "Ona nəyin təsir edə biləcəyini və hələ nəyi bilmədiyinizi soruşun."
+        },
+        "adjust": {
+          "title": "Tənzimlə",
+          "description": "Geri qaytara biləcəyiniz kiçik və aşağı riskli bir dəyişiklik seçin."
+        },
+        "practice": {
+          "title": "Tətbiq et",
+          "description": "Faydalı dəlil toplamaq üçün onu kifayət qədər ardıcıl sınaqdan keçirin."
+        },
+        "review": {
+          "title": "Nəzərdən keçir",
+          "description": "Öyrəndiklərinizə əsasən davam etdirin, yenidən işləyin və ya dayandırın."
+        }
+      }
+    },
+    "domains": {
+      "all": "Hamısı",
+      "physical": "Fiziki fərqindəlik",
+      "intellectual": "İntellektual fərqindəlik",
+      "existential": "Ekzistensial fərqindəlik",
+      "physicalShort": "Bədən",
+      "intellectualShort": "Zehin",
+      "existentialShort": "Məna"
+    },
+    "assessment": {
+      "introTitle": "30 sual. Təxminən 6–7 dəqiqə. Hesab tələb olunmur.",
+      "introBody": "Olmalı olduğunuzu düşündüyünüz insana görə deyil, adətən yaşadığınız təcrübəyə görə cavab verin. Sonda üç sahə üzrə məxfi profilinizi və nəzərdən keçirə biləcəyiniz bir neçə kiçik sınağı görəcəksiniz.",
+      "start": "Refleksiyama başla",
+      "back": "Geri",
+      "next": "Növbəti bənd",
+      "progress": "{count}% tamamlandı",
+      "finish": "Profilimi göstər",
+      "answerRequired": "Davam etməzdən əvvəl bir cavab seçin.",
+      "scale": {
+        "1": "Nadir hallarda doğrudur",
+        "2": "Arabir doğrudur",
+        "3": "Bəzən doğrudur",
+        "4": "Adətən doğrudur",
+        "5": "Davamlı olaraq doğrudur"
+      }
+    },
+    "results": {
+      "nextEyebrow": "Nəyə daha yaxından baxmağa dəyər ola bilər",
+      "nextTitle": "Başlamaq üçün kiçik bir sınaq seçin.",
+      "resourcesCta": "Əlaqəli resursları araşdır",
+      "restart": "Refleksiyanı yenidən keç",
+      "scoreNote": "Cavabların ortası · fərqindəlik balı deyil, refleksiya siqnalıdır",
+      "exploreArea": "Araşdırmaq üçün bir nümunə",
+      "defaultPatch": "Yeddi gün ərzində bir siqnalı müşahidə edin, kiçik bir dəyişiklik sınaqdan keçirin və öyrəndiklərinizi nəzərdən keçirin."
+    },
+    "resources": {
+      "filterLabel": "Sütuna görə süzgəc",
+      "accessNote": "Resurs və GitHub keçidləri üçün internet lazımdır.",
+      "empty": "Hələ bu süzgəclərə uyğun heç nə yoxdur.",
+      "clear": "Süzgəcləri təmizlə",
+      "count": "Araşdırmaq üçün {count} resurs",
+      "openExternal": "Resursu aç",
+      "openGitHub": "GitHub-da aç",
+      "openLocal": "Yerli mənbəni aç",
+      "viewCatalog": "Kataloq qeydinə bax",
+      "types": {
+        "resource": "Resurs"
+      }
+    },
+    "suggest": {
+      "eyebrow": "Paylaşmağa dəyər bir resurs tanıyırsınız?",
+      "title": "Kiməsə faydalı növbəti addımı tapmaqda kömək edin.",
+      "intro": "Kitab, təcrübə, video, kurs və ya alət təklif edin. Bu oflayn ilkin baxışda təklifiniz bu cihazda gözləmədə kimi saxlanılır və heç vaxt avtomatik yayımlanmır.",
+      "fields": {
+        "title": "Resursun adı",
+        "pillar": "Hansı sütun daha uyğundur?",
+        "type": "Format",
+        "description": "Bu nədir?",
+        "url": "Resursun URL-i (istəyə bağlı)",
+        "tags": "Mövzular və ya teqlər (istəyə bağlı)",
+        "why": "Onu niyə tövsiyə edərdiniz? (istəyə bağlı)",
+        "email": "Əlaqə e-poçtu (istəyə bağlı)"
+      },
+      "choose": "Birini seçin",
+      "chooseType": "Format seçin",
+      "tagsPlaceholder": "yuxu, diqqət, refleksiya",
+      "submit": "Təklifi nəzərdən keçirilmək üçün saxla",
+      "invalid": "Məcburi sahələri doldurun və etibarlı http və ya https URL istifadə edin.",
+      "success": "Bu cihazda gözləmədə kimi saxlanıldı. Təklif göndərilməyib və yayımlanmayıb.",
+      "successSession": "Bu sessiya üçün gözləmədə kimi saxlanıldı. Təklif göndərilməyib və yayımlanmayıb."
+    },
+    "download": {
+      "eyebrow": "Tam çərçivə",
+      "title": "Self-Patching çərçivəsini bütövlükdə görün.",
+      "intro": "Üç sütunun, beşaddımlı dövrün və Refleksiya İnventarının bir-biri ilə necə əlaqələndiyini, eləcə də fərq etdiyinizi kiçik və sınaqdan keçirilə bilən patch-ə necə çevirəcəyinizi oxuyun.",
+      "format": "PDF · İngilis dili",
+      "version": "Versiya 1.1 · May 2026",
+      "local": "Bu səhifə ilə oflayn əlçatandır",
+      "emailLabel": "E-poçt ünvanı (bu yerli demo üçün tələb olunur)",
+      "emailPlaceholder": "siz@example.com",
+      "submit": "PDF-ə davam et",
+      "privacy": "E-poçtunuz yalnız bu yerli demoda giriş axınını sınaqdan keçirmək üçün istifadə olunur. O, bu brauzerdə qalır, heç yerə göndərilmir, marketinq üçün istifadə olunmur və refleksiyanızla əlaqələndirilmir.",
+      "ready": "Ağ sənəd hazırdır.",
+      "downloadLink": "Ağ sənədi oxu",
+      "saveHint": "Brauzeriniz PDF-i açarsa, surətini saxlamaq üçün “Fərqli saxla” seçimindən istifadə edin.",
+      "invalid": "Yerli PDF-ə davam etmək üçün etibarlı e-poçt ünvanı daxil edin."
+    },
+    "storage": {
+      "local": "Yerli test rejimi: gözləmədə olan təkliflər bu brauzerdə və bu fayl məkanında qalır.",
+      "session": "Yalnız sessiya rejimi: brauzer yaddaşı əlçatan deyil, buna görə səhifə bağlandıqda gözləmədə olan qeydlər silinir."
+    },
+    "footer": {
+      "backToTop": "Səhifənin əvvəlinə qayıt ↑"
+    }
+  },
+  "hero": {
+    "optionalCta": "İstəsəniz, tez reflexiya edin",
+    "optionalSection": "İxtiyari refleksiya"
+  },
+  "footer": {
+    "boundary": "Self-Patching qeyri-terapevtik inkişaf yanaşmasıdır. O, peşəkar tibbi, psixoloji, psixiatrik və ya klinik xidməti əvəz etmir. Ondan özünüdiaqnostika və ya özünümüalicə üçün istifadə etməyin. Ehtiyac olduqda ixtisaslı mütəxəssis dəstəyinə müraciət edin.",
+    "copyright": "© {year} Self-Patching",
+    "privacy": "Məxfilik",
+    "sourceNote": "Kanonik Self-Patching çərçivəsi əsasında hazırlanıb."
+  }
+}

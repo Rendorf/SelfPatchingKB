@@ -1,0 +1,6 @@
+[core]
+project_name = "Self Patching"
+document_output_language = "English"
+
+[modules]
+gds = "disabled"

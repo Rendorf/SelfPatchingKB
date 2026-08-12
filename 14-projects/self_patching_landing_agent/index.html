@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f4f2ea">
+  <meta name="description" content="Read the Self-Patching white paper, explore curated resources by what you care about, and optionally start a private 30-prompt self-reflection.">
+  <title>Self-Patching — Notice one pattern. Try one small change.</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script defer src="./assets/data.generated.js"></script>
+  <script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Self-Patching home" data-i18n-aria="navigation.brandHome">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>Self-Patching</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
+        <span class="sr-only" data-menu-label data-i18n="navigation.openMenu">Open menu</span>
+        <span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-nav data-i18n-aria="navigation.primaryLabel">
+        <a href="#approach" data-i18n="nav.approach">How it works</a>
+        <a href="#download" data-i18n="nav.whitepaper">White paper</a>
+        <a href="#resources" data-i18n="nav.resources">Resources</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="language-switcher" aria-label="Language" data-i18n-aria="navigation.language">
+        <button type="button" data-language="en" aria-pressed="true">EN</button>
+        <button type="button" data-language="az" aria-pressed="false">AZ</button>
+        <button type="button" data-language="ru" aria-pressed="false">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section" id="home" data-route-section tabindex="-1">
+      <div class="shell hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">A practical framework for meaningful growth</p>
+          <h1 data-i18n="hero.title">Find direction, improve one area, and feel more in control.</h1>
+          <p class="hero-lead" data-i18n="hero.lead">Read the whole paper first. Then explore curated books, tools, practices, and media linked to body, mind, and meaning.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#download" data-i18n="hero.primaryCta">Read the paper</a>
+            <a class="button button-secondary" href="#resources" data-i18n="hero.secondaryCta">Explore resources</a>
+            <button class="text-link hero-resource-link" type="button" data-open-reflection aria-expanded="false" aria-controls="test">
+              <span data-i18n="hero.optionalCta">Optional: take a quick reflection first</span><span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <ul class="trust-list" aria-label="Key boundaries" data-i18n-aria="home.hero.boundariesLabel">
+            <li><span aria-hidden="true">01</span><span data-i18n="hero.pointOne">Read first, then decide your next step</span></li>
+            <li><span aria-hidden="true">02</span><span data-i18n="hero.pointTwo">No account · offline-first demo</span></li>
+            <li><span aria-hidden="true">03</span><span data-i18n="hero.pointThree">Developmental framing, not diagnosis</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="The five-stage Self-Patching cycle" data-i18n-aria="cycle.ariaLabel">
+          <div class="orbit-card">
+            <p class="orbit-kicker" data-i18n="hero.visualKicker">One patch at a time</p>
+            <div class="orbit" aria-hidden="true">
+              <div class="orbit-ring orbit-ring-outer"></div>
+              <div class="orbit-ring orbit-ring-inner"></div>
+              <div class="orbit-core"><span>SP</span><small data-i18n="hero.visualCore">notice first</small></div>
+              <span class="orbit-dot dot-one"></span>
+              <span class="orbit-dot dot-two"></span>
+              <span class="orbit-dot dot-three"></span>
+            </div>
+            <ol class="orbit-steps" data-cycle-mini></ol>
+            <p class="orbit-note" data-i18n="hero.visualNote">Return to any step when new evidence appears.</p>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#approach"><span data-i18n="hero.scroll">See how it works</span><span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="section approach" id="approach" data-route-section tabindex="-1">
+      <div class="shell">
+        <header class="section-heading reveal">
+          <p class="section-index">01 / <span data-i18n="nav.approach">How it works</span></p>
+          <div>
+            <p class="eyebrow" data-i18n="approach.eyebrow">How Self-Patching works</p>
+            <h2 data-i18n="approach.title">Turn what you notice into something you can test.</h2>
+            <p data-i18n="approach.intro">Self-Patching is a non-therapeutic framework for learning from your own experience. Use three lenses—body, mind, and meaning—then make one small, reversible adjustment and review what actually changes.</p>
+          </div>
+        </header>
+
+        <div class="pillar-grid" data-pillar-grid></div>
+
+        <div class="cycle-block reveal">
+          <div class="cycle-heading">
+            <div>
+              <p class="eyebrow" data-i18n="cycle.eyebrow">The Self-Patching loop</p>
+              <h3 data-i18n="cycle.title">A five-step loop for learning from real life.</h3>
+            </div>
+            <p data-i18n="cycle.intro">Observe what is happening. Reflect on what may be shaping it. Adjust one thing. Practice it in real conditions. Review what changed—and decide whether to continue, revise, or stop.</p>
+          </div>
+          <ol class="cycle-track" data-cycle-track></ol>
+          <p class="cycle-caption" data-i18n="cycle.caption">A patch is an experiment, not a promise. Every outcome gives you information.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reflection reflection--optional" id="test" data-route-section tabindex="-1" hidden>
+      <div class="shell reflection-shell">
+        <header class="reflection-heading reveal">
+          <p class="section-index light">02 / <span data-i18n="hero.optionalSection">Optional reflection</span></p>
+          <div>
+            <p class="eyebrow light" data-i18n="assessment.eyebrow">Your private starting point</p>
+            <h2 data-i18n="assessment.title">See what may be worth your attention right now.</h2>
+          </div>
+        </header>
+
+        <div class="assessment-stage reveal" data-assessment>
+          <div class="assessment-intro" data-assessment-intro>
+            <div class="intro-number" aria-hidden="true">30</div>
+            <div>
+              <h3 data-i18n="assessment.introTitle">30 prompts. About 6–7 minutes. No account.</h3>
+              <p data-i18n="assessment.introBody">Answer from your usual experience—not the version of yourself you think you should be. At the end, you’ll see a private profile across three domains and a few small experiments to consider.</p>
+              <div class="boundary-note">
+                <span aria-hidden="true">i</span>
+                <p data-i18n="assessment.disclaimer">The Self-Patching Inventory is a reflective developmental tool. It is not a clinical, medical, psychological, or psychometric diagnostic instrument.</p>
+              </div>
+              <button class="button button-light" type="button" data-start-assessment data-i18n="assessment.start">Start my reflection</button>
+            </div>
+          </div>
+
+          <div class="quiz" data-quiz hidden>
+            <div class="quiz-meta">
+              <p><span data-domain-label>Physical awareness</span> <span aria-hidden="true">·</span> <span data-question-count>1 / 30</span></p>
+              <p data-progress-copy>3% complete</p>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="30" aria-valuenow="1" aria-label="Assessment progress" data-progress data-i18n-aria="assessment.progressLabel">
+              <span></span>
+            </div>
+
+            <form data-question-form novalidate>
+              <fieldset class="question-fieldset">
+                <legend data-question-text tabindex="-1">Question</legend>
+                <div class="scale-options" data-scale-options aria-describedby="quiz-error"></div>
+              </fieldset>
+              <p class="quiz-error" id="quiz-error" role="alert" data-quiz-error hidden></p>
+              <div class="quiz-actions">
+                <button class="button button-ghost-light" type="button" data-previous-question data-i18n="assessment.back">Back</button>
+                <button class="button button-light" type="submit" data-next-question data-i18n="assessment.next">Next question</button>
+              </div>
+            </form>
+          </div>
+
+          <section class="results" data-results hidden aria-labelledby="results-title">
+            <header class="results-header">
+              <p class="eyebrow light" data-i18n="results.eyebrow">Your Reflection Profile</p>
+              <h3 id="results-title" tabindex="-1" data-i18n="results.title">A starting point—not a verdict.</h3>
+              <p data-i18n="results.disclaimer">This is a Reflection Profile, not a diagnosis or an objective measure of how self-aware you are. It can help you notice areas that may be worth exploring.</p>
+            </header>
+            <div class="score-grid" data-score-grid></div>
+            <div class="recommendation-block">
+              <div class="recommendation-heading">
+                <p class="eyebrow light" data-i18n="results.nextEyebrow">What may be worth a closer look</p>
+                <h4 data-i18n="results.nextTitle">Choose one small experiment to begin.</h4>
+              </div>
+              <div class="recommendation-grid" data-recommendations></div>
+            </div>
+            <div class="results-actions">
+              <a class="button button-light" href="#download" data-i18n="results.whitePaperCta">Get the white paper</a>
+              <a class="button button-ghost-light" href="#resources" data-i18n="results.resourcesCta">Explore related resources</a>
+              <button class="button button-ghost-light" type="button" data-restart-assessment data-i18n="results.restart">Retake the reflection</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section resources" id="resources" data-route-section tabindex="-1">
+      <div class="shell">
+        <header class="section-heading resources-heading reveal">
+          <p class="section-index">03 / <span data-i18n="nav.resources">Resources</span></p>
+          <div>
+            <p class="eyebrow" data-i18n="resources.eyebrow">Resource library</p>
+            <h2 data-i18n="resources.title">Choose what you want to explore next.</h2>
+            <p data-i18n="resources.intro">Filter by body, mind, meaning, or format. Browse books, practices, videos, courses, tools, and other resources for the question or pattern that interests you. Inclusion is not a clinical endorsement.</p>
+          </div>
+        </header>
+
+        <div class="resource-toolbar reveal">
+          <label class="search-field">
+            <span class="sr-only" data-i18n="resources.searchLabel">Search resources</span>
+            <span aria-hidden="true">⌕</span>
+            <input type="search" data-resource-search data-i18n-placeholder="resources.searchPlaceholder" placeholder="Search by title, topic, or format">
+          </label>
+          <div class="resource-filter-controls">
+            <div class="filter-group" role="group" aria-label="Filter by pillar" data-i18n-aria="resources.filterLabel">
+              <button type="button" class="is-active" data-resource-filter="all" aria-pressed="true" data-i18n="domains.all">All</button>
+              <button type="button" data-resource-filter="physical" aria-pressed="false" data-i18n="domains.physicalShort">Body</button>
+              <button type="button" data-resource-filter="intellectual" aria-pressed="false" data-i18n="domains.intellectualShort">Mind</button>
+              <button type="button" data-resource-filter="existential" aria-pressed="false" data-i18n="domains.existentialShort">Meaning</button>
+            </div>
+            <label class="type-filter" for="resource-type-filter">
+              <span data-i18n="resources.typeFilterLabel">Filter by resource type</span>
+              <select id="resource-type-filter" data-resource-type-filter>
+                <option value="all" data-i18n="resources.allTypes">All types</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="resource-summary" aria-live="polite" aria-atomic="true">
+          <p data-resource-count>0 resources</p>
+          <p data-i18n="resources.accessNote">External links need internet. Local source files open from this folder.</p>
+        </div>
+        <div class="resource-random reveal">
+          <button class="button button-random" type="button" data-random-resource data-i18n-aria="resources.random.ariaLabel" aria-label="Choose a random resource from the current results">
+            <span aria-hidden="true">✦</span>
+            <span data-random-resource-label data-i18n="resources.random.button">Show a random resource</span>
+          </button>
+          <p role="status" aria-live="polite" aria-atomic="true" data-random-status></p>
+        </div>
+        <div class="resource-grid" data-resource-grid></div>
+        <div class="empty-state" data-resource-empty hidden>
+          <p data-i18n="resources.empty">No resources match this search yet.</p>
+          <button type="button" class="text-link" data-clear-filters data-i18n="resources.clear">Clear filters</button>
+        </div>
+
+        <aside class="suggest-panel reveal" id="suggest">
+          <div>
+            <p class="eyebrow" data-i18n="suggest.eyebrow">Know a resource worth sharing?</p>
+            <h3 data-i18n="suggest.title">Help someone discover a useful next step.</h3>
+            <p data-i18n="suggest.intro">Suggest a book, practice, video, course, or tool. In this offline preview, your submission is saved as pending on this device and is never published automatically.</p>
+            <p class="storage-note" data-storage-note></p>
+          </div>
+
+          <form class="suggest-form" data-suggestion-form novalidate>
+            <label>
+              <span data-i18n="suggest.fields.title">Title</span><span aria-hidden="true"> *</span>
+              <input name="title" type="text" maxlength="180" required autocomplete="off">
+            </label>
+            <label>
+              <span data-i18n="suggest.fields.pillar">Pillar</span><span aria-hidden="true"> *</span>
+              <select name="pillar" required>
+                <option value="" data-i18n="suggest.choose">Choose one</option>
+                <option value="physical" data-i18n="domains.physical">Physical Awareness</option>
+                <option value="intellectual" data-i18n="domains.intellectual">Intellectual Awareness</option>
+                <option value="existential" data-i18n="domains.existential">Existential Awareness</option>
+                <option value="all" data-i18n="domains.all">All</option>
+              </select>
+            </label>
+            <label class="span-two">
+              <span data-i18n="suggest.fields.description">Description</span><span aria-hidden="true"> *</span>
+              <textarea name="description" rows="3" maxlength="1000" required></textarea>
+            </label>
+            <label>
+              <span data-i18n="suggest.fields.type">Resource type</span><span aria-hidden="true"> *</span>
+              <select name="type" data-suggestion-type required>
+                <option value="" data-i18n="suggest.chooseType">Choose a type</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="suggest.fields.url">URL (optional)</span>
+              <input name="url" type="url" inputmode="url" placeholder="https://">
+            </label>
+            <label>
+              <span data-i18n="suggest.fields.tags">Tags (optional)</span>
+              <input name="tags" type="text" maxlength="240" data-i18n-placeholder="suggest.tagsPlaceholder" placeholder="sleep, focus, reflection">
+            </label>
+            <label class="span-two">
+              <span data-i18n="suggest.fields.why">Why might it be useful? (optional)</span>
+              <textarea name="why" rows="2" maxlength="800"></textarea>
+            </label>
+            <label class="span-two">
+              <span data-i18n="suggest.fields.email">Your email (optional)</span>
+              <input name="email" type="email" autocomplete="email">
+            </label>
+            <label class="contributor-consent span-two">
+              <input name="contributorOptIn" type="checkbox" data-contributor-opt-in aria-controls="contributor-public-fields" aria-expanded="false">
+              <span>
+                <strong data-i18n="suggest.contributor.revealLabel">If approved, show me as a contributor on the resource card.</strong>
+                <small data-i18n="suggest.contributor.revealHelp">Off by default. Select this only if you want the name, link, and message you provide to become public after approval.</small>
+              </span>
+            </label>
+            <fieldset class="contributor-fields span-two" id="contributor-public-fields" data-contributor-fields hidden disabled>
+              <legend class="sr-only" data-i18n="suggest.contributor.revealLabel">Public contributor details</legend>
+              <div class="contributor-fields-grid">
+                <label>
+                  <span data-i18n="suggest.contributor.nameLabel">Display name</span><span aria-hidden="true"> *</span>
+                  <input name="contributorName" type="text" maxlength="120" autocomplete="name" data-i18n-placeholder="suggest.contributor.namePlaceholder" placeholder="Name shown on the resource card">
+                </label>
+                <label>
+                  <span data-i18n="suggest.contributor.linkLabel">Public profile or website (optional)</span>
+                  <input name="contributorUrl" type="url" inputmode="url" maxlength="2048" data-i18n-placeholder="suggest.contributor.linkPlaceholder" placeholder="https://example.com">
+                </label>
+                <label class="span-two">
+                  <span data-i18n="suggest.contributor.readerMessageLabel">Short message to readers (optional)</span>
+                  <textarea name="contributorMessage" rows="3" maxlength="320" data-i18n-placeholder="suggest.contributor.readerMessagePlaceholder" placeholder="What would you like readers to notice about this resource?"></textarea>
+                </label>
+              </div>
+              <p class="contributor-privacy" data-i18n="suggest.contributor.privacy">Only your chosen display name, public link, and reader message may appear after approval. Your email is used for review only and is never displayed. In this offline preview, nothing is sent or published.</p>
+            </fieldset>
+            <div class="form-footer span-two">
+              <p class="form-status" role="status" aria-live="polite" data-suggestion-status></p>
+              <button class="button button-primary" type="submit" data-i18n="suggest.submit">Save suggestion for review</button>
+            </div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" data-route-section tabindex="-1" aria-labelledby="contact-title">
+      <div class="shell">
+        <header class="section-heading contact-heading reveal">
+          <p class="section-index">04 / <span data-i18n="nav.contact">Contact</span></p>
+          <div>
+            <p class="eyebrow" data-i18n="contact.eyebrow">Questions, ideas, and collaboration</p>
+            <h2 id="contact-title" data-i18n="contact.title">Have a question—or something worth contributing?</h2>
+            <p data-i18n="contact.intro">Share feedback, propose a contribution, ask a question, or explore a collaboration around Self-Patching.</p>
+          </div>
+        </header>
+
+        <div class="contact-panel reveal">
+          <div class="contact-context">
+            <div class="contact-orbit" aria-hidden="true">
+              <span></span><span></span><span></span>
+              <strong>SP</strong>
+            </div>
+            <div class="contact-mode">
+              <p class="eyebrow light" data-i18n="contact.offlineTitle">Local test mode</p>
+              <p data-i18n="contact.offlineNotice">This preview cannot send messages. Anything entered here is saved only in this browser for testing.</p>
+              <p class="contact-storage-note" data-contact-storage-note></p>
+            </div>
+            <p class="contact-disclaimer" data-i18n="contact.disclaimer">Use test details only. Do not enter confidential, sensitive, medical, or other personal information.</p>
+          </div>
+
+          <form class="contact-form" data-contact-form novalidate>
+            <label>
+              <span data-i18n="contact.fields.name">Your name</span><span aria-hidden="true"> *</span>
+              <input name="name" type="text" maxlength="140" autocomplete="name" required data-i18n-placeholder="contact.namePlaceholder" placeholder="Your name">
+            </label>
+            <label>
+              <span data-i18n="contact.fields.email">Email address</span><span aria-hidden="true"> *</span>
+              <input name="email" type="email" maxlength="254" autocomplete="email" required data-i18n-placeholder="contact.emailPlaceholder" placeholder="you@example.com">
+            </label>
+            <label>
+              <span data-i18n="contact.fields.reason">Reason for writing</span><span aria-hidden="true"> *</span>
+              <select name="reason" required>
+                <option value="" data-i18n="contact.chooseReason">Choose one</option>
+                <option value="question" data-i18n="contact.reasons.question">Ask a question</option>
+                <option value="feedback" data-i18n="contact.reasons.feedback">Share feedback</option>
+                <option value="contribution" data-i18n="contact.reasons.contribution">Propose a contribution</option>
+                <option value="collaboration" data-i18n="contact.reasons.collaboration">Explore collaboration</option>
+                <option value="other" data-i18n="contact.reasons.other">Something else</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="contact.fields.organization">Organization (optional)</span>
+              <input name="organization" type="text" maxlength="180" autocomplete="organization" data-i18n-placeholder="contact.organizationPlaceholder" placeholder="Organization or community">
+            </label>
+            <label class="span-two">
+              <span data-i18n="contact.fields.message">Message</span><span aria-hidden="true"> *</span>
+              <textarea name="message" rows="6" maxlength="3000" required data-i18n-placeholder="contact.messagePlaceholder" placeholder="What would you like to discuss?"></textarea>
+            </label>
+            <div class="form-footer span-two">
+              <p class="form-status" role="status" aria-live="polite" data-contact-status></p>
+              <button class="button button-primary" type="submit" data-i18n="contact.submit">Save test message locally</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download" id="download" data-route-section tabindex="-1">
+      <div class="shell">
+        <div class="download-card reveal">
+          <div class="download-copy">
+            <p class="section-index light">05 / <span data-i18n="nav.whitepaper">White paper</span></p>
+            <p class="eyebrow light" data-i18n="download.eyebrow">The complete framework</p>
+            <h2 data-i18n="download.title">See the whole Self-Patching framework.</h2>
+            <p data-i18n="download.intro">Read how the three pillars, the five-step loop, and the Reflection Inventory fit together—and how to turn what you notice into a small, testable patch.</p>
+            <ul class="download-facts">
+              <li><span data-i18n="download.format">PDF · English</span></li>
+              <li><span data-i18n="download.version">Version 1.1 · May 2026</span></li>
+              <li><span data-i18n="download.local">Stored locally with this site</span></li>
+            </ul>
+          </div>
+
+          <div class="download-form-wrap">
+            <form data-download-form novalidate>
+              <label for="download-email" data-i18n="download.emailLabel">Email address (required for this local demo)</label>
+              <div class="email-row">
+                <input id="download-email" name="email" type="email" autocomplete="email" required data-i18n-placeholder="download.emailPlaceholder" placeholder="you@example.com">
+                <button class="button button-accent" type="submit" data-i18n="download.submit">Continue to the PDF</button>
+              </div>
+              <p class="form-hint" data-i18n="download.privacy">This demo saves your email only in this browser to test the access flow. It is not sent, used for marketing, or connected to your reflection.</p>
+              <p class="form-status" role="status" aria-live="polite" data-download-status></p>
+            </form>
+            <div class="download-ready" data-download-ready hidden>
+              <span class="download-check" aria-hidden="true">✓</span>
+              <div>
+                <p data-i18n="download.ready">The white paper is ready.</p>
+                <a class="button button-accent" href="./assets/downloads/Self-Patching-White-Paper-v1.1.pdf" download="Self-Patching-White-Paper-v1.1.pdf" data-i18n="download.downloadLink">Read the white paper</a>
+                <small data-i18n="download.saveHint">If your browser opens the PDF, use Save As to keep a copy.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>Self-Patching</span></a>
+      <p data-i18n="footer.boundary">Self-Patching is a non-therapeutic developmental approach. It does not replace professional medical, psychological, psychiatric, or clinical care. Do not use it for self-diagnosis or self-treatment. Seek qualified professional support when needed.</p>
+      <div class="footer-meta">
+        <p>© <span data-current-year>2026</span> Vusal Khalilov</p>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="#home" data-i18n="footer.backToTop">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast></div>
+  <noscript>
+    <div class="noscript">This local experience needs JavaScript enabled to load its bundled content and content cards.</div>
+  </noscript>
+</body>
+</html>

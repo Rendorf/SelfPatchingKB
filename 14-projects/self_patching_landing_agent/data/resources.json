@@ -1,0 +1,1132 @@
+{
+  "version": "1.1",
+  "status": "illustrative",
+  "notice": {
+    "en": "These resources are suggested for exploration. Inclusion is not scientific validation or endorsement. External availability, pricing, privacy, and platform support have not been verified.",
+    "az": "Bu resurslar araşdırmaq üçün təklif olunur. Siyahıya daxil edilməsi elmi təsdiq və ya tövsiyə demək deyil. Xarici resursların mövcudluğu, qiyməti, məxfiliyi və platforma dəstəyi yoxlanılmayıb.",
+    "ru": "Эти ресурсы предложены для ознакомления. Включение в список не означает научную валидацию или одобрение. Доступность, цена, конфиденциальность и поддержка платформ внешних ресурсов не проверялись."
+  },
+  "typeGroups": [
+    {
+      "id": "document",
+      "types": ["guide", "document", "white-paper", "spreadsheet", "catalog"]
+    },
+    {
+      "id": "practice",
+      "types": ["practice", "exercise", "study-topic"]
+    },
+    {
+      "id": "book",
+      "types": ["book"]
+    },
+    {
+      "id": "course",
+      "types": ["course", "lecture-series"]
+    },
+    {
+      "id": "video",
+      "types": ["video", "video-series"]
+    },
+    {
+      "id": "app",
+      "types": ["app"]
+    },
+    {
+      "id": "film",
+      "types": ["film", "documentary"]
+    },
+    {
+      "id": "presentation",
+      "types": ["presentation"]
+    },
+    {
+      "id": "website",
+      "types": ["website"]
+    },
+    {
+      "id": "music",
+      "types": ["music"]
+    },
+    {
+      "id": "poetry",
+      "types": ["poetry"]
+    }
+  ],
+  "submissionTypes": [
+    "document",
+    "practice",
+    "book",
+    "course",
+    "video",
+    "app",
+    "film",
+    "presentation",
+    "website",
+    "music",
+    "poetry",
+    "article",
+    "other"
+  ],
+  "resources": [
+    {
+      "id": "self-patching-white-paper",
+      "title": {
+        "en": "Self Patching: An Approach to Awareness and Development",
+        "az": "Self Patching: Şüurluluq və İnkişafa Yanaşma",
+        "ru": "Self Patching: подход к осознанности и развитию"
+      },
+      "description": {
+        "en": "Vusal Khalilov's source white paper covering the three awareness domains, the Awareness Growth System, and the Self-Patching Inventory.",
+        "az": "Vüsal Xəlilovun üç şüurluluq sahəsini, Şüurluluğun İnkişaf Sistemini və Self-Patching İnventarını əhatə edən ilkin ağ sənədi.",
+        "ru": "Исходный аналитический документ Вусала Халилова о трёх областях осознанности, Системе развития осознанности и Инвентаре Self-Patching."
+      },
+      "pillar": "all",
+      "tags": ["framework", "inventory", "growth-cycle", "reflection", "physical-awareness", "intellectual-awareness", "existential-awareness"],
+      "type": "white-paper",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/09-source/Self_Patching_Presentation/Копия Self_Patching_Approach_v.1.2.docx"
+    },
+    {
+      "id": "student-session-60-az",
+      "title": {
+        "en": "Self-Patching for Students — 60-Minute Session",
+        "az": "Tələbələr üçün Self-Patching — 60 dəqiqəlik sessiya",
+        "ru": "Self-Patching для студентов — 60-минутная сессия"
+      },
+      "description": {
+        "en": "A 22-slide Azerbaijani student session presented by Vüsal Xəlilov, connecting Design Thinking with a small seven-day personal experiment.",
+        "az": "Vüsal Xəlilovun təqdim etdiyi, dizayn düşüncəsini kiçik yeddi günlük şəxsi eksperimentlə birləşdirən 22 slaydlıq tələbə sessiyası.",
+        "ru": "Азербайджанская студенческая сессия Вюсала Халилова из 22 слайдов, связывающая дизайн-мышление с небольшим семидневным личным экспериментом."
+      },
+      "pillar": "all",
+      "tags": ["students", "design-thinking", "growth-cycle", "micro-patch", "reflection", "practice", "review"],
+      "type": "presentation",
+      "access": "github",
+      "language": ["az"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/09-source/Self_Patching_Presentation/Self_Patching_Telebeler_60_deqiqe_AZ.pptx"
+    },
+    {
+      "id": "design-thinking-feedback-deck-az",
+      "title": {
+        "en": "Design Thinking and Self-Patching",
+        "az": "Dizayn düşüncəsi və Self-Patching",
+        "ru": "Дизайн-мышление и Self-Patching"
+      },
+      "description": {
+        "en": "A compact 11-slide Azerbaijani session presented by Vüsal Xəlilov that maps Design Thinking to the Awareness Growth System.",
+        "az": "Vüsal Xəlilovun təqdim etdiyi, dizayn düşüncəsini Şüurluluğun İnkişaf Sistemi ilə əlaqələndirən yığcam 11 slaydlıq sessiya.",
+        "ru": "Краткая азербайджанская сессия Вюсала Халилова из 11 слайдов, сопоставляющая дизайн-мышление с Системой развития осознанности."
+      },
+      "pillar": "all",
+      "tags": ["design-thinking", "growth-cycle", "micro-patch", "reflection", "practice", "review"],
+      "type": "presentation",
+      "access": "github",
+      "language": ["az"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/09-source/Self_Patching_Presentation/Self_Patching_Design_Thinking_Feedback_Slides.pptx"
+    },
+    {
+      "id": "self-patching-resource-library",
+      "title": {
+        "en": "Self-Patching Resource Library",
+        "az": "Self-Patching Resurs Kitabxanası",
+        "ru": "Библиотека ресурсов Self-Patching"
+      },
+      "description": {
+        "en": "The source-derived catalog of books, applications, courses, videos, films, music, poetry, and study topics.",
+        "az": "Kitablar, tətbiqlər, kurslar, videolar, filmlər, musiqi, poeziya və öyrənmə mövzularından ibarət mənbə əsaslı kataloq.",
+        "ru": "Каталог на основе исходных материалов: книги, приложения, курсы, видео, фильмы, музыка, поэзия и темы для изучения."
+      },
+      "pillar": "all",
+      "tags": ["catalog", "books", "apps", "courses", "videos", "films", "music", "poetry", "study-topics"],
+      "type": "catalog",
+      "access": "github",
+      "language": ["multi"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/README.md"
+    },
+    {
+      "id": "physical-awareness-guide",
+      "title": {
+        "en": "Physical Awareness Guide",
+        "az": "Fiziki Şüurluluq Bələdçisi",
+        "ru": "Руководство по физической осознанности"
+      },
+      "description": {
+        "en": "The canonical chapter on nourishment, movement, strength, flexibility, sleep, breathing, body signals, and appropriate professional care.",
+        "az": "Qidalanma, hərəkət, güc, elastiklik, yuxu, nəfəs, bədən siqnalları və uyğun peşəkar qayğı haqqında kanonik bölmə.",
+        "ru": "Канонический раздел о питании, движении, силе, гибкости, сне, дыхании, сигналах тела и уместной профессиональной помощи."
+      },
+      "pillar": "physical",
+      "tags": ["physical-awareness", "nutrition", "food-choices", "balanced-nutrition", "movement", "physical-activity", "exercise", "strength", "flexibility", "mobility", "body-signals", "energy", "fatigue", "tension", "sleep", "recovery", "breathing", "stress", "self-regulation", "professional-care", "check-up", "prevention", "early-warning", "pain", "physical-review"],
+      "type": "guide",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/03-domains/physical.md"
+    },
+    {
+      "id": "physical-awareness-habits",
+      "title": {
+        "en": "Physical Awareness Habits",
+        "az": "Fiziki Şüurluluq Vərdişləri",
+        "ru": "Привычки физической осознанности"
+      },
+      "description": {
+        "en": "Seven source-derived candidate habits for body check-ins, movement, hydration, mindful eating, sleep, breathing, and weekly review.",
+        "az": "Bədən yoxlaması, hərəkət, su qəbulu, şüurlu yemək, yuxu, nəfəs və həftəlik baxış üçün mənbədən götürülmüş yeddi namizəd vərdiş.",
+        "ru": "Семь предложенных в источнике привычек: проверка состояния тела, движение, вода, осознанное питание, сон, дыхание и еженедельный обзор."
+      },
+      "pillar": "physical",
+      "tags": ["physical-awareness", "mindful-eating", "movement", "physical-activity", "hydration", "sleep", "recovery", "breathing", "body-signals", "energy", "fatigue", "tension", "early-warning", "micro-patch", "physical-review", "routine"],
+      "type": "practice",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/10-habits/physical.md"
+    },
+    {
+      "id": "intellectual-awareness-guide",
+      "title": {
+        "en": "Intellectual Awareness Guide",
+        "az": "İntellektual Şüurluluq Bələdçisi",
+        "ru": "Руководство по интеллектуальной осознанности"
+      },
+      "description": {
+        "en": "The canonical chapter on learning, emotional regulation, cognitive bias, critical thinking, focus, and values alignment.",
+        "az": "Öyrənmə, emosional tənzimləmə, koqnitiv qərəz, tənqidi düşüncə, diqqət və dəyərlərlə uyğunluq haqqında kanonik bölmə.",
+        "ru": "Канонический раздел об обучении, эмоциональной регуляции, когнитивных искажениях, критическом мышлении, внимании и согласованности с ценностями."
+      },
+      "pillar": "intellectual",
+      "tags": ["intellectual-awareness", "thought-patterns", "metacognition", "assumptions", "source-verification", "critical-thinking", "learning", "learning-goals", "study-methods", "adaptability", "cognitive-bias", "decision-making", "focus", "attention", "distraction", "uncertainty", "curiosity", "emotional-reactivity", "emotional-regulation", "rational-analysis", "values", "direction", "alignment", "reflection", "learning-review", "feedback", "dialogue", "perspective"],
+      "type": "guide",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/03-domains/intellectual.md"
+    },
+    {
+      "id": "intellectual-awareness-habits",
+      "title": {
+        "en": "Intellectual Awareness Habits",
+        "az": "İntellektual Şüurluluq Vərdişləri",
+        "ru": "Привычки интеллектуальной осознанности"
+      },
+      "description": {
+        "en": "Seven source-derived candidate habits for learning, reflection, bias checks, prioritization, information intake, synthesis, and feedback.",
+        "az": "Öyrənmə, refleksiya, qərəz yoxlaması, prioritetləşdirmə, informasiya qəbulu, sintez və rəy üçün mənbədən götürülmüş yeddi namizəd vərdiş.",
+        "ru": "Семь предложенных в источнике привычек для обучения, рефлексии, проверки искажений, приоритизации, информационного потребления, обобщения и обратной связи."
+      },
+      "pillar": "intellectual",
+      "tags": ["intellectual-awareness", "learning", "learning-goals", "study-methods", "reflection", "learning-review", "cognitive-bias", "assumptions", "focus", "attention", "distraction", "feedback", "dialogue", "perspective", "micro-patch"],
+      "type": "practice",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/10-habits/intellectual.md"
+    },
+    {
+      "id": "existential-awareness-guide",
+      "title": {
+        "en": "Existential Awareness Guide",
+        "az": "Ekzistensial Şüurluluq Bələdçisi",
+        "ru": "Руководство по экзистенциальной осознанности"
+      },
+      "description": {
+        "en": "The canonical non-religious chapter on identity, meaning, purpose, presence, philosophy, truth-seeking, and reflection.",
+        "az": "Kimlik, məna, məqsəd, indiki anda olmaq, fəlsəfə, həqiqət axtarışı və refleksiya haqqında qeyri-dini kanonik bölmə.",
+        "ru": "Канонический нерелигиозный раздел об идентичности, смысле, цели, присутствии, философии, поиске истины и рефлексии."
+      },
+      "pillar": "existential",
+      "tags": ["existential-awareness", "identity", "roles", "self-perception", "purpose", "meaning", "direction", "values", "daily-choices", "alignment", "uncertainty", "loss", "perspective", "stoicism", "connection", "belonging", "broader-context", "mindfulness", "presence", "attention", "compassion", "empathy", "non-judgment", "coherence", "integrity", "values-action", "introspection", "meditation", "solitude", "beliefs", "truth", "openness", "philosophy", "reflection"],
+      "type": "guide",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/03-domains/existential.md"
+    },
+    {
+      "id": "existential-awareness-habits",
+      "title": {
+        "en": "Existential Awareness Habits",
+        "az": "Ekzistensial Şüurluluq Vərdişləri",
+        "ru": "Привычки экзистенциальной осознанности"
+      },
+      "description": {
+        "en": "Seven source-derived candidate habits for silence, gratitude, purpose, compassion, presence, philosophy, and reconnection.",
+        "az": "Sükut, minnətdarlıq, məqsəd, şəfqət, indiki anda olmaq, fəlsəfə və yenidən əlaqə üçün mənbədən götürülmüş yeddi namizəd vərdiş.",
+        "ru": "Семь предложенных в источнике привычек для тишины, благодарности, цели, сострадания, присутствия, философии и восстановления связи."
+      },
+      "pillar": "existential",
+      "tags": ["existential-awareness", "purpose", "meaning", "values", "alignment", "connection", "mindfulness", "presence", "compassion", "empathy", "non-judgment", "coherence", "integrity", "introspection", "meditation", "solitude", "philosophy", "reflection", "micro-patch"],
+      "type": "practice",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/10-habits/existential.md"
+    },
+    {
+      "id": "exercises-and-study-topics",
+      "title": {
+        "en": "Exercises and Study Topics",
+        "az": "Tapşırıqlar və Öyrənmə Mövzuları",
+        "ru": "Упражнения и темы для изучения"
+      },
+      "description": {
+        "en": "Source-derived exercises on Kaizen, values, feedback, cognitive bias, problem solving, Ikigai, mindfulness, and future-self reflection.",
+        "az": "Kayzen, dəyərlər, rəy, koqnitiv qərəz, problem həlli, İkigai, zehinlilik və gələcək mənlik refleksiyası üzrə mənbə əsaslı tapşırıqlar.",
+        "ru": "Упражнения из исходных материалов о кайдзен, ценностях, обратной связи, когнитивных искажениях, решении проблем, икигай, осознанности и размышлении о будущем «я»."
+      },
+      "pillar": "all",
+      "tags": ["exercise", "study-topics", "kaizen", "micro-patch", "physical-review", "values", "alignment", "feedback", "dialogue", "cognitive-bias", "critical-thinking", "problem-solving", "ikigai", "meaning", "purpose", "mindfulness", "reflection"],
+      "type": "exercise",
+      "access": "github",
+      "language": ["multi"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/exercises-and-study-topics.md"
+    },
+    {
+      "id": "resource-appendix-source",
+      "title": {
+        "en": "Foundational Habits and Recommended Resources",
+        "az": "Təməl Vərdişlər və Tövsiyə Olunan Resurslar",
+        "ru": "Базовые привычки и рекомендуемые ресурсы"
+      },
+      "description": {
+        "en": "The original Word appendix from which the habit and resource libraries were derived.",
+        "az": "Vərdiş və resurs kitabxanalarının hazırlandığı ilkin Word əlavəsi.",
+        "ru": "Исходное приложение Word, на основе которого созданы библиотеки привычек и ресурсов."
+      },
+      "pillar": "all",
+      "tags": ["source", "habits", "resources", "books", "courses", "films", "exercises"],
+      "type": "document",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/09-source/uploads/Self Patching Resources(1).docx"
+    },
+    {
+      "id": "resource-catalog-source",
+      "title": {
+        "en": "Self-Patching Resources — Source Catalog",
+        "az": "Self-Patching Resursları — İlkin Kataloq",
+        "ru": "Ресурсы Self-Patching — исходный каталог"
+      },
+      "description": {
+        "en": "The original spreadsheet catalog preserved for provenance.",
+        "az": "Mənbə izlənəbilənliyi üçün qorunan ilkin elektron cədvəl kataloqu.",
+        "ru": "Исходный табличный каталог, сохранённый для подтверждения происхождения данных."
+      },
+      "pillar": "all",
+      "tags": ["source", "catalog", "resources"],
+      "type": "spreadsheet",
+      "access": "github",
+      "language": ["multi"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/09-source/uploads/Self Patching Resources(1).xlsx"
+    },
+    {
+      "id": "program-source-workbook",
+      "title": {
+        "en": "Self-Patching Program — Source Workbook",
+        "az": "Self-Patching Proqramı — İlkin İş Kitabı",
+        "ru": "Программа Self-Patching — исходная рабочая книга"
+      },
+      "description": {
+        "en": "The original workbook connecting program chapters with resources, exercises, and discussion prompts.",
+        "az": "Proqram bölmələrini resurslar, tapşırıqlar və müzakirə sualları ilə əlaqələndirən ilkin iş kitabı.",
+        "ru": "Исходная рабочая книга, связывающая разделы программы с ресурсами, упражнениями и вопросами для обсуждения."
+      },
+      "pillar": "all",
+      "tags": ["source", "program", "exercises", "discussion-prompts"],
+      "type": "spreadsheet",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/09-source/uploads/Self Patching Program(1).xlsx"
+    },
+    {
+      "id": "lifespan",
+      "title": {"en": "Lifespan — David Sinclair", "az": "Lifespan — David Sinclair", "ru": "LifeSpan — Дэвид Синклер"},
+      "description": {"en": "A source-listed book by David Sinclair for Physical Awareness exploration.", "az": "David Sinclairın Fiziki Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Дэвида Синклера из исходного каталога для изучения физической осознанности."},
+      "pillar": "physical",
+      "tags": ["book", "physical-awareness", "longevity"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "younger-you",
+      "title": {"en": "Younger You", "az": "Younger You", "ru": "Younger You"},
+      "description": {"en": "A book title connected to the program's nutrition chapter; the source catalog does not identify its author or edition.", "az": "Proqramın qidalanma bölməsi ilə əlaqələndirilən kitab adı; mənbə kataloqu müəllifi və ya nəşri göstərmir.", "ru": "Название книги, связанное с разделом программы о питании; исходный каталог не указывает автора или издание."},
+      "pillar": "physical",
+      "tags": ["book", "physical-awareness", "nutrition", "food-choices", "balanced-nutrition"],
+      "type": "book",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "seven-habits",
+      "title": {"en": "The 7 Habits of Highly Effective People — Stephen R. Covey", "az": "The 7 Habits of Highly Effective People — Stephen R. Covey", "ru": "7 навыков высокоэффективных людей — Стивен Р. Кови"},
+      "description": {"en": "A source-listed book by Stephen R. Covey for Intellectual Awareness exploration.", "az": "Stephen R. Coveynin İntellektual Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Стивена Р. Кови из исходного каталога для изучения интеллектуальной осознанности."},
+      "pillar": "intellectual",
+      "tags": ["book", "intellectual-awareness", "habits", "values", "direction", "alignment"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "getting-things-done",
+      "title": {"en": "Getting Things Done — David Allen", "az": "Getting Things Done — David Allen", "ru": "Getting Things Done — Дэвид Аллен"},
+      "description": {"en": "A source-listed book by David Allen for Intellectual Awareness exploration.", "az": "David Allenin İntellektual Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Дэвида Аллена из исходного каталога для изучения интеллектуальной осознанности."},
+      "pillar": "intellectual",
+      "tags": ["book", "intellectual-awareness", "focus", "attention", "organization"],
+      "type": "book",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "emotional-intelligence",
+      "title": {"en": "Emotional Intelligence — Daniel Goleman", "az": "Emotional Intelligence — Daniel Goleman", "ru": "Эмоциональный интеллект — Дэниел Гоулман"},
+      "description": {"en": "A source-listed book by Daniel Goleman for Intellectual Awareness exploration.", "az": "Daniel Golemanın İntellektual Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Дэниела Гоулмана из исходного каталога для изучения интеллектуальной осознанности."},
+      "pillar": "intellectual",
+      "tags": ["book", "intellectual-awareness", "emotional-regulation", "emotional-reactivity", "empathy", "self-regulation", "rational-analysis"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "atomic-habits",
+      "title": {"en": "Atomic Habits — James Clear", "az": "Atomic Habits — James Clear", "ru": "Atomic Habits — Джеймс Клир"},
+      "description": {"en": "A source-listed book by James Clear for Intellectual Awareness exploration.", "az": "James Clearın İntellektual Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Джеймса Клира из исходного каталога для изучения интеллектуальной осознанности."},
+      "pillar": "intellectual",
+      "tags": ["book", "intellectual-awareness", "habits", "focus", "attention", "micro-patch"],
+      "type": "book",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "five-dysfunctions-team",
+      "title": {"en": "The Five Dysfunctions of a Team — Patrick Lencioni", "az": "The Five Dysfunctions of a Team — Patrick Lencioni", "ru": "The Five Dysfunctions of a Team — Патрик Ленсиони"},
+      "description": {"en": "A source-listed book by Patrick Lencioni for Intellectual Awareness exploration.", "az": "Patrick Lencioninin İntellektual Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Патрика Ленсиони из исходного каталога для изучения интеллектуальной осознанности."},
+      "pillar": "intellectual",
+      "tags": ["book", "intellectual-awareness", "feedback", "dialogue", "perspective", "teamwork"],
+      "type": "book",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "sapiens",
+      "title": {"en": "Sapiens: A Brief History of Humankind — Yuval Noah Harari", "az": "Sapiens: A Brief History of Humankind — Yuval Noah Harari", "ru": "Сапиенс — Юваль Ной Харари"},
+      "description": {"en": "A source-listed book by Yuval Noah Harari for Intellectual Awareness exploration.", "az": "Yuval Noah Hararinin İntellektual Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Юваля Ноя Харари из исходного каталога для изучения интеллектуальной осознанности."},
+      "pillar": "intellectual",
+      "tags": ["book", "intellectual-awareness", "learning", "perspective"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "chimp-paradox",
+      "title": {"en": "The Chimp Paradox — Steve Peters", "az": "The Chimp Paradox — Steve Peters", "ru": "Парадокс Шимпанзе — Стив Питерс"},
+      "description": {"en": "A source-listed book by Steve Peters for Intellectual Awareness exploration.", "az": "Steve Petersin İntellektual Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Стива Питерса из исходного каталога для изучения интеллектуальной осознанности."},
+      "pillar": "intellectual",
+      "tags": ["book", "intellectual-awareness", "thought-patterns", "metacognition", "emotional-regulation", "self-regulation"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "meditations",
+      "title": {"en": "Meditations — Marcus Aurelius", "az": "Meditations — Marcus Aurelius", "ru": "Размышления — Марк Аврелий"},
+      "description": {"en": "A source-listed book by Marcus Aurelius for Existential Awareness exploration.", "az": "Marcus Aureliusun Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Марка Аврелия из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "stoicism", "philosophy", "reflection", "uncertainty", "perspective", "beliefs", "truth"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "inner-engineering-book",
+      "title": {"en": "Inner Engineering — Sadhguru", "az": "Inner Engineering — Sadhguru", "ru": "Внутренняя инженерия — Садхгуру"},
+      "description": {"en": "A source-listed book by Sadhguru for Existential Awareness exploration.", "az": "Sadhgurunun Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Садхгуру из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "reflection", "meaning", "presence"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "wherever-you-go",
+      "title": {"en": "Wherever You Go, There You Are — Jon Kabat-Zinn", "az": "Wherever You Go, There You Are — Jon Kabat-Zinn", "ru": "Куда бы ты ни шёл, ты уже там — Джон Кабат-Зинн"},
+      "description": {"en": "A source-listed book by Jon Kabat-Zinn for Existential Awareness exploration.", "az": "Jon Kabat-Zinnin Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Джона Кабат-Зинна из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "mindfulness", "presence", "reflection", "introspection"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "middle-feel-light",
+      "title": {"en": "And in the Middle You Will Feel Light — Bert Hellinger", "az": "And in the Middle You Will Feel Light — Bert Hellinger", "ru": "И в середине тебе станет легко — Берт Хеллингер"},
+      "description": {"en": "A source-listed book by Bert Hellinger for Existential Awareness exploration.", "az": "Bert Hellingerin Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Берта Хеллингера из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "reflection", "connection"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "introduction-psychoanalysis",
+      "title": {"en": "An Introduction to Psychoanalysis — Sigmund Freud", "az": "An Introduction to Psychoanalysis — Sigmund Freud", "ru": "Введение в психоанализ — Зигмунд Фрейд"},
+      "description": {"en": "A source-listed book by Sigmund Freud for Existential Awareness exploration.", "az": "Sigmund Freydin Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Зигмунда Фрейда из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "identity", "self-perception", "reflection"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "man-and-his-symbols",
+      "title": {"en": "Man and His Symbols — Carl Jung", "az": "Man and His Symbols — Carl Jung", "ru": "Человек и его символы — Карл Юнг"},
+      "description": {"en": "A source-listed book by Carl Jung for Existential Awareness exploration.", "az": "Carl Jungun Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Карла Юнга из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "identity", "self-perception", "beliefs", "reflection"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "tavistock-lectures",
+      "title": {"en": "The Tavistock Lectures — Carl Jung", "az": "The Tavistock Lectures — Carl Jung", "ru": "Тавистокские лекции — Карл Юнг"},
+      "description": {"en": "A source-listed book by Carl Jung for Existential Awareness exploration.", "az": "Carl Jungun Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Карла Юнга из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "identity", "self-perception", "beliefs"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "yes-to-life",
+      "title": {"en": "Yes to Life: In Spite of Everything — Viktor Frankl", "az": "Yes to Life: In Spite of Everything — Viktor Frankl", "ru": "Сказать жизни «ДА» — Виктор Франкл"},
+      "description": {"en": "A source-listed book by Viktor Frankl for Existential Awareness exploration.", "az": "Viktor Franklın Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Виктора Франкла из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "meaning", "purpose", "uncertainty", "loss", "perspective"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "mans-search-for-meaning",
+      "title": {"en": "Man's Search for Meaning — Viktor Frankl", "az": "Man's Search for Meaning — Viktor Frankl", "ru": "Человек в поисках смысла — Виктор Франкл"},
+      "description": {"en": "A source-listed book by Viktor Frankl for Existential Awareness exploration.", "az": "Viktor Franklın Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Виктора Франкла из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "meaning", "purpose", "direction", "uncertainty", "loss", "perspective", "coherence"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "becoming-supernatural",
+      "title": {"en": "Becoming Supernatural — Joe Dispenza", "az": "Becoming Supernatural — Joe Dispenza", "ru": "Сверхъестественный разум — Джо Диспенза"},
+      "description": {"en": "A source-listed personal-development book by Joe Dispenza; inclusion does not validate its claims.", "az": "Joe Dispenzanın mənbədə göstərilən şəxsi inkişaf kitabı; siyahıya daxil edilməsi iddialarını təsdiqləmir.", "ru": "Книга Джо Диспензы по личному развитию из исходного каталога; включение не подтверждает её утверждения."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "personal-development", "reflection"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "daily-stoic",
+      "title": {"en": "The Daily Stoic — Ryan Holiday", "az": "The Daily Stoic — Ryan Holiday", "ru": "The Daily Stoic — Райан Холидей"},
+      "description": {"en": "A source-listed book by Ryan Holiday for Existential Awareness exploration.", "az": "Ryan Holidayin Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Райана Холидея из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "stoicism", "philosophy", "reflection", "uncertainty", "perspective"],
+      "type": "book",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "how-to-be-stoic",
+      "title": {"en": "How to Be a Stoic — Massimo Pigliucci", "az": "How to Be a Stoic — Massimo Pigliucci", "ru": "Как быть стоиком — Массимо Пильюччи"},
+      "description": {"en": "A source-listed book by Massimo Pigliucci for Existential Awareness exploration.", "az": "Massimo Pigliuccinin Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Массимо Пильюччи из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "stoicism", "philosophy", "uncertainty", "perspective"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "adventure-self-discovery",
+      "title": {"en": "The Adventure of Self-Discovery — Stanislav Grof", "az": "The Adventure of Self-Discovery — Stanislav Grof", "ru": "Путешествие в поисках себя — Станислав Гроф"},
+      "description": {"en": "A source-listed book by Stanislav Grof for Existential Awareness exploration.", "az": "Stanislav Grofun Ekzistensial Şüurluluğun araşdırılması üçün mənbədə göstərilən kitabı.", "ru": "Книга Станислава Грофа из исходного каталога для изучения экзистенциальной осознанности."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "identity", "self-perception", "reflection"],
+      "type": "book",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "soul-in-the-game",
+      "title": {"en": "Soul in the Game", "az": "Soul in the Game", "ru": "Soul in the Game"},
+      "description": {"en": "A book title in the source catalog; the catalog does not identify its author or edition.", "az": "Mənbə kataloqunda olan kitab adı; kataloq müəllifi və ya nəşri göstərmir.", "ru": "Название книги из исходного каталога; каталог не указывает автора или издание."},
+      "pillar": "existential",
+      "tags": ["book", "existential-awareness", "meaning", "purpose", "direction"],
+      "type": "book",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/books.md"
+    },
+    {
+      "id": "madbars",
+      "title": {"en": "MadBars", "az": "MadBars", "ru": "MadBars"},
+      "description": {"en": "A named fitness application in the source catalog; no developer or public product page is identified, and availability is not verified.", "az": "Mənbə kataloqunda adı göstərilən fitnes tətbiqi; tərtibatçı və ya açıq məhsul səhifəsi qeyd edilmir, mövcudluq yoxlanılmayıb.", "ru": "Фитнес-приложение, названное в исходном каталоге; разработчик и публичная страница продукта не указаны, доступность не проверена."},
+      "pillar": "physical",
+      "tags": ["app", "physical-awareness", "movement", "physical-activity", "exercise", "strength"],
+      "type": "app",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "calisthenics-app",
+      "title": {"en": "Calisthenics app", "az": "Calisthenics app", "ru": "Calisthenics app"},
+      "description": {"en": "An application label preserved from the source catalog; no developer or public product page is identified, and availability is not verified.", "az": "Mənbə kataloqundan qorunan tətbiq adı; tərtibatçı və ya açıq məhsul səhifəsi göstərilmir, mövcudluq yoxlanılmayıb.", "ru": "Название приложения, сохранённое из исходного каталога; разработчик и публичная страница продукта не указаны, доступность не проверена."},
+      "pillar": "physical",
+      "tags": ["app", "physical-awareness", "movement", "physical-activity", "exercise", "strength"],
+      "type": "app",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "yoga-for-beginners",
+      "title": {"en": "Yoga for Beginners", "az": "Başlayanlar üçün yoqa", "ru": "Йога для начинающих"},
+      "description": {"en": "A generic yoga application label preserved from the source catalog; no developer or public product page is identified, and availability is not verified.", "az": "Mənbə kataloqundan qorunan ümumi yoqa tətbiqi adı; tərtibatçı və ya açıq məhsul səhifəsi göstərilmir, mövcudluq yoxlanılmayıb.", "ru": "Общее название приложения для йоги, сохранённое из исходного каталога; разработчик и публичная страница продукта не указаны, доступность не проверена."},
+      "pillar": "physical",
+      "tags": ["app", "physical-awareness", "movement", "physical-activity", "flexibility", "mobility"],
+      "type": "app",
+      "access": "github",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "the-for",
+      "title": {"en": "The For", "az": "The For", "ru": "The For"},
+      "description": {"en": "An incomplete or ambiguous application name preserved exactly as recorded in the source catalog; no developer, public product page, or function is identified.", "az": "Mənbə kataloqunda qeyd olunduğu kimi qorunan natamam və ya qeyri-müəyyən tətbiq adı; tərtibatçı, açıq məhsul səhifəsi və funksiya göstərilmir.", "ru": "Неполное или неоднозначное название приложения, сохранённое в точности как в исходном каталоге; разработчик, публичная страница и назначение не указаны."},
+      "pillar": "intellectual",
+      "tags": ["app", "intellectual-awareness"],
+      "type": "app",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "ticktick",
+      "title": {"en": "TickTick", "az": "TickTick", "ru": "TickTick"},
+      "description": {"en": "A source-listed Intellectual Awareness application. Availability, pricing, privacy, and platform support are not verified.", "az": "Mənbədə göstərilən İntellektual Şüurluluq tətbiqi. Mövcudluq, qiymət, məxfilik və platforma dəstəyi yoxlanılmayıb.", "ru": "Приложение для интеллектуальной осознанности из исходного каталога. Доступность, цена, конфиденциальность и поддержка платформ не проверялись."},
+      "pillar": "intellectual",
+      "tags": ["app", "intellectual-awareness", "focus", "attention", "organization"],
+      "type": "app",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "focus-todo",
+      "title": {"en": "Focus ToDo (Pomodoro)", "az": "Focus ToDo (Pomodoro)", "ru": "Focus ToDo (Pomodoro)"},
+      "description": {"en": "A source-listed Intellectual Awareness application. Availability, pricing, privacy, and platform support are not verified.", "az": "Mənbədə göstərilən İntellektual Şüurluluq tətbiqi. Mövcudluq, qiymət, məxfilik və platforma dəstəyi yoxlanılmayıb.", "ru": "Приложение для интеллектуальной осознанности из исходного каталога. Доступность, цена, конфиденциальность и поддержка платформ не проверялись."},
+      "pillar": "intellectual",
+      "tags": ["app", "intellectual-awareness", "focus", "attention", "distraction", "study-methods"],
+      "type": "app",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "lingualeo",
+      "title": {"en": "Lingualeo", "az": "Lingualeo", "ru": "Lingualeo"},
+      "description": {"en": "A source-listed Intellectual Awareness application. Availability, pricing, privacy, and platform support are not verified.", "az": "Mənbədə göstərilən İntellektual Şüurluluq tətbiqi. Mövcudluq, qiymət, məxfilik və platforma dəstəyi yoxlanılmayıb.", "ru": "Приложение для интеллектуальной осознанности из исходного каталога. Доступность, цена, конфиденциальность и поддержка платформ не проверялись."},
+      "pillar": "intellectual",
+      "tags": ["app", "intellectual-awareness", "learning", "study-methods"],
+      "type": "app",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "getabstract",
+      "title": {"en": "GetAbstract", "az": "GetAbstract", "ru": "GetAbstract"},
+      "description": {"en": "A source-listed Intellectual Awareness application. Availability, pricing, privacy, and platform support are not verified.", "az": "Mənbədə göstərilən İntellektual Şüurluluq tətbiqi. Mövcudluq, qiymət, məxfilik və platforma dəstəyi yoxlanılmayıb.", "ru": "Приложение для интеллектуальной осознанности из исходного каталога. Доступность, цена, конфиденциальность и поддержка платформ не проверялись."},
+      "pillar": "intellectual",
+      "tags": ["app", "intellectual-awareness", "learning", "study-methods"],
+      "type": "app",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "headspace",
+      "title": {"en": "Headspace", "az": "Headspace", "ru": "Headspace"},
+      "description": {"en": "A source-listed Existential Awareness application. Availability, pricing, privacy, and platform support are not verified.", "az": "Mənbədə göstərilən Ekzistensial Şüurluluq tətbiqi. Mövcudluq, qiymət, məxfilik və platforma dəstəyi yoxlanılmayıb.", "ru": "Приложение для экзистенциальной осознанности из исходного каталога. Доступность, цена, конфиденциальность и поддержка платформ не проверялись."},
+      "pillar": "existential",
+      "tags": ["app", "existential-awareness", "mindfulness", "presence", "meditation", "introspection"],
+      "type": "app",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "calm",
+      "title": {"en": "Calm", "az": "Calm", "ru": "Calm"},
+      "description": {"en": "A source-listed Existential Awareness application. Availability, pricing, privacy, and platform support are not verified.", "az": "Mənbədə göstərilən Ekzistensial Şüurluluq tətbiqi. Mövcudluq, qiymət, məxfilik və platforma dəstəyi yoxlanılmayıb.", "ru": "Приложение для экзистенциальной осознанности из исходного каталога. Доступность, цена, конфиденциальность и поддержка платформ не проверялись."},
+      "pillar": "existential",
+      "tags": ["app", "existential-awareness", "mindfulness", "presence", "meditation", "introspection"],
+      "type": "app",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "shape-lucid-dreaming",
+      "title": {"en": "Shape: Lucid Dreaming", "az": "Shape: Lucid Dreaming", "ru": "Shape: Lucid Dreaming"},
+      "description": {"en": "A source-listed Existential Awareness application. Availability, pricing, privacy, and platform support are not verified.", "az": "Mənbədə göstərilən Ekzistensial Şüurluluq tətbiqi. Mövcudluq, qiymət, məxfilik və platforma dəstəyi yoxlanılmayıb.", "ru": "Приложение для экзистенциальной осознанности из исходного каталога. Доступность, цена, конфиденциальность и поддержка платформ не проверялись."},
+      "pillar": "existential",
+      "tags": ["app", "existential-awareness", "reflection"],
+      "type": "app",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/apps-and-tools.md"
+    },
+    {
+      "id": "sportwiki",
+      "title": {"en": "SportWiki", "az": "SportWiki", "ru": "SportWiki"},
+      "description": {"en": "A Russian website about sport, fitness, and bodybuilding, preserved as an unverified source-catalog entry because its recorded link is HTTP-only.", "az": "İdman, fitnes və bodibildinq haqqında rusdilli sayt; qeydə alınmış keçid yalnız HTTP olduğuna görə yoxlanılmamış mənbə-kataloq qeydi kimi saxlanılıb.", "ru": "Русскоязычный сайт о спорте, фитнесе и бодибилдинге; сохранён как непроверенная запись исходного каталога, поскольку указанная ссылка использует только HTTP."},
+      "pillar": "physical",
+      "tags": ["website", "physical-awareness", "movement", "physical-activity", "exercise", "strength", "fitness"],
+      "type": "website",
+      "access": "github",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/learning-resources.md"
+    },
+    {
+      "id": "frank-medrano-calisthenics",
+      "title": {"en": "Frank Medrano Calisthenics Videos", "az": "Frank Medrano kalistenika videoları", "ru": "Видео Фрэнка Медрано о калистенике"},
+      "description": {"en": "A source-listed calisthenics video series; no specific source URL was recorded.", "az": "Mənbədə göstərilən kalistenika video seriyası; konkret URL qeyd edilməyib.", "ru": "Серия видео о калистенике из исходного каталога; конкретная ссылка в источнике не указана."},
+      "pillar": "physical",
+      "tags": ["video", "physical-awareness", "movement", "physical-activity", "exercise", "strength", "calisthenics"],
+      "type": "video-series",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/learning-resources.md"
+    },
+    {
+      "id": "qigong-online-school",
+      "title": {"en": "Qigong Online School — Cheng Lung", "az": "Onlayn Çiqonq Məktəbi — Cheng Lung", "ru": "Школа Цигун Онлайн — Ченг Лунг"},
+      "description": {"en": "A source-listed Qigong video resource by Cheng Lung; no specific public video URL was recorded.", "az": "Cheng Lungun mənbədə göstərilən çiqonq video resursu; konkret ictimai video URL-si qeyd edilməyib.", "ru": "Видео-ресурс Ченг Лунга о практике цигун из исходного каталога; конкретная публичная ссылка не указана."},
+      "pillar": "physical",
+      "tags": ["video", "physical-awareness", "movement", "flexibility", "mobility", "body-signals", "tension"],
+      "type": "video-series",
+      "access": "github",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/learning-resources.md"
+    },
+    {
+      "id": "game-changers",
+      "title": {"en": "The Game Changers", "az": "The Game Changers", "ru": "Меняя игру"},
+      "description": {"en": "A source-listed documentary on nutrition and athletic performance; the catalog does not identify a director or edition.", "az": "Qidalanma və atletik performans haqqında mənbədə göstərilən sənədli film; kataloq rejissoru və ya nəşri göstərmir.", "ru": "Документальный фильм о питании и спортивной результативности из исходного каталога; каталог не указывает режиссёра или издание."},
+      "pillar": "physical",
+      "tags": ["film", "physical-awareness", "nutrition", "food-choices", "balanced-nutrition", "performance"],
+      "type": "documentary",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/learning-resources.md"
+    },
+    {
+      "id": "mental-diet-21-day",
+      "title": {"en": "21 Day Mental Diet — Brian Tracy", "az": "21 Day Mental Diet — Brian Tracy", "ru": "21 Day Mental Diet — Брайан Трейси"},
+      "description": {"en": "A source-listed YouTube learning resource by Brian Tracy; no specific public video URL was recorded.", "az": "Brian Tracynin mənbədə göstərilən YouTube öyrənmə resursu; konkret ictimai video URL-si qeyd edilməyib.", "ru": "Учебный YouTube-ресурс Брайана Трейси из исходного каталога; конкретная публичная ссылка не указана."},
+      "pillar": "intellectual",
+      "tags": ["video", "intellectual-awareness", "thought-patterns", "learning", "reflection"],
+      "type": "video-series",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/learning-resources.md"
+    },
+    {
+      "id": "learning-how-to-learn",
+      "title": {"en": "Learning How to Learn — Barbara Oakley", "az": "Learning How to Learn — Barbara Oakley", "ru": "Learning How to Learn — Барбара Оакли"},
+      "description": {"en": "A source-listed Coursera course by Barbara Oakley; no specific course URL was recorded.", "az": "Barbara Oakleyin mənbədə göstərilən Coursera kursu; konkret kurs URL-si qeyd edilməyib.", "ru": "Курс Барбары Оакли на Coursera из исходного каталога; конкретная ссылка на курс не указана."},
+      "pillar": "intellectual",
+      "tags": ["course", "intellectual-awareness", "learning", "learning-goals", "study-methods", "adaptability", "learning-review"],
+      "type": "course",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/learning-resources.md"
+    },
+    {
+      "id": "inner-engineering-online",
+      "title": {"en": "Inner Engineering Online — Sadhguru", "az": "Inner Engineering Online — Sadhguru", "ru": "Inner Engineering Online — Садхгуру"},
+      "description": {"en": "Sadhguru's online Inner Engineering resource. It is reflective or spiritual material, not clinical guidance.", "az": "Sadhgurunun onlayn Inner Engineering resursu. Bu, reflektiv və ya mənəvi materialdır, klinik yönləndirmə deyil.", "ru": "Онлайн-ресурс Садхгуру Inner Engineering. Это рефлексивный или духовный материал, а не клиническое руководство."},
+      "pillar": "existential",
+      "tags": ["course", "existential-awareness", "reflection", "meaning", "purpose", "presence"],
+      "type": "course",
+      "access": "external",
+      "language": ["en"],
+      "path": null,
+      "url": "https://isha.sadhguru.com/"
+    },
+    {
+      "id": "stanislav-grof-moscow-lectures",
+      "title": {"en": "Stanislav Grof Lectures — Moscow Series", "az": "Stanislav Grof mühazirələri — Moskva seriyası", "ru": "Лекции Станислава Грофа в Москве"},
+      "description": {"en": "A source-listed four-part lecture series; no specific source URL was recorded.", "az": "Mənbədə göstərilən dörd hissəli mühazirə seriyası; konkret URL qeyd edilməyib.", "ru": "Серия из четырёх лекционных частей из исходного каталога; конкретная ссылка не указана."},
+      "pillar": "existential",
+      "tags": ["lecture", "existential-awareness", "identity", "self-perception", "reflection"],
+      "type": "lecture-series",
+      "access": "github",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/learning-resources.md"
+    },
+    {
+      "id": "palouse-mindfulness",
+      "title": {"en": "Palouse Mindfulness MBSR", "az": "Palouse Mindfulness MBSR", "ru": "Palouse Mindfulness MBSR"},
+      "description": {"en": "A source-recorded free online MBSR program.", "az": "Mənbədə göstərilən pulsuz onlayn MBSR proqramı.", "ru": "Бесплатная онлайн-программа MBSR из исходного каталога."},
+      "pillar": "existential",
+      "tags": ["course", "existential-awareness", "mindfulness", "presence", "meditation", "introspection", "reflection", "non-judgment"],
+      "type": "course",
+      "access": "external",
+      "language": ["en"],
+      "path": null,
+      "url": "https://palousemindfulness.com/"
+    },
+    {
+      "id": "stoicism-history-philosophy-video",
+      "title": {"en": "The Philosophy of Stoicism — Russian TED-Ed — High Way Education", "az": "Stoisizm fəlsəfəsi — rusdilli TED-Ed — High Way Education", "ru": "Философия стоицизма — TED-Ed на русском — High Way Education"},
+      "description": {"en": "A Russian-language TED-Ed video published on the High Way Education YouTube channel; title and channel were verified from YouTube metadata.", "az": "High Way Education YouTube kanalında yayımlanan rusdilli TED-Ed videosu; adı və kanalı YouTube metadatası ilə yoxlanılıb.", "ru": "Русскоязычное видео TED-Ed на YouTube-канале High Way Education; название и канал проверены по метаданным YouTube."},
+      "pillar": "existential",
+      "tags": ["video", "existential-awareness", "stoicism", "philosophy", "uncertainty", "perspective", "beliefs", "truth"],
+      "type": "video",
+      "access": "external",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://www.youtube.com/watch?v=4v1QBoNI8rw"
+    },
+    {
+      "id": "stoicism-human-journey-video",
+      "title": {"en": "Stoicism: Build Superpowers and Become Happy — Swim Simply", "az": "Stoisizm: supergücləri inkişaf etdir və xoşbəxt ol — Swim Simply", "ru": "Стоицизм, или как прокачать суперспособности и стать счастливым — «Плавать просто»"},
+      "description": {"en": "A Russian-language video published by the YouTube channel «Плавать просто»; title and channel were verified from YouTube metadata.", "az": "«Плавать просто» YouTube kanalında yayımlanan rusdilli video; adı və kanalı YouTube metadatası ilə yoxlanılıb.", "ru": "Русскоязычное видео на YouTube-канале «Плавать просто»; название и канал проверены по метаданным YouTube."},
+      "pillar": "existential",
+      "tags": ["video", "existential-awareness", "stoicism", "philosophy", "uncertainty", "perspective", "meaning"],
+      "type": "video",
+      "access": "external",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://www.youtube.com/watch?v=dK7wocOAXgA&t=19s"
+    },
+    {
+      "id": "robert-dilts-logical-levels",
+      "title": {"en": "Robert Dilts' Logical Levels — Natalia Afonina", "az": "Robert Diltsin məntiqi səviyyələri — Natalia Afonina", "ru": "Пирамида логических уровней Роберта Дилтса — Наталья Афонина"},
+      "description": {"en": "Natalia Afonina explains Robert Dilts' logical-level model in Russian; title and channel were verified from YouTube metadata. Inclusion does not validate the model.", "az": "Natalia Afonina Robert Diltsin məntiqi səviyyələr modelini rus dilində izah edir; adı və kanalı YouTube metadatası ilə yoxlanılıb. Siyahıya daxil edilməsi modeli təsdiqləmir.", "ru": "Наталья Афонина разбирает модель логических уровней Роберта Дилтса; название и канал проверены по метаданным YouTube. Включение не подтверждает валидность модели."},
+      "pillar": "existential",
+      "tags": ["video", "existential-awareness", "identity", "values", "reflection", "personal-development"],
+      "type": "video",
+      "access": "external",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://www.youtube.com/watch?v=xafw2cqQP7E"
+    },
+    {
+      "id": "twenty-four-spoons",
+      "title": {"en": "How to Overcome Drowsiness and Stay Energetic All Day — Sadhguru", "az": "Yuxululuğa qalib gəlib gün boyu enerjili qalmaq — Sadhguru", "ru": "Как побороть сонливость и быть энергичным весь день — Садхгуру"},
+      "description": {"en": "A Russian-language video on Sadhguru's official Russian YouTube channel; the source catalog called it «24 Spoons of Food». It is not medical or nutritional guidance.", "az": "Sadhgurunun rəsmi rusdilli YouTube kanalındakı video; mənbə kataloqu onu «24 qaşıq yemək» adlandırıb. Bu, tibbi və ya qidalanma məsləhəti deyil.", "ru": "Видео на официальном русскоязычном YouTube-канале Садхгуру; в исходном каталоге оно названо «24 ложки еды». Это не медицинская или диетологическая рекомендация."},
+      "pillar": "existential",
+      "tags": ["video", "existential-awareness", "mindful-eating", "presence", "reflection"],
+      "type": "video",
+      "access": "external",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://www.youtube.com/watch?v=CpRYzc3caZE"
+    },
+    {
+      "id": "raisin-meditation",
+      "title": {"en": "Raisin Meditation — Dave Potter", "az": "Kişmiş meditasiyası — Dave Potter", "ru": "Медитация с изюмом — Дэйв Поттер"},
+      "description": {"en": "Dave Potter's English-language mindful-eating meditation, published by Palouse Mindfulness; title and channel were verified from YouTube metadata.", "az": "Palouse Mindfulness tərəfindən yayımlanan Dave Potterin ingilisdilli şüurlu yemə meditasiyası; adı və kanalı YouTube metadatası ilə yoxlanılıb.", "ru": "Англоязычная медитация осознанного питания Дэйва Поттера, опубликованная Palouse Mindfulness; название и канал проверены по метаданным YouTube."},
+      "pillar": "existential",
+      "tags": ["video", "existential-awareness", "mindfulness", "presence", "meditation", "mindful-eating", "non-judgment"],
+      "type": "video",
+      "access": "external",
+      "language": ["en"],
+      "path": null,
+      "url": "https://www.youtube.com/watch?v=_CZEEYMXr8Q"
+    },
+    {
+      "id": "stoicism-video-q",
+      "title": {"en": "Unidentified Stoicism Video — unavailable source link", "az": "Müəyyən edilməmiş stoisizm videosu — mənbə linki əlçatan deyil", "ru": "Неидентифицированное видео о стоицизме — исходная ссылка недоступна"},
+      "description": {"en": "The source catalog records only a YouTube URL and the topic «stoicism»; no title, creator, or language is recorded, and YouTube currently returns no public metadata for the URL.", "az": "Mənbə kataloqu yalnız YouTube URL-si və «stoisizm» mövzusunu qeyd edir; ad, yaradıcı və dil göstərilmir, YouTube isə hazırda bu URL üçün açıq metadata qaytarmır.", "ru": "В исходном каталоге указаны только URL YouTube и тема «стоицизм»; название, автор и язык не записаны, а YouTube сейчас не возвращает публичные метаданные для этой ссылки."},
+      "pillar": "existential",
+      "tags": ["video", "existential-awareness", "stoicism", "philosophy", "uncertainty", "perspective"],
+      "type": "video",
+      "access": "external",
+      "language": ["und"],
+      "path": null,
+      "url": "https://www.youtube.com/watch?v=Qd7L5MIQfzk"
+    },
+    {
+      "id": "lovi-moment",
+      "title": {"en": "Лови Момент — Мачете", "az": "Лови Момент — Мачете", "ru": "Лови Момент — Мачете"},
+      "description": {"en": "A source-listed song by Мачете for reflective or aesthetic exploration; no public track URL was recorded.", "az": "Мачете qrupunun reflektiv və ya estetik araşdırma üçün mənbədə göstərilən mahnısı; açıq trek URL-si qeyd edilməyib.", "ru": "Песня группы «Мачете» из исходного каталога для рефлексивного или эстетического знакомства; публичная ссылка на трек не указана."},
+      "pillar": "physical",
+      "tags": ["music", "physical-awareness", "reflection"],
+      "type": "music",
+      "access": "github",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/media-and-art.md"
+    },
+    {
+      "id": "idi-do-kontsa",
+      "title": {"en": "Иди до конца — Мачете", "az": "Иди до конца — Мачете", "ru": "Иди до конца — Мачете"},
+      "description": {"en": "A source-listed song by Мачете for reflective or aesthetic exploration; no public track URL was recorded.", "az": "Мачете qrupunun reflektiv və ya estetik araşdırma üçün mənbədə göstərilən mahnısı; açıq trek URL-si qeyd edilməyib.", "ru": "Песня группы «Мачете» из исходного каталога для рефлексивного или эстетического знакомства; публичная ссылка на трек не указана."},
+      "pillar": "physical",
+      "tags": ["music", "physical-awareness", "reflection"],
+      "type": "music",
+      "access": "github",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/media-and-art.md"
+    },
+    {
+      "id": "canon-pachelbel",
+      "title": {"en": "Canon — Pachelbel", "az": "Canon — Pachelbel", "ru": "Канон — Пахельбель"},
+      "description": {"en": "Pachelbel's instrumental Canon, as named in the source catalog; no recording or performer is specified.", "az": "Mənbə kataloqunda Pachelbelin instrumental «Canon» əsəri kimi göstərilir; konkret ifa və ya ifaçı qeyd edilməyib.", "ru": "Инструментальный «Канон» Пахельбеля, как он указан в исходном каталоге; конкретная запись или исполнитель не названы."},
+      "pillar": "physical",
+      "tags": ["music", "physical-awareness", "reflection"],
+      "type": "music",
+      "access": "github",
+      "language": ["und"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/media-and-art.md"
+    },
+    {
+      "id": "nepokorennyy-dukh",
+      "title": {"en": "Непокоренный Дух — Drummatix", "az": "Непокоренный Дух — Drummatix", "ru": "Непокоренный Дух — Drummatix"},
+      "description": {"en": "A source-listed music work by Drummatix for reflective or aesthetic exploration; no public track URL was recorded.", "az": "Drummatixin reflektiv və ya estetik araşdırma üçün mənbədə göstərilən musiqi əsəri; açıq trek URL-si qeyd edilməyib.", "ru": "Музыкальное произведение Drummatix из исходного каталога для рефлексивного или эстетического знакомства; публичная ссылка на трек не указана."},
+      "pillar": "physical",
+      "tags": ["music", "physical-awareness", "reflection"],
+      "type": "music",
+      "access": "github",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/media-and-art.md"
+    },
+    {
+      "id": "alive",
+      "title": {"en": "Alive — Chase & Status and Jacob Banks", "az": "Alive — Chase & Status və Jacob Banks", "ru": "Alive — Chase & Status и Jacob Banks"},
+      "description": {"en": "A source-listed song credited to Chase & Status and Jacob Banks; no public track URL was recorded.", "az": "Mənbədə Chase & Status və Jacob Banksa aid edilən mahnı; açıq trek URL-si qeyd edilməyib.", "ru": "Песня, указанная в исходном каталоге с исполнителями Chase & Status и Jacob Banks; публичная ссылка на трек не записана."},
+      "pillar": "physical",
+      "tags": ["music", "physical-awareness", "reflection"],
+      "type": "music",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/media-and-art.md"
+    },
+    {
+      "id": "my-name-is-human",
+      "title": {"en": "My Name Is Human — Highly Suspect", "az": "My Name Is Human — Highly Suspect", "ru": "My Name Is Human — Highly Suspect"},
+      "description": {"en": "A source-listed song by Highly Suspect for reflective or aesthetic exploration; no public track URL was recorded.", "az": "Highly Suspect qrupunun reflektiv və ya estetik araşdırma üçün mənbədə göstərilən mahnısı; açıq trek URL-si qeyd edilməyib.", "ru": "Песня группы Highly Suspect из исходного каталога для рефлексивного или эстетического знакомства; публичная ссылка на трек не указана."},
+      "pillar": "physical",
+      "tags": ["music", "physical-awareness", "reflection"],
+      "type": "music",
+      "access": "github",
+      "language": ["en"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/media-and-art.md"
+    },
+    {
+      "id": "invictus-poem",
+      "title": {"en": "Invictus — W. E. Henley", "az": "Invictus — W. E. Henley", "ru": "Непокорённый — У. Э. Хенли"},
+      "description": {"en": "A source-recorded Russian-language page for W. E. Henley's poem «Invictus».", "az": "W. E. Henleyin «Invictus» şeiri üçün mənbədə göstərilən rusdilli səhifə.", "ru": "Русскоязычная страница стихотворения У. Э. Хенли «Непокорённый», указанная в исходном каталоге."},
+      "pillar": "physical",
+      "tags": ["poetry", "physical-awareness", "reflection", "perspective"],
+      "type": "poetry",
+      "access": "external",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://pobeda.life/blog/nepokorenniu-henly"
+    },
+    {
+      "id": "limitless-film",
+      "title": {"en": "Limitless (2011 film)", "az": "Limitless (2011 filmi)", "ru": "Области тьмы (фильм, 2011)"},
+      "description": {"en": "A source-listed 2011 film for reflection on cognitive potential and productivity; the catalog does not identify its director. It is entertainment, not evidence.", "az": "Koqnitiv potensial və məhsuldarlıq barədə refleksiya üçün mənbədə göstərilən 2011 filmi; kataloq rejissoru qeyd etmir. Bu, elmi sübut deyil, əyləncə materialıdır.", "ru": "Фильм 2011 года из исходного каталога для размышления о когнитивном потенциале и продуктивности; каталог не указывает режиссёра. Это развлечение, а не доказательная база."},
+      "pillar": "intellectual",
+      "tags": ["film", "intellectual-awareness", "learning", "focus", "reflection"],
+      "type": "film",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/media-and-art.md"
+    },
+    {
+      "id": "shutter-island-film",
+      "title": {"en": "Shutter Island (2010 film)", "az": "Shutter Island (2010 filmi)", "ru": "Остров проклятых (фильм, 2010)"},
+      "description": {"en": "A source-listed 2010 film for reflection on perception and mental complexity; the catalog does not identify its director. It is entertainment, not evidence.", "az": "Qavrayış və zehni mürəkkəblik barədə refleksiya üçün mənbədə göstərilən 2010 filmi; kataloq rejissoru qeyd etmir. Bu, elmi sübut deyil, əyləncə materialıdır.", "ru": "Фильм 2010 года из исходного каталога для размышления о восприятии и сложности психики; каталог не указывает режиссёра. Это развлечение, а не доказательная база."},
+      "pillar": "intellectual",
+      "tags": ["film", "intellectual-awareness", "perception", "thought-patterns", "reflection"],
+      "type": "film",
+      "access": "github",
+      "language": ["en", "ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/media-and-art.md"
+    },
+    {
+      "id": "sheltering-sky-film",
+      "title": {"en": "The Sheltering Sky (1990 film)", "az": "The Sheltering Sky (1990 filmi)", "ru": "Под покровом небес (фильм, 1990)"},
+      "description": {"en": "A source-listed 1990 film for reflection on meaning and human fragility; the catalog does not identify its director. It is entertainment, not evidence.", "az": "Məna və insan həssaslığı barədə refleksiya üçün mənbədə göstərilən 1990 filmi; kataloq rejissoru qeyd etmir. Bu, elmi sübut deyil, əyləncə materialıdır.", "ru": "Фильм 1990 года из исходного каталога для размышления о смысле и человеческой уязвимости; каталог не указывает режиссёра. Это развлечение, а не доказательная база."},
+      "pillar": "existential",
+      "tags": ["film", "existential-awareness", "meaning", "purpose", "uncertainty", "loss", "reflection"],
+      "type": "film",
+      "access": "github",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/media-and-art.md"
+    },
+    {
+      "id": "revolver-film",
+      "title": {"en": "Revolver (2005 film)", "az": "Revolver (2005 filmi)", "ru": "Револьвер (фильм, 2005)"},
+      "description": {"en": "A source-listed 2005 film described as an allegory of ego, awakening, and internal conflict; the catalog does not identify its director. It is entertainment, not evidence.", "az": "Eqo, oyanış və daxili münaqişə alleqoriyası kimi mənbədə göstərilən 2005 filmi; kataloq rejissoru qeyd etmir. Bu, elmi sübut deyil, əyləncə materialıdır.", "ru": "Фильм 2005 года из исходного каталога, описанный как аллегория эго, пробуждения и внутреннего конфликта; каталог не указывает режиссёра. Это развлечение, а не доказательная база."},
+      "pillar": "existential",
+      "tags": ["film", "existential-awareness", "identity", "self-perception", "reflection", "beliefs"],
+      "type": "film",
+      "access": "github",
+      "language": ["ru"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/media-and-art.md"
+    },
+    {
+      "id": "toyota-kata-topic",
+      "title": {"en": "Toyota Kata", "az": "Toyota Kata", "ru": "Тойота Ката"},
+      "description": {"en": "A study topic from the source catalog for application to a chosen daily routine, not a linked publication.", "az": "Seçilmiş gündəlik rutinə tətbiq etmək üçün mənbə kataloqundakı öyrənmə mövzusu; əlaqələndirilmiş nəşr deyil.", "ru": "Тема из исходного каталога для применения к выбранной повседневной привычке, а не ссылка на публикацию."},
+      "pillar": "intellectual",
+      "tags": ["study-topic", "intellectual-awareness", "problem-solving", "learning", "micro-patch", "kaizen"],
+      "type": "study-topic",
+      "access": "github",
+      "language": ["multi"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/exercises-and-study-topics.md"
+    },
+    {
+      "id": "kaizen-topic",
+      "title": {"en": "Kaizen", "az": "Kayzen", "ru": "Кайзен"},
+      "description": {"en": "A source-catalog study topic and exercise in continuous micro-optimization of habits, not a linked publication.", "az": "Vərdişlərin davamlı mikro-optimallaşdırılması üzrə mənbə kataloqundakı mövzu və tapşırıq; əlaqələndirilmiş nəşr deyil.", "ru": "Тема и упражнение из исходного каталога о непрерывной микрооптимизации привычек, а не ссылка на публикацию."},
+      "pillar": "intellectual",
+      "tags": ["study-topic", "intellectual-awareness", "kaizen", "micro-patch", "physical-review", "habits"],
+      "type": "study-topic",
+      "access": "github",
+      "language": ["multi"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/exercises-and-study-topics.md"
+    },
+    {
+      "id": "cognitive-biases-topic",
+      "title": {"en": "Cognitive Biases", "az": "Koqnitiv qərəzlər", "ru": "Когнитивные искажения"},
+      "description": {"en": "A source-catalog study topic and exercise in noticing biases that may influence decisions, not a linked publication.", "az": "Qərarlara təsir edə bilən qərəzləri görmək üzrə mənbə kataloqundakı mövzu və tapşırıq; əlaqələndirilmiş nəşr deyil.", "ru": "Тема и упражнение из исходного каталога о выявлении искажений, способных влиять на решения, а не ссылка на публикацию."},
+      "pillar": "intellectual",
+      "tags": ["study-topic", "intellectual-awareness", "cognitive-bias", "assumptions", "decision-making", "critical-thinking"],
+      "type": "study-topic",
+      "access": "github",
+      "language": ["multi"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/exercises-and-study-topics.md"
+    },
+    {
+      "id": "problem-solving-topic",
+      "title": {"en": "Problem-Solving Methods", "az": "Problem həlli üsulları", "ru": "Методы решения проблем"},
+      "description": {"en": "A source-catalog topic for studying problem-solving and critical-thinking frameworks, not a linked publication.", "az": "Problem həlli və tənqidi düşüncə çərçivələrini öyrənmək üçün mənbə kataloqundakı mövzu; əlaqələndirilmiş nəşr deyil.", "ru": "Тема из исходного каталога для изучения методов решения проблем и критического мышления, а не ссылка на публикацию."},
+      "pillar": "intellectual",
+      "tags": ["study-topic", "intellectual-awareness", "problem-solving", "critical-thinking", "decision-making", "learning"],
+      "type": "study-topic",
+      "access": "github",
+      "language": ["multi"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/exercises-and-study-topics.md"
+    },
+    {
+      "id": "ikigai-topic",
+      "title": {"en": "Ikigai", "az": "İkigai", "ru": "Икигаи"},
+      "description": {"en": "A reflective study topic from the source catalog about passion, mission, vocation, and profession, not a linked publication.", "az": "Ehtiras, missiya, peşə çağırışı və peşə haqqında mənbə kataloqundakı reflektiv öyrənmə mövzusu; əlaqələndirilmiş nəşr deyil.", "ru": "Рефлексивная тема из исходного каталога о страсти, миссии, призвании и профессии, а не ссылка на публикацию."},
+      "pillar": "existential",
+      "tags": ["study-topic", "existential-awareness", "ikigai", "meaning", "purpose", "direction", "values", "alignment", "reflection"],
+      "type": "study-topic",
+      "access": "github",
+      "language": ["multi"],
+      "path": null,
+      "url": "https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/exercises-and-study-topics.md"
+    }
+  ]
+}

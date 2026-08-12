@@ -1,0 +1,737 @@
+{
+  "meta": {
+    "locale": "en",
+    "language": "English",
+    "languageShort": "EN",
+    "direction": "ltr"
+  },
+  "brand": {
+    "name": "Self-Patching",
+    "approachName": "Self-Patching Approach",
+    "tagline": "Notice one pattern. Try one change. Learn from what happens."
+  },
+  "navigation": {
+    "home": "Home",
+    "brandHome": "Self-Patching home",
+    "primaryLabel": "Primary navigation",
+    "approach": "How it works",
+    "test": "Reflection",
+    "startReflection": "Start reflection",
+    "resources": "Resources",
+    "whitePaper": "White Paper",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "common": {
+    "back": "Back",
+    "next": "Next",
+    "continue": "Continue",
+    "finish": "See my profile",
+    "close": "Close",
+    "search": "Search",
+    "clear": "Clear",
+    "all": "All",
+    "required": "Required",
+    "optional": "Optional",
+    "download": "Download",
+    "open": "Open",
+    "submit": "Submit",
+    "sending": "Submitting…",
+    "tryAgain": "Try again",
+    "learnMore": "Learn more"
+  },
+  "home": {
+    "hero": {
+      "boundariesLabel": "What to expect",
+      "eyebrow": "A practical framework for meaningful growth",
+      "title": "Find direction, improve one area, and feel more in control.",
+      "description": "Read the whole paper first. Then explore curated books, tools, practices, and media linked to body, mind, and meaning.",
+      "primaryCta": "Read the paper",
+      "secondaryCta": "Explore resources",
+      "resourcesCta": "Explore resources"
+    },
+    "whatIs": {
+      "eyebrow": "What is Self-Patching?",
+      "title": "A reflective system for gradual development",
+      "body": "Self-Patching is a non-therapeutic developmental approach that helps people observe themselves more consciously, understand recurring patterns, and explore sources of meaning and balance across physical, intellectual, and existential awareness. A patch is a small, sustainable adjustment tested through practice and review. The aim is not to fix personal flaws, but to explore experience with curiosity, self-honesty, and gradual development."
+    },
+    "pillars": {
+      "eyebrow": "Three lenses, one life",
+      "title": "Body, mind, and meaning rarely change alone.",
+      "description": "Use the pillars to widen the picture, not divide yourself into parts. What you notice in one domain may help explain what is happening in another."
+    },
+    "cycle": {
+      "eyebrow": "Awareness Growth System",
+      "title": "A five-step loop for learning from real life.",
+      "description": "Observe what is happening, make meaning from it, choose a small adjustment, practice it in real life, and review what changed. The process is flexible rather than prescriptive."
+    },
+    "assessment": {
+      "eyebrow": "Self-Patching Inventory",
+      "title": "Build a Reflection Profile",
+      "description": "Use 30 reflective questions to notice areas that may be worth exploring across the three pillars.",
+      "cta": "Begin the Test"
+    },
+    "resources": {
+      "eyebrow": "Resources Library",
+      "title": "Continue exploring",
+      "description": "Browse books, tools, practices, and learning materials organized by pillar and topic.",
+      "cta": "Browse Resources"
+    },
+    "whitePaper": {
+      "eyebrow": "Read the framework",
+      "title": "Download the Self-Patching White Paper",
+      "description": "Go deeper into the approach, its three pillars, and the Awareness Growth System.",
+      "cta": "Download White Paper"
+    }
+  },
+  "approach": {
+    "eyebrow": "How Self-Patching works",
+    "title": "Turn what you notice into something you can test.",
+    "intro": "Self-Patching is a non-therapeutic framework for learning from your own experience. Use three lenses—body, mind, and meaning—then make one small, reversible adjustment and review what actually changes.",
+    "notFixingTitle": "This is not a project to fix yourself.",
+    "notFixingBody": "A recurring behavior, need, reaction, or assumption is not a flaw to erase. It is something you can notice, question, and learn from.",
+    "principlesTitle": "Working principles",
+    "principles": {
+      "incrementality": {
+        "title": "Incrementality",
+        "description": "Sustainable development grows through small, consistent actions rather than extreme interventions."
+      },
+      "holisticIntegration": {
+        "title": "Holistic integration",
+        "description": "Physical, intellectual, and existential awareness are interdependent and are best explored together."
+      },
+      "authenticity": {
+        "title": "Authenticity",
+        "description": "Practices should fit the individual’s context, temperament, values, and goals."
+      },
+      "sustainability": {
+        "title": "Sustainability",
+        "description": "Choose actions that are simple, accessible, and maintainable over time."
+      },
+      "selfExploration": {
+        "title": "Self-exploration",
+        "description": "The approach offers orientation and questions, not an exhaustive prescription for how to live."
+      }
+    },
+    "boundaryTitle": "A developmental tool, not clinical care",
+    "boundaryBody": "Self-Patching is non-therapeutic and does not replace qualified medical, psychological, psychiatric, or clinical support."
+  },
+  "pillars": {
+    "physical": {
+      "name": "Physical Awareness",
+      "shortName": "Body",
+      "description": "Notice the signals that shape your days: energy, tension, sleep, appetite, movement, breathing, and when professional care may be appropriate.",
+      "mainTopics": "Nutrition · Movement · Sleep · Breathing · Body signals · Professional care"
+    },
+    "intellectual": {
+      "name": "Intellectual Awareness",
+      "shortName": "Mind and feelings",
+      "description": "Notice how attention, emotion, assumptions, information, and values shape the way you learn, decide, and respond.",
+      "mainTopics": "Learning · Emotions · Biases · Decisions · Focus · Values"
+    },
+    "existential": {
+      "name": "Existential Awareness",
+      "shortName": "Meaning and values",
+      "description": "Explore what gives your life direction: identity, values, meaning, presence, connection, and the relationship between what matters and how you live.",
+      "mainTopics": "Identity · Meaning · Purpose · Presence · Connection · Reflection"
+    }
+  },
+  "cycle": {
+    "name": "The Self-Patching loop",
+    "sequence": "Observe → Reflect → Adjust → Practice → Review",
+    "description": "Observe what is happening. Reflect on what may be shaping it. Adjust one thing. Practice it in real conditions. Review what changed—and decide whether to continue, revise, or stop.",
+    "steps": {
+      "observe": {
+        "name": "Observe",
+        "description": "Catch a recurring signal in your body, thoughts, feelings, choices, or routines."
+      },
+      "reflect": {
+        "name": "Reflect",
+        "description": "Ask what may be shaping it—and what you still do not know."
+      },
+      "adjust": {
+        "name": "Adjust",
+        "description": "Choose one small, low-risk change you can reverse."
+      },
+      "practice": {
+        "name": "Practice",
+        "description": "Try it consistently enough to gather useful evidence."
+      },
+      "review": {
+        "name": "Review",
+        "description": "Keep, revise, or stop based on what you learned."
+      }
+    }
+  },
+  "assessment": {
+    "eyebrow": "Your private starting point",
+    "title": "See what may be worth your attention right now.",
+    "intro": "Answer from your usual experience—not the version of yourself you think you should be. At the end, you’ll see a private profile across three domains and a few small experiments to consider.",
+    "estimatedTime": "About 6–7 minutes",
+    "disclaimer": "The Self-Patching Inventory is a reflective developmental tool. It is not a clinical, medical, psychological, or psychometric diagnostic instrument.",
+    "privacyNote": "No email is required. Your answers never leave this page and are never attached to a download record.",
+    "progressLabel": "Assessment progress",
+    "questionProgress": "Question {current} of {total}",
+    "domainProgress": "{domain}: {current} of {total}",
+    "selectAnswer": "Select one response to continue.",
+    "unanswered": "Choose one response before continuing.",
+    "scale": [
+      {
+        "value": 1,
+        "label": "Rarely true"
+      },
+      {
+        "value": 2,
+        "label": "Occasionally true"
+      },
+      {
+        "value": 3,
+        "label": "Sometimes true"
+      },
+      {
+        "value": 4,
+        "label": "Usually true"
+      },
+      {
+        "value": 5,
+        "label": "Consistently true"
+      }
+    ],
+    "questions": {
+      "physical-01": "How consciously do I nourish my body, and what drives my food choices?",
+      "physical-02": "Do I maintain balanced nutrition and avoid extremes in eating behavior?",
+      "physical-03": "How consistent am I in maintaining physical activity or exercise?",
+      "physical-04": "Do I balance strength and flexibility in my physical practice?",
+      "physical-05": "How aware am I of my body’s energy level, fatigue, or tension throughout the day?",
+      "physical-06": "How would I rate the quality and regularity of my sleep?",
+      "physical-07": "Do I notice how my breathing patterns change under stress or calm?",
+      "physical-08": "When was the last time I completed a professional medical check-up?",
+      "physical-09": "Do I observe early signals of imbalance (pain, tiredness, restlessness) before they become problems?",
+      "physical-10": "What small physical changes have I implemented recently, and what impact have they had?",
+      "intellectual-01": "How clearly do I recognize my recurring thought patterns or mental habits?",
+      "intellectual-02": "Do I regularly challenge my assumptions and verify my sources of information?",
+      "intellectual-03": "How consciously do I learn? Do I have defined learning goals and a structured method?",
+      "intellectual-04": "Do I notice cognitive biases influencing my decisions?",
+      "intellectual-05": "How effectively do I manage focus and attention in a world of distractions?",
+      "intellectual-06": "When facing uncertainty, do I respond with curiosity or emotional reaction?",
+      "intellectual-07": "How well do I balance emotional regulation with rational analysis?",
+      "intellectual-08": "How aligned are my current actions with my defined values and long-term direction?",
+      "intellectual-09": "Do I practice reflection daily or weekly on what I have learned or improved intellectually?",
+      "intellectual-10": "How frequently do I engage in feedback or dialogue that challenges my perspective?",
+      "existential-01": "How often do I reflect on who I am beyond my roles and achievements?",
+      "existential-02": "Do I have a clear sense of purpose or meaning guiding my decisions?",
+      "existential-03": "How aware am I of the connection between my values and daily choices?",
+      "existential-04": "When I experience uncertainty or loss, can I maintain a sense of calm and perspective?",
+      "existential-05": "Do I feel connected to others and to the broader context of life?",
+      "existential-06": "How regularly do I practice being fully attentive to the current moment?",
+      "existential-07": "How often do I act with compassion or understanding rather than judgment?",
+      "existential-08": "Do I experience coherence between what I believe, what I say, and what I do?",
+      "existential-09": "Do I allocate time for introspection, meditation, or solitude?",
+      "existential-10": "How open am I to questioning my beliefs and expanding my understanding of truth?"
+    },
+    "controls": {
+      "start": "Start my reflection",
+      "previous": "Back",
+      "next": "Next prompt",
+      "finish": "See my profile",
+      "restart": "Start again"
+    }
+  },
+  "results": {
+    "eyebrow": "Your Reflection Profile",
+    "title": "A starting point—not a verdict.",
+    "intro": "Your responses offer a snapshot of today. Use it to choose where to look more closely, not to label yourself.",
+    "disclaimer": "This is a Reflection Profile, not a diagnosis or an objective measure of how self-aware you are. It can help you notice areas that may be worth exploring.",
+    "domainScoresTitle": "What your responses suggest today",
+    "scoreOutOf": "{score} out of 5",
+    "areasTitle": "What may be worth a closer look",
+    "areasIntro": "These topics come from your lowest-rated responses. Treat them as prompts for curiosity, not conclusions.",
+    "recommendationsTitle": "Choose one small experiment to begin.",
+    "recommendationsIntro": "You do not need to act on everything. Pick one low-risk, observable step and review what you learn.",
+    "patchLabel": "Suggested patch",
+    "resourcesLabel": "Related resources",
+    "noResources": "No matching resource is listed yet. You can still try the small patch.",
+    "retake": "Retake the reflection",
+    "exploreResources": "Explore related resources",
+    "whitePaperCta": "Get the white paper",
+    "print": "Print profile"
+  },
+  "recommendations": {
+    "boundary": "These are reflective experiments, not medical or psychological advice. Keep experiments small, observable, reversible, and low-risk.",
+    "patches": {
+      "patch-observe-food-choices": {
+        "title": "Observe food-choice cues",
+        "action": "For 7 days, note one food choice and what seemed to prompt it, without judging the choice."
+      },
+      "patch-balanced-meal-check": {
+        "title": "Notice balance, not perfection",
+        "action": "Once a day for 7 days, briefly note whether your eating felt balanced or extreme and what context influenced it."
+      },
+      "patch-movement-log": {
+        "title": "Make movement visible",
+        "action": "For 7 days, record the movement or exercise you completed, including days with none. Review the pattern without self-judgment."
+      },
+      "patch-strength-flexibility-balance": {
+        "title": "Check your movement mix",
+        "action": "For one week, note whether each movement session included strength, flexibility, both, or neither."
+      },
+      "patch-body-scan": {
+        "title": "Run a one-minute body scan",
+        "action": "At the same time each day, pause for one minute and note energy, fatigue, and tension."
+      },
+      "patch-sleep-log": {
+        "title": "Observe sleep and wake times",
+        "action": "For 7 days, record approximate sleep and wake times plus one word about how rested you feel."
+      },
+      "patch-breath-check": {
+        "title": "Notice the breath in two contexts",
+        "action": "Once during calm and once during stress, notice the pace and depth of your breathing without trying to change it."
+      },
+      "patch-checkup-review": {
+        "title": "Review professional care",
+        "action": "Check when your last professional medical check-up occurred. If you are unsure what is appropriate, ask a qualified professional."
+      },
+      "patch-early-signal-log": {
+        "title": "Record early body signals",
+        "action": "For 7 days, note recurring pain, tiredness, tension, or restlessness and the surrounding context. Seek qualified care for warning signs or concerns."
+      },
+      "patch-review-physical-change": {
+        "title": "Review one recent change",
+        "action": "Choose one recent physical change and write what you expected, what happened, and whether to continue, revise, or stop."
+      },
+      "patch-thought-pattern-log": {
+        "title": "Name one recurring thought",
+        "action": "When a familiar thought appears, write the situation, the thought, and what you did next. Review after 7 days."
+      },
+      "patch-verify-one-source": {
+        "title": "Verify before accepting",
+        "action": "Choose one claim this week and check it against an independent, reliable source before acting on it."
+      },
+      "patch-define-learning-session": {
+        "title": "Define one learning session",
+        "action": "Set one specific learning goal, choose a method, and schedule one focused 25-minute session."
+      },
+      "patch-bias-pause": {
+        "title": "Add a bias pause",
+        "action": "Before one meaningful decision, ask: What assumption am I treating as fact, and what evidence could challenge it?"
+      },
+      "patch-focus-block": {
+        "title": "Protect one focus block",
+        "action": "Schedule one 25-minute block with notifications and visible distractions removed; note what helped or interrupted you."
+      },
+      "patch-curiosity-question": {
+        "title": "Replace certainty with a question",
+        "action": "When uncertainty triggers a reaction, pause and write one curious question before responding."
+      },
+      "patch-pause-name-analyze": {
+        "title": "Pause, name, then analyze",
+        "action": "Before one difficult response, name the emotion, list the available facts, and then choose the next action."
+      },
+      "patch-values-action-check": {
+        "title": "Compare one action with one value",
+        "action": "Choose one important value and review one daily decision against it for 7 days."
+      },
+      "patch-weekly-learning-review": {
+        "title": "Run a weekly learning review",
+        "action": "At week’s end, write what you learned, what changed in your thinking, and one next step."
+      },
+      "patch-seek-one-perspective": {
+        "title": "Invite one different perspective",
+        "action": "Ask a trusted person for one observation that could challenge your view. Listen first; decide later what to integrate."
+      },
+      "patch-role-free-reflection": {
+        "title": "Look beyond your roles",
+        "action": "Set aside 10 minutes to write who you are when job titles, achievements, and social roles are left out."
+      },
+      "patch-meaning-note": {
+        "title": "Notice one meaningful moment",
+        "action": "For 7 days, record one activity or moment that felt meaningful and what made it matter to you."
+      },
+      "patch-daily-values-check": {
+        "title": "Connect values to choices",
+        "action": "Each evening for 7 days, note one choice that aligned with a value and one that did not."
+      },
+      "patch-perspective-pause": {
+        "title": "Create a perspective pause",
+        "action": "During one uncertain moment, write what is known, what is not known, and what remains within your control."
+      },
+      "patch-connection-action": {
+        "title": "Take one deliberate step toward connection",
+        "action": "Choose one small act of attentive connection with a person, community, or natural setting this week."
+      },
+      "patch-one-minute-presence": {
+        "title": "Practice one minute of presence",
+        "action": "Once a day, give one ordinary activity your full attention for one minute and notice when attention wanders."
+      },
+      "patch-curiosity-before-judgment": {
+        "title": "Ask before judging",
+        "action": "When a judgment appears, pause and form one question that could increase understanding."
+      },
+      "patch-coherence-check": {
+        "title": "Check belief, word, and action",
+        "action": "Choose one important situation and compare what you believe, what you said, and what you did. Note one gap without self-blame."
+      },
+      "patch-scheduled-reflection": {
+        "title": "Schedule quiet reflection",
+        "action": "Reserve one device-free 10-minute period this week for journaling, meditation, or quiet reflection."
+      },
+      "patch-question-one-belief": {
+        "title": "Question one belief",
+        "action": "Choose one belief you hold strongly and write what supports it, what could challenge it, and what remains uncertain."
+      }
+    }
+  },
+  "resources": {
+    "eyebrow": "Resource library",
+    "title": "Choose what you want to explore next.",
+    "intro": "Filter by body, mind, meaning, or format. Browse books, practices, videos, courses, tools, and other resources for the question or pattern that interests you. Inclusion is not a clinical endorsement.",
+    "searchLabel": "Search the resource library",
+    "searchPlaceholder": "Search by title, topic, or format…",
+    "filterPillar": "Filter by pillar",
+    "filterType": "Filter by type",
+    "filterLanguage": "Filter by language",
+    "typeFilterLabel": "Filter by format",
+    "allTypes": "All types",
+    "typeGroups": {
+      "document": "Documents",
+      "practice": "Practices",
+      "book": "Books",
+      "course": "Courses",
+      "video": "Videos",
+      "app": "Apps",
+      "film": "Films",
+      "presentation": "Presentations",
+      "website": "Websites",
+      "music": "Music",
+      "poetry": "Poetry"
+    },
+    "resultsCount": "{count} resources to explore",
+    "noResults": "Nothing matches those filters yet.",
+    "clearFilters": "Clear filters",
+    "openResource": "Open resource",
+    "downloadResource": "Download resource",
+    "unknownAuthor": "Author not recorded",
+    "types": {
+      "app": "App",
+      "book": "Book",
+      "catalog": "Catalog",
+      "course": "Course",
+      "document": "Document",
+      "documentary": "Documentary",
+      "exercise": "Exercise",
+      "film": "Film",
+      "guide": "Guide",
+      "lecture-series": "Lecture series",
+      "music": "Music",
+      "poetry": "Poetry",
+      "practice": "Practice",
+      "presentation": "Presentation",
+      "spreadsheet": "Spreadsheet",
+      "study-topic": "Study topic",
+      "video": "Video",
+      "video-series": "Video series",
+      "website": "Website",
+      "white-paper": "White paper",
+      "article": "Article",
+      "other": "Other"
+    },
+    "suggest": {
+      "eyebrow": "Know a resource worth sharing?",
+      "title": "Help someone discover a useful next step.",
+      "description": "Suggest a book, practice, video, course, or tool. In this offline preview, your submission is saved as pending on this device and is never published automatically.",
+      "resourceTitle": "Resource title",
+      "pillar": "Which pillar fits best?",
+      "type": "Format",
+      "chooseType": "Choose a format",
+      "descriptionLabel": "What is it?",
+      "url": "Resource URL",
+      "tags": "Topics or tags",
+      "whyUseful": "Why would you recommend it?",
+      "email": "Contact email",
+      "titlePlaceholder": "Resource name",
+      "descriptionPlaceholder": "Briefly describe the resource",
+      "urlPlaceholder": "https://example.com",
+      "tagsPlaceholder": "focus, sleep, meaning",
+      "emailPlaceholder": "you@example.com",
+      "submit": "Save suggestion for review",
+      "success": "Saved as pending on this device. It has not been submitted or published.",
+      "error": "Complete the required fields and use a valid http or https URL.",
+      "pending": "Pending review",
+      "contributor": {
+        "revealLabel": "Credit me publicly if this resource is approved.",
+        "revealHelp": "Leave this unchecked to contribute anonymously. If selected, the display name, link, and note below may appear on the resource card.",
+        "nameLabel": "Public display name",
+        "namePlaceholder": "The name readers will see",
+        "linkLabel": "Public profile or website (optional)",
+        "linkPlaceholder": "https://example.com",
+        "readerMessageLabel": "A note for future readers (optional)",
+        "readerMessagePlaceholder": "What should someone know before they open this resource?",
+        "privacy": "Only your chosen display name, public link, and reader note may appear after approval. Your email is used for review only and is never displayed. In this offline preview, nothing is sent or published.",
+        "nameRequired": "Enter the display name you want readers to see.",
+        "linkInvalid": "Use a valid http or https URL."
+      }
+    },
+    "contributor": {
+      "attribution": "Contributed by {name}",
+      "trigger": "Read a note from {name}",
+      "messageLabel": "Why they shared it",
+      "messageHeading": "A note from {name}",
+      "visitLink": "View contributor profile",
+      "close": "Close contributor note"
+    },
+    "random": {
+      "button": "Pick one for me",
+      "buttonAgain": "Pick another",
+      "status": "Your random pick: {title}",
+      "empty": "No resources are available with these filters.",
+      "ariaLabel": "Choose a random resource from the current results",
+      "badge": "Random pick"
+    }
+  },
+  "whitePaper": {
+    "eyebrow": "The complete framework",
+    "title": "See the whole Self-Patching framework.",
+    "description": "Read how the three pillars, the five-step loop, and the Reflection Inventory fit together—and how to turn what you notice into a small, testable patch.",
+    "emailLabel": "Email address (required for this local demo)",
+    "emailPlaceholder": "you@example.com",
+    "languageLabel": "Selected language",
+    "submit": "Continue to the PDF",
+    "successTitle": "The white paper is ready.",
+    "successBody": "Open or download the PDF whenever you’re ready.",
+    "download": "Read the white paper",
+    "privacy": "This demo saves your email only in this browser to test the access flow. It is not sent, used for marketing, or connected to your reflection.",
+    "invalidEmail": "Enter a valid email address.",
+    "error": "The request could not be saved. Please try again."
+  },
+  "contact": {
+    "eyebrow": "Questions, ideas, and collaboration",
+    "title": "Have a question—or something worth contributing?",
+    "intro": "Share feedback, propose a contribution, ask a question, or explore a collaboration around Self-Patching.",
+    "offlineTitle": "Local test mode",
+    "offlineNotice": "This preview cannot send messages. Anything entered here is saved only in this browser for testing.",
+    "disclaimer": "Use test details only. Do not enter confidential, sensitive, medical, or other personal information.",
+    "submit": "Save test message locally",
+    "invalid": "Complete the required fields and enter a valid email address.",
+    "successLocal": "Saved locally for testing. This message has not been sent.",
+    "successSession": "Saved for this session only. This message has not been sent and will disappear when the page closes.",
+    "storageLocal": "Saved messages remain in this browser and are not transmitted.",
+    "storageSession": "Browser storage is unavailable, so this message will disappear when the page closes.",
+    "fields": {
+      "reason": "What would you like to do?",
+      "name": "Your name",
+      "email": "Email address",
+      "organization": "Organization or community (optional)",
+      "message": "Your message"
+    },
+    "chooseReason": "Choose one",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@example.com",
+    "organizationPlaceholder": "Organization or community",
+    "messagePlaceholder": "What would you like to share?",
+    "reasons": {
+      "question": "Ask a question",
+      "feedback": "Share feedback",
+      "contribution": "Propose a contribution",
+      "collaboration": "Explore a collaboration",
+      "other": "Something else"
+    }
+  },
+  "topics": {
+    "nutrition-awareness": "Food-choice awareness",
+    "balanced-nutrition": "Balanced nutrition",
+    "physical-activity": "Physical activity",
+    "strength-flexibility": "Strength and flexibility",
+    "body-signals": "Energy, fatigue, and tension",
+    "sleep-quality": "Sleep quality and regularity",
+    "breathing-awareness": "Breathing awareness",
+    "professional-checkup": "Professional medical check-up",
+    "early-warning-signals": "Early body signals",
+    "physical-experiment-review": "Reviewing physical changes",
+    "thought-patterns": "Thought patterns",
+    "source-verification": "Assumptions and source verification",
+    "learning-method": "Learning goals and methods",
+    "cognitive-biases": "Cognitive biases",
+    "focus-attention": "Focus and attention",
+    "uncertainty-response": "Response to uncertainty",
+    "emotion-reason-balance": "Emotion and rational analysis",
+    "values-alignment": "Values and long-term direction",
+    "intellectual-reflection": "Learning reflection",
+    "challenging-feedback": "Challenging feedback",
+    "identity-beyond-roles": "Identity beyond roles",
+    "meaning-purpose": "Meaning and purpose",
+    "values-daily-choices": "Values and daily choices",
+    "uncertainty-loss-perspective": "Perspective in uncertainty or loss",
+    "connection": "Connection with others and life",
+    "present-moment-awareness": "Present-moment awareness",
+    "compassion-vs-judgment": "Compassion and understanding",
+    "belief-word-action-coherence": "Coherence between belief, word, and action",
+    "introspection-solitude": "Introspection and solitude",
+    "belief-inquiry": "Questioning beliefs"
+  },
+  "offlineUi": {
+    "meta": {
+      "title": "Self-Patching — Notice one pattern. Try one small change."
+    },
+    "a11y": {
+      "skip": "Skip to content",
+      "menu": "Open navigation"
+    },
+    "nav": {
+      "approach": "How it works",
+      "test": "Reflection",
+      "resources": "Resources",
+      "whitepaper": "White paper"
+    },
+    "hero": {
+      "eyebrow": "A practical framework for meaningful growth",
+      "title": "Find direction, improve one area, and feel more in control.",
+      "lead": "Read the whole paper first. Then explore curated books, tools, practices, and media linked to body, mind, and meaning.",
+      "primaryCta": "Read the paper",
+      "secondaryCta": "Explore resources",
+      "pointOne": "Read first, then decide your next step",
+      "pointTwo": "No account · offline-first demo",
+      "pointThree": "Developmental framing, not diagnosis",
+      "optionalSection": "Optional reflection",
+      "optionalCta": "Optional: take a quick reflection",
+      "visualKicker": "One patch at a time",
+      "visualCore": "notice first",
+      "visualNote": "Return to any step when new evidence appears.",
+      "scroll": "See how it works"
+    },
+    "cycle": {
+      "ariaLabel": "The five-step Self-Patching learning loop",
+      "eyebrow": "The Self-Patching loop",
+      "title": "A five-step loop for learning from real life.",
+      "intro": "Observe what is happening. Reflect on what may be shaping it. Adjust one thing. Practice it in real conditions. Review what changed—and decide whether to continue, revise, or stop.",
+      "caption": "A patch is an experiment, not a promise. Every outcome gives you information.",
+      "stages": {
+        "observe": {
+          "title": "Observe",
+          "description": "Catch a recurring signal in your body, thoughts, feelings, choices, or routines."
+        },
+        "reflect": {
+          "title": "Reflect",
+          "description": "Ask what may be shaping it—and what you still do not know."
+        },
+        "adjust": {
+          "title": "Adjust",
+          "description": "Choose one small, low-risk change you can reverse."
+        },
+        "practice": {
+          "title": "Practice",
+          "description": "Try it consistently enough to gather useful evidence."
+        },
+        "review": {
+          "title": "Review",
+          "description": "Keep, revise, or stop based on what you learned."
+        }
+      }
+    },
+    "domains": {
+      "all": "All",
+      "physical": "Physical Awareness",
+      "intellectual": "Intellectual Awareness",
+      "existential": "Existential Awareness",
+      "physicalShort": "Body",
+      "intellectualShort": "Mind",
+      "existentialShort": "Meaning"
+    },
+    "assessment": {
+      "introTitle": "30 prompts. About 6–7 minutes. No account.",
+      "introBody": "Answer from your usual experience—not the version of yourself you think you should be. At the end, you’ll see a private profile across three domains and a few small experiments to consider.",
+      "start": "Start my reflection",
+      "back": "Back",
+      "next": "Next prompt",
+      "progress": "{count}% complete",
+      "finish": "See my profile",
+      "answerRequired": "Choose one response before continuing.",
+      "scale": {
+        "1": "Rarely true",
+        "2": "Occasionally true",
+        "3": "Sometimes true",
+        "4": "Usually true",
+        "5": "Consistently true"
+      }
+    },
+    "results": {
+      "nextEyebrow": "What may be worth a closer look",
+      "nextTitle": "Choose one small experiment to begin.",
+      "resourcesCta": "Explore related resources",
+      "restart": "Retake the reflection",
+      "scoreNote": "Average response · a reflection signal, not an awareness score",
+      "exploreArea": "A pattern to explore",
+      "defaultPatch": "Notice one signal for seven days, try one small change, and review what you learn."
+    },
+    "resources": {
+      "filterLabel": "Filter by pillar",
+      "accessNote": "Resource and GitHub links require internet.",
+      "empty": "Nothing matches those filters yet.",
+      "clear": "Clear filters",
+      "count": "{count} resources to explore",
+      "openExternal": "Open resource",
+      "openGitHub": "Open on GitHub",
+      "openLocal": "Open local source",
+      "viewCatalog": "View catalog entry",
+      "types": {
+        "resource": "Resource"
+      }
+    },
+    "suggest": {
+      "eyebrow": "Know a resource worth sharing?",
+      "title": "Help someone discover a useful next step.",
+      "intro": "Suggest a book, practice, video, course, or tool. In this offline preview, your submission is saved as pending on this device and is never published automatically.",
+      "fields": {
+        "title": "Resource title",
+        "pillar": "Which pillar fits best?",
+        "type": "Format",
+        "description": "What is it?",
+        "url": "Resource URL (optional)",
+        "tags": "Topics or tags (optional)",
+        "why": "Why would you recommend it? (optional)",
+        "email": "Contact email (optional)"
+      },
+      "choose": "Choose one",
+      "chooseType": "Choose a format",
+      "tagsPlaceholder": "sleep, focus, reflection",
+      "submit": "Save suggestion for review",
+      "invalid": "Complete the required fields and use a valid http or https URL.",
+      "success": "Saved as pending on this device. It has not been submitted or published.",
+      "successSession": "Saved for this session as pending. It has not been submitted or published."
+    },
+    "download": {
+      "eyebrow": "The complete framework",
+      "title": "See the whole Self-Patching framework.",
+      "intro": "Read how the three pillars, the five-step loop, and the Reflection Inventory fit together—and how to turn what you notice into a small, testable patch.",
+      "format": "PDF · English",
+      "version": "Version 1.1 · May 2026",
+      "local": "Available offline with this page",
+      "emailLabel": "Email address (required for this local demo)",
+      "emailPlaceholder": "you@example.com",
+      "submit": "Continue to the PDF",
+      "privacy": "This demo saves your email only in this browser to test the access flow. It is not sent, used for marketing, or connected to your reflection.",
+      "ready": "The white paper is ready.",
+      "downloadLink": "Read the white paper",
+      "saveHint": "If the PDF opens in your browser, use Save As to keep a copy.",
+      "invalid": "Enter a valid email address to continue to the local PDF."
+    },
+    "storage": {
+      "local": "Local test mode: pending suggestions stay in this browser and at this file location.",
+      "session": "Session-only mode: browser storage is unavailable, so pending entries disappear when this page closes."
+    },
+    "footer": {
+      "backToTop": "Back to the top ↑"
+    }
+  },
+  "hero": {
+    "optionalCta": "Optional: take a quick reflection",
+    "optionalSection": "Optional reflection"
+  },
+  "footer": {
+    "boundary": "Self-Patching is a non-therapeutic developmental approach. It does not replace professional medical, psychological, psychiatric, or clinical care. Do not use it for self-diagnosis or self-treatment. Seek qualified professional support when needed.",
+    "copyright": "© {year} Self-Patching",
+    "privacy": "Privacy",
+    "sourceNote": "Built from the canonical Self-Patching framework."
+  }
+}
