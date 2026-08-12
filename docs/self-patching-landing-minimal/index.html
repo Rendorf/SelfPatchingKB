@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Self-Patching | Awareness-first Growth</title>
+    <meta name="description" content="A system of knowledge for increasing awareness to improve productivity and life satisfaction." />
+    <style>
+      :root {
+        --bg: #050816;
+        --card: #10162d;
+        --text: #edf2ff;
+        --muted: #97a2bd;
+        --accent: #7dd3fc;
+        --accent-2: #c084fc;
+        --border: #233057;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        line-height: 1.55;
+        background: radial-gradient(circle at 15% 20%, #1b2441 0, #050816 48%), var(--bg);
+        color: var(--text);
+      }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .page {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 2rem 1rem 3rem;
+      }
+      header {
+        display: grid;
+        gap: 1rem;
+        padding: 2rem 1.25rem;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        background: linear-gradient(135deg, rgba(125, 211, 252, 0.08), rgba(192, 132, 252, 0.07));
+      }
+      h1 { margin: 0; font-size: clamp(2rem, 3.6vw, 3rem); }
+      .muted { color: var(--muted); }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+      .btn {
+        display: inline-block;
+        border: 1px solid transparent;
+        border-radius: 999px;
+        padding: .65rem 1rem;
+        font-weight: 600;
+      }
+      .btn-primary { background: var(--accent); color: #041025; }
+      .btn-secondary { border-color: var(--accent); color: var(--accent); }
+      .btn-muted { border-color: var(--border); color: var(--muted); }
+      section {
+        margin-top: 1.25rem;
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 1.25rem;
+        background: var(--card);
+      }
+      h2 { margin-top: 0; }
+      .pillars, .steps {
+        display: grid;
+        gap: 0.8rem;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      }
+      .card {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 0.9rem;
+        background: #0d1430;
+      }
+      .card h3 { margin: 0 0 .4rem; color: #f8fafc; }
+      .resource-list { margin: 0; padding-left: 1.1rem; }
+      .resource-list li { margin: .6rem 0; }
+      footer {
+        margin-top: 1.5rem;
+        color: var(--muted);
+        font-size: .95rem;
+        display: flex;
+        justify-content: space-between;
+        gap: .8rem;
+        flex-wrap: wrap;
+      }
+      @media (max-width: 640px) {
+        .page { padding: 1rem 0.7rem 2rem; }
+        header { padding: 1.4rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <p class="muted" style="margin:0;">Self-Patching · Awareness-first growth</p>
+        <h1>Self-Patching Landing</h1>
+        <p>
+          A system of knowledge which helps you navigate in the process of increasing your awareness
+          which leads to better productivity and subjective satisfaction with your life.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="../self-patching-landing/assets/downloads/Self-Patching-White-Paper-v1.1.pdf" download>
+            Read the paper
+          </a>
+          <a class="btn btn-secondary" href="#resources">See resources</a>
+          <a class="btn btn-muted" href="#contact">Contact</a>
+        </div>
+      </header>
+      <section>
+        <h2>How the framework works</h2>
+        <p class="muted" style="margin-top:0;">
+          Self-Patching starts from your current level and helps you move gradually instead of forcing big changes.
+        </p>
+        <h3 style="margin-bottom: .5rem;">3 pillars</h3>
+        <div class="pillars">
+          <article class="card">
+            <h3>Physical awareness</h3>
+            <p class="muted">Body signals, energy, routines, sleep, and recovery are tracked for practical stability.</p>
+          </article>
+          <article class="card">
+            <h3>Intellectual awareness</h3>
+            <p class="muted">Thinking quality, habits, learning flow, and decision habits become sharper over time.</p>
+          </article>
+          <article class="card">
+            <h3>Existential awareness</h3>
+            <p class="muted">Values, meaning, and alignment help create work and life momentum that feels personally true.</p>
+          </article>
+        </div>
+      </section>
+      <section>
+        <h2>Awareness growth method</h2>
+        <div class="steps">
+          <article class="card">
+            <h3>1) Observe</h3>
+            <p class="muted">Notice where attention, energy, and emotions are repeated.</p>
+          </article>
+          <article class="card">
+            <h3>2) Adjust</h3>
+            <p class="muted">Add one small change and keep it simple.</p>
+          </article>
+          <article class="card">
+            <h3>3) Review</h3>
+            <p class="muted">Measure the effect, keep what works, refine what does not.</p>
+          </article>
+        </div>
+      </section>
+      <section id="resources">
+        <h2>Explore resources</h2>
+        <p class="muted" style="margin-top:0;">A short starter set from the Self-Patching knowledge base:</p>
+        <ul class="resource-list">
+          <li><a href="https://github.com/Rendorf/SelfPatchingKB/blob/main/09-source/Self_Patching_Presentation/Копия%20Self_Patching_Approach_v.1.2.docx">White paper source draft</a></li>
+          <li><a href="https://github.com/Rendorf/SelfPatchingKB/blob/main/03-domains/physical.md">Physical awareness domain guide</a></li>
+          <li><a href="https://github.com/Rendorf/SelfPatchingKB/blob/main/03-domains/intellectual.md">Intellectual awareness domain guide</a></li>
+          <li><a href="https://github.com/Rendorf/SelfPatchingKB/blob/main/03-domains/existential.md">Existential awareness domain guide</a></li>
+          <li><a href="https://github.com/Rendorf/SelfPatchingKB/blob/main/11-resources/README.md">Curated resource catalog</a></li>
+        </ul>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p class="muted" style="margin-top:0;">Have feedback, want enterprise support, or want a private coaching path?</p>
+        <ul>
+          <li><a href="https://github.com/Rendorf/SelfPatchingKB/discussions/new/choose">Start a discussion on GitHub</a></li>
+          <li><a href="https://github.com/Rendorf/SelfPatchingKB/issues/new/choose">Submit a request</a></li>
+        </ul>
+      </section>
+      <footer>
+        <span>Built as a minimal static landing variant.</span>
+        <span>© 2026 Self-Patching</span>
+      </footer>
+    </main>
+  </body>
+</html>
