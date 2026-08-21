@@ -1,0 +1,2071 @@
+[
+  {
+    "id": "resource.video.twenty-one-day-mental-diet",
+    "slug": "video-twenty-one-day-mental-diet",
+    "title": "21 Day Mental Diet",
+    "creator": "Brian Tracy",
+    "creators": [
+      "Brian Tracy"
+    ],
+    "type": "video",
+    "sourceType": "video",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "mind-management",
+      "behavior-change"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "21 Day Mental Diet (Youtube, Brian Tracy)",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/videos/twenty-one-day-mental-diet.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.music.alive",
+    "slug": "music-alive",
+    "title": "Alive",
+    "creator": "Chase&Status",
+    "creators": [
+      "Chase&Status",
+      "Jacob Banks"
+    ],
+    "type": "music",
+    "sourceType": "music",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "motivation"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5d/ef/1e/5def1e62-9bd8-4af3-6dd0-f1ae1c2ec638/00602537565665.rgb.jpg/600x600bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Alive Chase&Status, Jacob Banks",
+    "sourceUrl": "https://music.apple.com/us/album/alive-feat-jacob-banks/1443473954?i=1443474117&uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/music/alive.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.tavistock-lectures-en",
+    "slug": "book-tavistock-lectures-en",
+    "title": "Analytical Psychology: Its Theory and Practice",
+    "creator": "Карл Юнг",
+    "creators": [
+      "Карл Юнг"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "analytical-psychology",
+      "psychology"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/0710060513-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.tavistock-lectures.",
+    "sourceUrl": "https://openlibrary.org/isbn/0710060513",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/tavistock-lectures-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.book.atomic-habits-en",
+    "slug": "book-atomic-habits-en",
+    "title": "Atomic Habits",
+    "creator": "James Clear",
+    "creators": [
+      "James Clear"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "habits",
+      "behavior-change"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Atomic Habits > James Clear",
+    "sourceUrl": "https://openlibrary.org/isbn/9780735211292",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/atomic-habits-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.supernatural-mind-en",
+    "slug": "book-supernatural-mind-en",
+    "title": "Becoming Supernatural",
+    "creator": "Джо Диспенза",
+    "creators": [
+      "Джо Диспенза"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "human-potential",
+      "personal-development"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9781401953119-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.supernatural-mind.",
+    "sourceUrl": "https://openlibrary.org/isbn/9781401953119",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/supernatural-mind-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.app.calm",
+    "slug": "app-calm",
+    "title": "Calm",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "meditation",
+      "mindfulness"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/83/7c/9c837c3b-d062-55a7-d864-8109a91d4a72/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Calm",
+    "sourceUrl": "https://apps.apple.com/us/app/calm/id571800810?uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/calm.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.emotional-intelligence-en",
+    "slug": "book-emotional-intelligence-en",
+    "title": "Emotional Intelligence",
+    "creator": "Daniel Goleman",
+    "creators": [
+      "Daniel Goleman"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "emotional-intelligence",
+      "psychology"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780747526223-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.emotional-intelligence.",
+    "sourceUrl": "https://openlibrary.org/isbn/9780747526223",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/emotional-intelligence-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.book.getting-things-done-en",
+    "slug": "book-getting-things-done-en",
+    "title": "Getting Things Done",
+    "creator": "David Allen",
+    "creators": [
+      "David Allen"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "productivity"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/0670889067-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Getting Things Done > David Allen",
+    "sourceUrl": "https://openlibrary.org/isbn/0670889067",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/getting-things-done-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.app.headspace",
+    "slug": "app-headspace",
+    "title": "HeadSpace",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "meditation",
+      "mindfulness"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/ee/1b/3cee1b31-14e8-7321-7356-f8c04ccdadb8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "HeadSpace",
+    "sourceUrl": "https://apps.apple.com/us/app/headspace-sleep-meditation/id493145008?uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/headspace.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.how-to-be-a-stoic-en",
+    "slug": "book-how-to-be-a-stoic-en",
+    "title": "How to Be a Stoic",
+    "creator": "Массимо Пильюччи",
+    "creators": [
+      "Массимо Пильюччи"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "stoicism",
+      "philosophy"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9781846045073-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.how-to-be-a-stoic.",
+    "sourceUrl": "https://openlibrary.org/isbn/9781846045073",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/how-to-be-a-stoic-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.book.inner-engineering-en",
+    "slug": "book-inner-engineering-en",
+    "title": "Inner Engineering",
+    "creator": "Садхгуру",
+    "creators": [
+      "Садхгуру"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "personal-development",
+      "philosophy"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780812997798-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.inner-engineering.",
+    "sourceUrl": "https://openlibrary.org/isbn/9780812997798",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/inner-engineering-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.course.inner-engineering-online",
+    "slug": "course-inner-engineering-online",
+    "title": "Inner Engineering online",
+    "creators": [],
+    "type": "course",
+    "sourceType": "course",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "personal-development",
+      "philosophy"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "isha.sadhguru.com - Inner Engineering online",
+    "sourceUrl": "https://isha.sadhguru.com/",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/courses/inner-engineering-online.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.introduction-to-psychoanalysis-en",
+    "slug": "book-introduction-to-psychoanalysis-en",
+    "title": "Introductory Lectures on Psychoanalysis",
+    "creator": "Зигмунд Фрейд",
+    "creators": [
+      "Зигмунд Фрейд"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "psychoanalysis",
+      "psychology"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780871401182-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.introduction-to-psychoanalysis.",
+    "sourceUrl": "https://openlibrary.org/isbn/9780871401182",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/introduction-to-psychoanalysis-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.poetry.invictus-en",
+    "slug": "poetry-invictus-en",
+    "title": "Invictus",
+    "creator": "Ханли У.Е.",
+    "creators": [
+      "Ханли У.Е."
+    ],
+    "type": "other",
+    "sourceType": "poetry",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "resilience",
+      "motivation"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed English original linked to work.poetry.invictus.",
+    "sourceUrl": "https://pobeda.life/blog/nepokorenniu-henly",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/poetry/invictus-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.course.learning-how-to-learn",
+    "slug": "course-learning-how-to-learn",
+    "title": "Learning How to Learn",
+    "creator": "Barbara Oakley",
+    "creators": [
+      "Barbara Oakley"
+    ],
+    "type": "course",
+    "sourceType": "course",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "learning",
+      "mind-management"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Learning How to Learn (Coursera, Barbara Oakley)",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/courses/learning-how-to-learn.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.lifespan-en",
+    "slug": "book-lifespan-en",
+    "title": "Lifespan",
+    "creator": "Девид Синклер",
+    "creators": [
+      "Девид Синклер"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "aging",
+      "health"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9781501191978-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Девид Синклер LifeSpan",
+    "sourceUrl": "https://openlibrary.org/isbn/9781501191978",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/lifespan-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.app.madbars",
+    "slug": "app-madbars",
+    "title": "MadBars",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "fitness",
+      "calisthenics"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/d8/16/bdd81625-f9d8-fbc4-9ea5-30be12998e6b/AppIcon-0-0-1x_U007emarketing-0-10-0-0-85-220.png/512x512bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "MadBars",
+    "sourceUrl": "https://apps.apple.com/us/app/madbarz-bodyweight-workouts/id969057083?uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/madbars.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.man-and-his-symbols-en",
+    "slug": "book-man-and-his-symbols-en",
+    "title": "Man and His Symbols",
+    "creator": "Карл Юнг",
+    "creators": [
+      "Карл Юнг"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "analytical-psychology",
+      "psychology"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780385052214-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.man-and-his-symbols.",
+    "sourceUrl": "https://openlibrary.org/isbn/9780385052214",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/man-and-his-symbols-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.book.mans-search-for-meaning-en",
+    "slug": "book-mans-search-for-meaning-en",
+    "title": "Man's Search for Meaning",
+    "creator": "Виктор Франкл",
+    "creators": [
+      "Виктор Франкл"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "meaning",
+      "resilience"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780671244224-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.mans-search-for-meaning.",
+    "sourceUrl": "https://openlibrary.org/isbn/9780671244224",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/mans-search-for-meaning-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.book.meditations-en",
+    "slug": "book-meditations-en",
+    "title": "Meditations",
+    "creator": "Марк Аврелий",
+    "creators": [
+      "Марк Аврелий"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "philosophy",
+      "stoicism"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780812968255-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.meditations.",
+    "sourceUrl": "https://openlibrary.org/isbn/9780812968255",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/meditations-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.music.my-name-is-human",
+    "slug": "music-my-name-is-human",
+    "title": "My Name is Human",
+    "creator": "Highly Suspect",
+    "creators": [
+      "Highly Suspect"
+    ],
+    "type": "music",
+    "sourceType": "music",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "motivation",
+      "human-potential"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "My Name is Human - Highly Suspect",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/music/my-name-is-human.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.sapiens-en",
+    "slug": "book-sapiens-en",
+    "title": "Sapiens: A Brief History of Humankind",
+    "creator": "харари",
+    "creators": [
+      "харари"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "history",
+      "human-potential"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.sapiens.",
+    "sourceUrl": "https://openlibrary.org/works/OL17075811W/Sapiens",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/sapiens-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.app.shape-lucid-dreaming",
+    "slug": "app-shape-lucid-dreaming",
+    "title": "Shape: Lucid Dreaming",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "dreaming"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/e5/a2/99e5a2bb-0923-68d4-6ab1-9fbc2dea6b91/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Shape: Lucid Dreaming",
+    "sourceUrl": "https://apps.apple.com/us/app/shape-lucid-dreaming/id1577026266?uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/shape-lucid-dreaming.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.soul-in-the-game-en",
+    "slug": "book-soul-in-the-game-en",
+    "title": "Soul in the Game",
+    "creators": [],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "meaning",
+      "personal-development"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Soul In The Game",
+    "sourceUrl": "https://openlibrary.org/isbn/9780857199072",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/soul-in-the-game-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.seven-habits-of-highly-effective-people-en",
+    "slug": "book-seven-habits-of-highly-effective-people-en",
+    "title": "The 7 Habits of Highly Effective People",
+    "creator": "Steven Covey",
+    "creators": [
+      "Steven Covey"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "habits",
+      "productivity"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9781982137274-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.seven-habits-of-highly-effective-people.",
+    "sourceUrl": "https://openlibrary.org/isbn/9781982137274",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/seven-habits-of-highly-effective-people-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.book.journey-in-search-of-self-en",
+    "slug": "book-journey-in-search-of-self-en",
+    "title": "The Adventure of Self-Discovery",
+    "creators": [],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "psychology",
+      "human-potential"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/0887065406-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.journey-in-search-of-self.",
+    "sourceUrl": "https://openlibrary.org/isbn/0887065406",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/journey-in-search-of-self-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.book.chimp-paradox-en",
+    "slug": "book-chimp-paradox-en",
+    "title": "The Chimp Paradox",
+    "creator": "Steve Peters",
+    "creators": [
+      "Steve Peters"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "mind-management",
+      "psychology"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9781785042447-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Chimp Paradox, The Mind Management (Парадокс Шимпанзе) > Steve Peters",
+    "sourceUrl": "https://openlibrary.org/isbn/9781785042447",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/chimp-paradox-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.the-daily-stoic-en",
+    "slug": "book-the-daily-stoic-en",
+    "title": "The Daily Stoic",
+    "creator": "Ryan Holiday",
+    "creators": [
+      "Ryan Holiday",
+      "Stephen Hanselman"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "stoicism",
+      "philosophy"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780735211735-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "The Daily Stoics > Rayan Holiday",
+    "sourceUrl": "https://openlibrary.org/isbn/9780735211735",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/the-daily-stoic-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.five-dysfunctions-of-a-team-en",
+    "slug": "book-five-dysfunctions-of-a-team-en",
+    "title": "The Five Dysfunctions of a Team",
+    "creators": [],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "teamwork"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780787960759-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "5 dysfunctions of a team",
+    "sourceUrl": "https://openlibrary.org/isbn/9780787960759",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/five-dysfunctions-of-a-team-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.app.the-for",
+    "slug": "app-the-for",
+    "title": "The For",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "productivity"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/f4/01/71f4011a-d317-20c6-8f49-51a56235a02b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "The For",
+    "sourceUrl": "https://apps.apple.com/us/app/habit-tracker-thefor/id1671322093?uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/the-for.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.wherever-you-go-there-you-are-en",
+    "slug": "book-wherever-you-go-there-you-are-en",
+    "title": "Wherever You Go, There You Are",
+    "creator": "Джон Кабат-Зинн",
+    "creators": [
+      "Джон Кабат-Зинн"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "mindfulness",
+      "meditation"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9780965714914-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed en edition linked to work.book.wherever-you-go-there-you-are.",
+    "sourceUrl": "https://openlibrary.org/isbn/9780965714914",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/wherever-you-go-there-you-are-en.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.book.younger-you-en",
+    "slug": "book-younger-you-en",
+    "title": "Younger You",
+    "creators": [],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "aging",
+      "health"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Younger You",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/younger-you-en.md",
+    "language": "en",
+    "status": "needs-review",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.film.the-game-changes",
+    "slug": "film-the-game-changes",
+    "title": "Меняя игру (The Game Changes)",
+    "creators": [],
+    "type": "film",
+    "sourceType": "film",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "nutrition",
+      "health"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Меняя игру, Документальный фильм Нетфликс. (The Game Changes)",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/films/the-game-changes.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.film.limitless",
+    "slug": "film-limitless",
+    "title": "Области тьмы (Limitless)",
+    "creators": [],
+    "type": "film",
+    "sourceType": "film",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "human-potential",
+      "mind-management"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Области тьмы (Limitless)",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/films/limitless.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.film.shutter-island",
+    "slug": "film-shutter-island",
+    "title": "Остров Проклятых",
+    "creators": [],
+    "type": "film",
+    "sourceType": "film",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "psychology",
+      "mind-management"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Остров Проклятых",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/films/shutter-island.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.film.the-sheltering-sky",
+    "slug": "film-the-sheltering-sky",
+    "title": "Под покровом небес",
+    "creators": [],
+    "type": "film",
+    "sourceType": "film",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "meaning",
+      "values"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Под покровом небес",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/films/the-sheltering-sky.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.course.palouse-mindfulness-mbsr",
+    "slug": "course-palouse-mindfulness-mbsr",
+    "title": "Программа MBSR бесплатно онлайн",
+    "creators": [],
+    "type": "course",
+    "sourceType": "course",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "mindfulness",
+      "meditation"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "https://palousemindfulness.com/ Программа MBSR бесплатно онлайн",
+    "sourceUrl": "https://palousemindfulness.com/",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/courses/palouse-mindfulness-mbsr.md",
+    "language": "en",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.video.twenty-four-spoons-of-food",
+    "slug": "video-twenty-four-spoons-of-food",
+    "title": "24 ложки еды",
+    "creator": "Садхгуру",
+    "creators": [
+      "Садхгуру"
+    ],
+    "type": "video",
+    "sourceType": "video",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "mindfulness",
+      "nutrition"
+    ],
+    "image": "https://i.ytimg.com/vi/CpRYzc3caZE/hqdefault.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "https://www.youtube.com/watch?v=CpRY",
+    "sourceUrl": "https://www.youtube.com/watch?v=CpRYzc3caZE",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/videos/twenty-four-spoons-of-food.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.seven-habits-of-highly-effective-people-ru",
+    "slug": "book-seven-habits-of-highly-effective-people-ru",
+    "title": "7 навыков высокоэффективных людей",
+    "creator": "Steven Covey",
+    "creators": [
+      "Steven Covey"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "habits",
+      "productivity"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9785961402513-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "7 навыков высокоэффективных людей > Steven Covey",
+    "sourceUrl": "https://openlibrary.org/isbn/9785961402513",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/seven-habits-of-highly-effective-people-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.app.calisthenics-app",
+    "slug": "app-calisthenics-app",
+    "title": "Calisthenics app",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "fitness",
+      "calisthenics"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Calisthenics app",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/calisthenics-app.md",
+    "language": "und",
+    "status": "needs-review",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.music.cannon-pachelbel",
+    "slug": "music-cannon-pachelbel",
+    "title": "Cannon",
+    "creator": "Pachelbel",
+    "creators": [
+      "Pachelbel"
+    ],
+    "type": "music",
+    "sourceType": "music",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "focus"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Cannon - Pachelbel",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/music/cannon-pachelbel.md",
+    "language": "zxx",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.app.focus-todo",
+    "slug": "app-focus-todo",
+    "title": "Focus ToDo (Pomodoro)",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "focus",
+      "productivity"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/13/63/311363b1-af05-a110-2224-69092e8f4d30/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Focus ToDo (Pomodoro)",
+    "sourceUrl": "https://apps.apple.com/us/app/focus-to-do-focus-timer-tasks/id966057213?uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/focus-todo.md",
+    "language": "mul",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.app.getabstract",
+    "slug": "app-getabstract",
+    "title": "GetAbstract",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "book-summaries",
+      "learning"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/8f/eb/548febf8-5188-e800-6b7f-c080b531ebeb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "GetAbstract",
+    "sourceUrl": "https://apps.apple.com/us/app/getabstract-book-summaries/id338552990?uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/getabstract.md",
+    "language": "mul",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.sapiens-tr",
+    "slug": "book-sapiens-tr",
+    "title": "Hayvanlardan Tanrılara: Sapiens",
+    "creator": "харари",
+    "creators": [
+      "харари"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "history",
+      "human-potential"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9786055029357-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Confirmed tr edition linked to work.book.sapiens.",
+    "sourceUrl": "https://openlibrary.org/isbn/9786055029357",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/sapiens-tr.md",
+    "language": "tr",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "open-library"
+  },
+  {
+    "id": "resource.app.lingualeo",
+    "slug": "app-lingualeo",
+    "title": "Lingualeo",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "language-learning",
+      "learning"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/95/c9/9895c989-5859-3767-9e1d-efee10f9c199/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/512x512bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Lingualeo",
+    "sourceUrl": "https://apps.apple.com/us/app/lingualeo-language-learning/id480952151?uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/lingualeo.md",
+    "language": "mul",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.website.sportwiki",
+    "slug": "website-sportwiki",
+    "title": "SportWiki",
+    "creators": [],
+    "type": "article",
+    "sourceType": "website",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "fitness",
+      "health"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "http://sportwiki.to/ ресурс про спорт и в частности про фитнес и бодибилдинг",
+    "sourceUrl": "http://sportwiki.to/",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/websites/sportwiki.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.video.stoicism-video-qd7l5miqfzk",
+    "slug": "video-stoicism-video-qd7l5miqfzk",
+    "title": "Stoicism (Qd7L5MIQfzk)",
+    "creators": [],
+    "type": "video",
+    "sourceType": "video",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "stoicism",
+      "philosophy"
+    ],
+    "image": "https://i.ytimg.com/vi/Qd7L5MIQfzk/hqdefault.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "https://www.youtube.com/watch?v=Qd7L5MIQf",
+    "sourceUrl": "https://www.youtube.com/watch?v=Qd7L5MIQfzk",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/videos/stoicism-video-qd7l5miqfzk.md",
+    "language": "und",
+    "status": "needs-review",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.app.ticktick",
+    "slug": "app-ticktick",
+    "title": "TickTick",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "productivity"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/fb/f7/8bfbf7aa-c513-9263-ad1d-07049d5ddf76/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "TickTick",
+    "sourceUrl": "https://apps.apple.com/us/app/ticktick-to-do-list-calendar/id626144601?uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/ticktick.md",
+    "language": "mul",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.introduction-to-psychoanalysis-ru",
+    "slug": "book-introduction-to-psychoanalysis-ru",
+    "title": "Введение в психоанализ",
+    "creator": "Зигмунд Фрейд",
+    "creators": [
+      "Зигмунд Фрейд"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "psychoanalysis",
+      "psychology"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "“Введение в психоанализ” Зигмунд Фрейд",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/introduction-to-psychoanalysis-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.inner-engineering-ru",
+    "slug": "book-inner-engineering-ru",
+    "title": "Внутренняя инженерия",
+    "creator": "Садхгуру",
+    "creators": [
+      "Садхгуру"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "personal-development",
+      "philosophy"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Внутренняя инженерия > Садхгуру",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/inner-engineering-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.journey-in-search-of-self-ru",
+    "slug": "book-journey-in-search-of-self-ru",
+    "title": "Гроф: Путешествие в поисках себя",
+    "creators": [],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "psychology",
+      "human-potential"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Гроф: Путешествие в поисках себя",
+    "sourceUrl": "https://ru.ruwiki.ru/wiki/Гроф,_Станислав",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/journey-in-search-of-self-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.and-in-the-middle-it-will-become-easy-ru",
+    "slug": "book-and-in-the-middle-it-will-become-easy-ru",
+    "title": "И в середине тебе станет легко",
+    "creator": "Берт Хеллингер",
+    "creators": [
+      "Берт Хеллингер"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "psychology",
+      "meaning"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "“И в середине тебе станет легко” Берт Хеллингер",
+    "sourceUrl": "https://books.google.com/books?id=TjKHkgAACAAJ",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/and-in-the-middle-it-will-become-easy-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.music.go-to-the-end",
+    "slug": "music-go-to-the-end",
+    "title": "Иди до конца",
+    "creator": "Мачете",
+    "creators": [
+      "Мачете"
+    ],
+    "type": "music",
+    "sourceType": "music",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "motivation",
+      "resilience"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/db/d2/1cdbd241-c58c-1933-fc24-10a7ae24fcd2/cover.jpg/600x600bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Иди до конца - Мачете",
+    "sourceUrl": "https://music.apple.com/us/album/%D0%B8%D0%B4%D0%B8-%D0%B4%D0%BE-%D0%BA%D0%BE%D0%BD%D1%86%D0%B0/1551621551?i=1551621571&uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/music/go-to-the-end.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.topic.ikigai",
+    "slug": "topic-ikigai",
+    "title": "Икигаи",
+    "creators": [],
+    "type": "other",
+    "sourceType": "topic",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "meaning",
+      "values"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Икигаи",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/topics/ikigai.md",
+    "language": "zxx",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.app.yoga-for-beginners",
+    "slug": "app-yoga-for-beginners",
+    "title": "Йога для начинающих",
+    "creators": [],
+    "type": "tool",
+    "sourceType": "app",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "yoga",
+      "movement"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Йога для начинающих",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/apps/yoga-for-beginners.md",
+    "language": "und",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.topic.kaizen",
+    "slug": "topic-kaizen",
+    "title": "Кайзен",
+    "creators": [],
+    "type": "other",
+    "sourceType": "topic",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "continuous-improvement",
+      "behavior-change"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Кайзен",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/topics/kaizen.md",
+    "language": "zxx",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.how-to-be-a-stoic-ru",
+    "slug": "book-how-to-be-a-stoic-ru",
+    "title": "Как быть стоиком",
+    "creator": "Массимо Пильюччи",
+    "creators": [
+      "Массимо Пильюччи"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "stoicism",
+      "philosophy"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Как быть стоиком, Массимо Пильюччи",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/how-to-be-a-stoic-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.topic.cognitive-biases",
+    "slug": "topic-cognitive-biases",
+    "title": "Когнитивные искажения",
+    "creators": [],
+    "type": "other",
+    "sourceType": "topic",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "cognitive-bias",
+      "mind-management"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Когнитивные искажения",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/topics/cognitive-biases.md",
+    "language": "zxx",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.wherever-you-go-there-you-are-ru",
+    "slug": "book-wherever-you-go-there-you-are-ru",
+    "title": "Куда бы ты не шел ты уже там",
+    "creator": "Джон Кабат-Зинн",
+    "creators": [
+      "Джон Кабат-Зинн"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "mindfulness",
+      "meditation"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Куда бы ты не шел ты уже там > Джон Кабат-Зинн",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/wherever-you-go-there-you-are-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.video.stanislav-grof-moscow-lectures",
+    "slug": "video-stanislav-grof-moscow-lectures",
+    "title": "Лекции Станислава Грофа в Москве",
+    "creator": "Станислав Гроф",
+    "creators": [
+      "Станислав Гроф"
+    ],
+    "type": "video",
+    "sourceType": "video",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "psychology",
+      "human-potential"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Лекции Станислава Грофа в Москве (2 дня по 2 части)",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/videos/stanislav-grof-moscow-lectures.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.music.catch-the-moment",
+    "slug": "music-catch-the-moment",
+    "title": "Лови Момент",
+    "creator": "Мачете",
+    "creators": [
+      "Мачете"
+    ],
+    "type": "music",
+    "sourceType": "music",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "motivation"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/89/85/3b/89853b2e-6f9f-519c-b5da-749f982b95f1/cover.jpg/600x600bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Лови Момент - Мачете",
+    "sourceUrl": "https://music.apple.com/us/album/%D0%BB%D0%BE%D0%B2%D0%B8-%D0%BC%D0%BE%D0%BC%D0%B5%D0%BD%D1%82/1452194835?i=1452194959&uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/music/catch-the-moment.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.video.dilts-logical-levels",
+    "slug": "video-dilts-logical-levels",
+    "title": "Логическая Пирамида Роберта Дилтса",
+    "creators": [],
+    "type": "video",
+    "sourceType": "video",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "psychology",
+      "values"
+    ],
+    "image": "https://i.ytimg.com/vi/xafw2cqQP7E/hqdefault.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "https://www.youtube.com/watch?v=xafw2cqQP7E Логическая Пирамида Роберта Дилтса",
+    "sourceUrl": "https://www.youtube.com/watch?v=xafw2cqQP7E",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/videos/dilts-logical-levels.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.video.raisin-meditation",
+    "slug": "video-raisin-meditation",
+    "title": "Медитация с изюмом",
+    "creators": [],
+    "type": "video",
+    "sourceType": "video",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "mindfulness",
+      "meditation"
+    ],
+    "image": "https://i.ytimg.com/vi/_CZEEYMXr8Q/hqdefault.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "https://www.youtube.com/watch?v=C",
+    "sourceUrl": "https://www.youtube.com/watch?v=_CZEEYMXr8Q",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/videos/raisin-meditation.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.topic.problem-solving-methods",
+    "slug": "topic-problem-solving-methods",
+    "title": "Методы решения проблем",
+    "creators": [],
+    "type": "other",
+    "sourceType": "topic",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "problem-solving",
+      "learning"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Методы решения проблем",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/topics/problem-solving-methods.md",
+    "language": "zxx",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.poetry.invictus",
+    "slug": "poetry-invictus",
+    "title": "Непокоренный (Invictus)",
+    "creator": "Ханли У.Е.",
+    "creators": [
+      "Ханли У.Е."
+    ],
+    "type": "other",
+    "sourceType": "poetry",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "resilience",
+      "motivation"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Стих: Непокоренный - Ханли У.Е. (Invictus) https://pobeda.life/blog/nepokorenniu-henly",
+    "sourceUrl": "https://pobeda.life/blog/nepokorenniu-henly",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/poetry/invictus.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.music.unbroken-spirit",
+    "slug": "music-unbroken-spirit",
+    "title": "Непокоренный Дух",
+    "creator": "Drummatix",
+    "creators": [
+      "Drummatix"
+    ],
+    "type": "music",
+    "sourceType": "music",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "motivation",
+      "resilience"
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/33/d5/68/33d56891-564d-2ec4-4f2d-b8bd0899c980/cover.jpg/600x600bb.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Непокоренный Дух - Drummatix",
+    "sourceUrl": "https://music.apple.com/us/album/%D0%BD%D0%B5%D0%BF%D0%BE%D0%BA%D0%BE%D1%80%D1%91%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B4%D1%83%D1%85/1696657391?i=1696657689&uo=4",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/music/unbroken-spirit.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.meditations-ru",
+    "slug": "book-meditations-ru",
+    "title": "Размышления",
+    "creator": "Марк Аврелий",
+    "creators": [
+      "Марк Аврелий"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "philosophy",
+      "stoicism"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Размышления > Марк Аврелий",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/meditations-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.film.revolver",
+    "slug": "film-revolver",
+    "title": "Револьвер",
+    "creators": [],
+    "type": "film",
+    "sourceType": "film",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "psychology",
+      "meaning"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "фильма “Револьвер”",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/films/revolver.md",
+    "language": "und",
+    "status": "needs-review",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.sapiens-ru",
+    "slug": "book-sapiens-ru",
+    "title": "Сапиенс",
+    "creator": "харари",
+    "creators": [
+      "харари"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "history",
+      "human-potential"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Сапиенс, харари",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/sapiens-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.supernatural-mind-ru",
+    "slug": "book-supernatural-mind-ru",
+    "title": "Сверхъестественный Разум",
+    "creator": "Джо Диспенза",
+    "creators": [
+      "Джо Диспенза"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "human-potential",
+      "personal-development"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Сверхъестественный Разум, Джо Диспенза",
+    "sourceUrl": "https://ndc.book24.ru/pim/products/images/f1/60/01913043-9374-7639-a7b9-c0f993f4f160.pdf",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/supernatural-mind-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.video.stoicism-history-of-philosophy",
+    "slug": "video-stoicism-history-of-philosophy",
+    "title": "Стоицизм: история философии",
+    "creators": [],
+    "type": "video",
+    "sourceType": "video",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "stoicism",
+      "philosophy"
+    ],
+    "image": "https://i.ytimg.com/vi/4v1QBoNI8rw/hqdefault.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "https://www.youtube.com/watch?v=4v1QBoNI8rw Стоицизм истоиря философии",
+    "sourceUrl": "https://www.youtube.com/watch?v=4v1QBoNI8rw",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/videos/stoicism-history-of-philosophy.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.video.stoicism-history-of-a-person",
+    "slug": "video-stoicism-history-of-a-person",
+    "title": "Стоицизм: история человека",
+    "creators": [],
+    "type": "video",
+    "sourceType": "video",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "stoicism",
+      "philosophy"
+    ],
+    "image": "https://i.ytimg.com/vi/dK7wocOAXgA/hqdefault.jpg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "https://www.youtube.com/watch?v=dK7wocOAXgA&t=19s Стоицизм история человека",
+    "sourceUrl": "https://www.youtube.com/watch?v=dK7wocOAXgA&t=19s",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/videos/stoicism-history-of-a-person.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.tavistock-lectures-ru",
+    "slug": "book-tavistock-lectures-ru",
+    "title": "Тавистокские лекции",
+    "creator": "Карл Юнг",
+    "creators": [
+      "Карл Юнг"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "analytical-psychology",
+      "psychology"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Книга «Тавистокские лекции» Карл Юнг",
+    "sourceUrl": "https://nb.nlr.ru/cgi-bin/koha/opac-detail.pl?biblionumber=348683",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/tavistock-lectures-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.topic.toyota-kata",
+    "slug": "topic-toyota-kata",
+    "title": "Тойота Ката",
+    "creators": [],
+    "type": "other",
+    "sourceType": "topic",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "continuous-improvement",
+      "problem-solving"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Тойота Ката",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/topics/toyota-kata.md",
+    "language": "zxx",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.video.frank-medrano-calisthenics-videos",
+    "slug": "video-frank-medrano-calisthenics-videos",
+    "title": "Френк Медрано: видео про калистенику",
+    "creators": [],
+    "type": "video",
+    "sourceType": "video",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "fitness",
+      "calisthenics"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Френк Медрано и его видео про калистенику",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/videos/frank-medrano-calisthenics-videos.md",
+    "language": "und",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.video.qigong-health-exercises",
+    "slug": "video-qigong-health-exercises",
+    "title": "Цигун — Гимнастика для сохранения здоровья",
+    "creators": [],
+    "type": "video",
+    "sourceType": "video",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "qigong",
+      "movement"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Цигун – Гимнастика для сохранения здоровья (Youtube Школа Цигун Онлайн Чэн Лун)",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/videos/qigong-health-exercises.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.mans-search-for-meaning-ru",
+    "slug": "book-mans-search-for-meaning-ru",
+    "title": "Человек в поисках смысла",
+    "creator": "Виктор Франкл",
+    "creators": [
+      "Виктор Франкл"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "meaning",
+      "resilience"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "«Сказать жизни „ДА“. Психолог в концлагере». Виктор Франкл “Человек в поисках смысла” Виктор Франкл",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/mans-search-for-meaning-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.man-and-his-symbols-ru",
+    "slug": "book-man-and-his-symbols-ru",
+    "title": "Человек и его символы",
+    "creator": "Карл Юнг",
+    "creators": [
+      "Карл Юнг"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "analytical-psychology",
+      "psychology"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "“Человек и его символы” Карл Юнг",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/man-and-his-symbols-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.emotional-intelligence-ru",
+    "slug": "book-emotional-intelligence-ru",
+    "title": "Эмоциональный интеллект",
+    "creator": "Daniel Goleman",
+    "creators": [
+      "Daniel Goleman"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "emotional-intelligence",
+      "psychology"
+    ],
+    "image": "/resource-placeholder.svg",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Эмоциональный интеллект > Daniel Goleman",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/emotional-intelligence-ru.md",
+    "language": "ru",
+    "status": "seed",
+    "evidenceLevel": "unassessed",
+    "source": "legacy-resource-catalog"
+  }
+]

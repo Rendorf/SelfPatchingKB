@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="960" viewBox="0 0 640 960" role="img" aria-labelledby="title description">
+  <title id="title">Knowledge artifact placeholder</title>
+  <desc id="description">Neutral placeholder used when no reliable artifact image is available.</desc>
+  <rect width="640" height="960" fill="#18212f"/>
+  <rect x="64" y="64" width="512" height="832" rx="32" fill="#243247" stroke="#6ca6c8" stroke-width="4"/>
+  <path d="M200 282h240M200 354h240M200 426h168" stroke="#9cc9df" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="320" cy="620" r="112" fill="#18212f" stroke="#efbf6a" stroke-width="18"/>
+  <path d="M320 555v130M255 620h130" stroke="#efbf6a" stroke-width="18" stroke-linecap="round"/>
+  <text x="320" y="824" text-anchor="middle" font-family="system-ui, sans-serif" font-size="30" fill="#e7eef5">IMAGE PENDING</text>
+</svg>
