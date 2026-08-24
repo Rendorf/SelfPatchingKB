@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { resources } from "@/lib/resources";
+import { publicResources } from "@/lib/resources";
 import { KnowledgeExplorer } from "./KnowledgeExplorer";
 
 export const metadata: Metadata = {
@@ -16,8 +16,8 @@ export default async function KnowledgePage({
   const value = (key: string) => typeof params[key] === "string" ? params[key] : "all";
   return (
     <KnowledgeExplorer
-      resources={resources}
-      initialFilters={{ domain: value("domain"), type: value("type"), tag: value("tag") }}
+      resources={publicResources}
+      initialFilters={{ domain: value("domain"), language: value("language"), type: value("type"), tag: value("tag") }}
     />
   );
 }

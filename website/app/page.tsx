@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { ContributionExperience } from "./components/ContributionExperience";
 import { DomainGlyph } from "./components/DomainGlyph";
+import { SiteFooter } from "./components/SiteFooter";
 import { SiteHeader } from "./components/SiteHeader";
 import { GITHUB_URL } from "@/lib/site";
+import { domainLabels, labelTag, meaningfulWhyItMatters, publicResources, typeLabels } from "@/lib/resources";
 
 const domains = [
   {
@@ -29,6 +31,10 @@ const growthSteps = [
   ["04", "Practice", "Apply the change in ordinary life."],
   ["05", "Review", "Evaluate, learn, and recalibrate."],
 ];
+
+const previewResource = publicResources.find((resource) => resource.id === "resource.book.mans-search-for-meaning-en")
+  ?? publicResources[0];
+const previewIndex = previewResource ? publicResources.findIndex((resource) => resource.id === previewResource.id) : -1;
 
 export default function Home() {
   return (
@@ -76,22 +82,28 @@ export default function Home() {
         </div>
 
         <aside className="hero-preview" aria-label="Knowledge Base preview">
-          <div className="preview-topline"><span>Knowledge Base</span><span>01 / 79</span></div>
+          <div className="preview-topline">
+            <span>Knowledge Base</span>
+            <span>{previewResource ? String(previewIndex + 1).padStart(2, "0") : "00"} / {publicResources.length}</span>
+          </div>
           <div className="preview-image" role="img" aria-label="Abstract mountain landscape placeholder">
-            <span className="preview-type">Book</span>
+            <span className="preview-type">{previewResource ? typeLabels[previewResource.type] : "Curating"}</span>
             <span className="preview-sun" />
             <span className="preview-mountain preview-mountain-one" />
             <span className="preview-mountain preview-mountain-two" />
           </div>
           <div className="preview-body">
-            <p className="preview-kicker">Existential Awareness</p>
-            <h2>Man&apos;s Search for Meaning</h2>
-            <p>Viktor E. Frankl</p>
-            <div className="tag-row"><span>Meaning</span><span>Resilience</span></div>
-            <div className="preview-note">
-              <strong>Why it is here</strong>
-              <p>A recommendation preserved for transparent review in the open knowledge base.</p>
-            </div>
+            <p className="preview-kicker">
+              {previewResource?.domains.map((domain) => domainLabels[domain]).join(" · ") ?? "Curation in progress"}
+            </p>
+            <h2>{previewResource?.title ?? "Knowledge Base"}</h2>
+            {previewResource && previewResource.creators.length > 0 && <p>{previewResource.creators.join(", ")}</p>}
+            {previewResource && previewResource.tags.length > 0 && (
+              <div className="tag-row">{previewResource.tags.slice(0, 2).map((tag) => <span key={tag}>{labelTag(tag)}</span>)}</div>
+            )}
+            {previewResource && meaningfulWhyItMatters(previewResource) && (
+              <div className="preview-note"><strong>Why it matters</strong><p>{meaningfulWhyItMatters(previewResource)}</p></div>
+            )}
             <Link href="/knowledge">Open discovery <span aria-hidden="true">→</span></Link>
           </div>
         </aside>
@@ -101,7 +113,10 @@ export default function Home() {
         <div className="section-heading">
           <p className="eyebrow">A continuous cycle</p>
           <h2 id="growth-title">How Self-Patching works</h2>
-          <p>Awareness becomes useful when observation moves into practice.</p>
+          <p>
+            A patch is a small adjustment you test in response to something you have noticed.
+            <span className="patch-explanation">Notice a gap. Choose a small patch. Test it in life. Review what happens.</span>
+          </p>
         </div>
         <ol className="growth-steps">
           {growthSteps.map(([number, title, description], index) => (
@@ -150,11 +165,7 @@ export default function Home() {
 
       <ContributionExperience />
 
-      <footer className="site-footer">
-        <div><strong>Self-Patching</strong><p>A map for awareness. A knowledge base for exploration.</p></div>
-        <div className="footer-principles"><span>Calm by design</span><span>Thoughtful discovery</span><span>Open and transparent</span></div>
-        <a href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub ↗</a>
-      </footer>
+      <SiteFooter />
     </main>
   );
 }

@@ -1,12 +1,10 @@
 "use client";
 
-import { labelTag, typeLabels, type SelfPatchingResource } from "@/lib/resources";
+import { labelLanguage, labelTag, typeLabels, type SelfPatchingResource } from "@/lib/resources";
+import { filterResources, type ResourceFilters } from "@/lib/resource-filters";
 
-export type FilterState = {
-  domain: string;
-  type: string;
-  tag: string;
-};
+export { filterResources };
+export type FilterState = ResourceFilters;
 
 type Props = {
   resources: SelfPatchingResource[];
@@ -16,6 +14,8 @@ type Props = {
 };
 
 export function FilterControls({ resources, value, onChange, variant = "bar" }: Props) {
+  const languages = [...new Set(resources.map((resource) => resource.language ?? "unspecified"))]
+    .sort((a, b) => labelLanguage(a).localeCompare(labelLanguage(b), "en"));
   const types = [...new Set(resources.map((resource) => resource.type))].sort();
   const tags = [...new Set(resources.flatMap((resource) => resource.tags))].sort();
   const update = (key: keyof FilterState, nextValue: string) => onChange({ ...value, [key]: nextValue });
@@ -34,6 +34,17 @@ export function FilterControls({ resources, value, onChange, variant = "bar" }: 
                 onClick={() => update("domain", domain)}
               >
                 {domain === "all" ? "All" : domain === "cross" ? "Cross-domain" : labelTag(domain)}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Language</legend>
+          <div className="filter-choice-row">
+            <button className={value.language === "all" ? "active" : ""} type="button" onClick={() => update("language", "all")}>All languages</button>
+            {languages.map((language) => (
+              <button className={value.language === language ? "active" : ""} key={language} type="button" onClick={() => update("language", language)}>
+                {labelLanguage(language)}
               </button>
             ))}
           </div>
@@ -75,6 +86,13 @@ export function FilterControls({ resources, value, onChange, variant = "bar" }: 
         </select>
       </label>
       <label>
+        <span className="sr-only">Language</span>
+        <select value={value.language} onChange={(event) => update("language", event.target.value)}>
+          <option value="all">All languages</option>
+          {languages.map((language) => <option value={language} key={language}>{labelLanguage(language)}</option>)}
+        </select>
+      </label>
+      <label>
         <span className="sr-only">Resource type</span>
         <select value={value.type} onChange={(event) => update("type", event.target.value)}>
           <option value="all">All types</option>
@@ -88,18 +106,7 @@ export function FilterControls({ resources, value, onChange, variant = "bar" }: 
           {tags.map((tag) => <option value={tag} key={tag}>{labelTag(tag)}</option>)}
         </select>
       </label>
-      <button className="filter-reset" type="button" onClick={() => onChange({ domain: "all", type: "all", tag: "all" })}>Reset</button>
+      <button className="filter-reset" type="button" onClick={() => onChange({ domain: "all", language: "all", type: "all", tag: "all" })}>Reset</button>
     </div>
   );
 }
-
-export function filterResources(resources: SelfPatchingResource[], filters: FilterState) {
-  return resources.filter((resource) => {
-    const domainMatch = filters.domain === "all"
-      || (filters.domain === "cross" ? resource.crossDomain : resource.domains.includes(filters.domain as never));
-    const typeMatch = filters.type === "all" || resource.type === filters.type;
-    const tagMatch = filters.tag === "all" || resource.tags.includes(filters.tag);
-    return domainMatch && typeMatch && tagMatch;
-  });
-}
-

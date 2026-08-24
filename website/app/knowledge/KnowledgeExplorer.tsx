@@ -4,11 +4,12 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Brand } from "@/app/components/SiteHeader";
 import { FilterControls, filterResources, type FilterState } from "@/app/components/FilterControls";
+import { FilterSheet } from "@/app/components/FilterSheet";
 import { ResourceDetail } from "@/app/components/ResourceDetail";
 import { ResourceVisual } from "@/app/components/ResourceVisual";
-import { domainLabels, labelTag, typeLabels, type SelfPatchingResource } from "@/lib/resources";
+import { domainLabels, labelTag, meaningfulWhyItMatters, typeLabels, type SelfPatchingResource } from "@/lib/resources";
 
-const emptyFilters: FilterState = { domain: "all", type: "all", tag: "all" };
+const emptyFilters: FilterState = { domain: "all", language: "all", type: "all", tag: "all" };
 
 export function KnowledgeExplorer({ resources, initialFilters }: { resources: SelfPatchingResource[]; initialFilters: FilterState }) {
   const [filters, setFilters] = useState(initialFilters);
@@ -17,6 +18,7 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
   const [filtersOpen, setFiltersOpen] = useState(false);
   const touchStart = useRef<number | null>(null);
   const wheelLocked = useRef(false);
+  const filterTriggerRef = useRef<HTMLButtonElement>(null);
 
   const filtered = useMemo(() => filterResources(resources, filters), [resources, filters]);
   const current = filtered[index];
@@ -25,10 +27,12 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
     setFilters(nextFilters);
     setIndex(0);
   }, []);
+  const closeFilters = useCallback(() => setFiltersOpen(false), []);
 
   useEffect(() => {
     const params = new URLSearchParams();
     if (filters.domain !== "all") params.set("domain", filters.domain);
+    if (filters.language !== "all") params.set("language", filters.language);
     if (filters.type !== "all") params.set("type", filters.type);
     if (filters.tag !== "all") params.set("tag", filters.tag);
     const query = params.toString();
@@ -60,7 +64,7 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
   }, [filtersOpen, next, previous, selected]);
 
   const onWheel = (event: React.WheelEvent) => {
-    if (Math.abs(event.deltaY) < 22 || wheelLocked.current || selected) return;
+    if (Math.abs(event.deltaY) < 22 || wheelLocked.current || selected || filtersOpen) return;
     if ((event.target as HTMLElement).closest("button, a, input, select, textarea")) return;
     wheelLocked.current = true;
     if (event.deltaY > 0) next();
@@ -69,9 +73,17 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
   };
 
   const onTouchStart = (event: React.TouchEvent) => {
+    if (selected || filtersOpen) {
+      touchStart.current = null;
+      return;
+    }
     touchStart.current = event.touches[0]?.clientY ?? null;
   };
   const onTouchEnd = (event: React.TouchEvent) => {
+    if (selected || filtersOpen) {
+      touchStart.current = null;
+      return;
+    }
     if (touchStart.current === null) return;
     const end = event.changedTouches[0]?.clientY ?? touchStart.current;
     const delta = touchStart.current - end;
@@ -85,12 +97,13 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
   const domainText = current?.crossDomain
     ? "Cross-domain"
     : current?.domains.map((domain) => domainLabels[domain]).join(" · ");
+  const whyItMatters = current ? meaningfulWhyItMatters(current) : undefined;
 
   return (
     <main className="knowledge-shell" onWheel={onWheel} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
       <header className="knowledge-mobile-header">
         <Brand inverse />
-        <button type="button" onClick={() => setFiltersOpen(true)} aria-label="Open filters">Filters</button>
+        <button ref={filterTriggerRef} type="button" onClick={() => setFiltersOpen(true)} aria-label="Open filters">Filters</button>
       </header>
 
       <aside className="knowledge-rail">
@@ -105,7 +118,7 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
 
       <section className="discover-stage">
         <div className="discover-heading">
-          <div><p className="eyebrow">Reels mechanics. Reflective intent.</p><h1>Knowledge Base</h1></div>
+          <div><p className="eyebrow">Swipe to discover. Pause to reflect.</p><h1>Knowledge Base</h1></div>
           <Link href="/knowledge/browse">Browse all <span aria-hidden="true">↗</span></Link>
         </div>
         <FilterControls resources={resources} value={filters} onChange={changeFilters} />
@@ -124,7 +137,7 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
                   <h2>{current.title}</h2>
                   {current.creators.length > 0 && <p className="resource-creator">{current.creators.join(", ")}</p>}
                   {current.tags.length > 0 && <div className="tag-row">{current.tags.slice(0, 4).map((tag) => <span key={tag}>{labelTag(tag)}</span>)}</div>}
-                  {current.whyItMatters && <div className="card-why"><strong>Why it is here</strong><p>{current.whyItMatters}</p></div>}
+                  {whyItMatters && <div className="card-why"><strong>Why it matters</strong><p>{whyItMatters}</p></div>}
                   <div className="discover-actions">
                     <button className="button button-discover" type="button" onClick={() => setSelected(current)}>Explore <span aria-hidden="true">→</span></button>
                     {current.sourceUrl && <a href={current.sourceUrl} target="_blank" rel="noreferrer">Source ↗</a>}
@@ -144,13 +157,16 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
       </section>
 
       {filtersOpen && (
-        <div className="filter-sheet-backdrop" role="presentation">
-          <section className="filter-sheet" role="dialog" aria-modal="true" aria-labelledby="filter-title">
-            <header><button type="button" onClick={() => setFiltersOpen(false)} aria-label="Close filters">×</button><h2 id="filter-title">Filters</h2><button type="button" onClick={() => changeFilters(emptyFilters)}>Reset</button></header>
-            <FilterControls resources={resources} value={filters} onChange={changeFilters} variant="sheet" />
-            <button className="button button-primary filter-apply" type="button" onClick={() => setFiltersOpen(false)}>Show {filtered.length} resources</button>
-          </section>
-        </div>
+        <FilterSheet
+          resources={resources}
+          value={filters}
+          onChange={changeFilters}
+          onReset={() => changeFilters(emptyFilters)}
+          onClose={closeFilters}
+          resultCount={filtered.length}
+          titleId="filter-title"
+          triggerRef={filterTriggerRef}
+        />
       )}
       {selected && <ResourceDetail resource={selected} onClose={() => setSelected(null)} />}
     </main>

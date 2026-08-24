@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { FormEvent, useEffect, useRef, useState } from "react";
 import type { ContributionType } from "@/lib/contributions";
 import { GITHUB_URL } from "@/lib/site";
@@ -192,7 +193,9 @@ export function ContributionExperience() {
                   <button className="button button-primary" type="submit" disabled={status === "submitting"}>
                     {status === "submitting" ? "Sending…" : "Send"}
                   </button>
-                  <p className="privacy-note">Only the information entered here is sent. No account or tracking profile is created.</p>
+                  <p className="privacy-note">
+                    Only the information you enter here is submitted. No account or behavioral profile is created. <Link href="/privacy">Privacy</Link>
+                  </p>
                 </div>
                 {status === "error" && (
                   <div className="form-error form-field-wide" role="alert">

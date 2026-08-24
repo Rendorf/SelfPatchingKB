@@ -27,6 +27,20 @@ const DOMAIN_MAP = {
   "existential-awareness": "existential",
 };
 
+const ENGLISH_CREATOR_NAMES = {
+  "Виктор Франкл": "Viktor E. Frankl",
+  "Девид Синклер": "David Sinclair",
+  "Джо Диспенза": "Joe Dispenza",
+  "Джон Кабат-Зинн": "Jon Kabat-Zinn",
+  "Зигмунд Фрейд": "Sigmund Freud",
+  "Карл Юнг": "Carl Jung",
+  "Марк Аврелий": "Marcus Aurelius",
+  "Массимо Пильюччи": "Massimo Pigliucci",
+  "Садхгуру": "Sadhguru",
+  "Ханли У.Е.": "W. E. Henley",
+  "харари": "Yuval Noah Harari",
+};
+
 function parseScalar(value) {
   const trimmed = value.trim();
   if (!trimmed) return "";
@@ -103,6 +117,12 @@ function normalizeImage(image) {
   return "/resource-placeholder.svg";
 }
 
+function normalizeCreators(creators, language) {
+  if (!Array.isArray(creators)) return [];
+  if (language !== "en") return creators;
+  return creators.map((creator) => ENGLISH_CREATOR_NAMES[creator] ?? creator);
+}
+
 async function walk(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
   const files = [];
@@ -135,13 +155,15 @@ for (const absolutePath of files) {
   const mappedDomains = sourceDomains.map((domain) => DOMAIN_MAP[domain]).filter(Boolean);
   const whyItMatters = section(body, "Why it is here");
   const sourceNote = section(body, "Source note");
+  const language = typeof data.language === "string" ? data.language : undefined;
+  const creators = normalizeCreators(data.creators, language);
 
   resources.push({
     id: String(data.id),
     slug,
     title: String(data.title),
-    creator: Array.isArray(data.creators) ? data.creators[0] : undefined,
-    creators: Array.isArray(data.creators) ? data.creators : [],
+    creator: creators[0],
+    creators,
     type: TYPE_MAP[data.type] ?? "other",
     sourceType: String(data.type),
     domains: mappedDomains,
@@ -158,7 +180,7 @@ for (const absolutePath of files) {
           ? data.amazon_url
           : undefined,
     githubUrl: `${repositoryUrl}/blob/main/${repositoryPath}`,
-    language: typeof data.language === "string" ? data.language : undefined,
+    language,
     status: typeof data.status === "string" ? data.status : undefined,
     evidenceLevel: typeof data.evidence_level === "string" ? data.evidence_level : undefined,
     source: typeof data.source === "string" ? data.source : undefined,
@@ -172,4 +194,3 @@ resources.sort((a, b) => {
 
 await writeFile(outputFile, `${JSON.stringify(resources, null, 2)}\n`, "utf8");
 console.log(`Generated ${resources.length} resources at ${path.relative(websiteDir, outputFile)}`);
-

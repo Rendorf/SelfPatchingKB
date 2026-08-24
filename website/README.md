@@ -26,6 +26,8 @@ npm test
 - `/` — landing page, framework overview, paper download, contribution form, author
 - `/knowledge` — one-resource-at-a-time Discover experience
 - `/knowledge/browse` — searchable and filterable resource grid
+- `/privacy` — contribution-form data handling, providers, and tracking disclosure
+- `/important-note` — non-therapeutic scope and Knowledge Base advice caveat
 
 ## Knowledge Base data mapping
 
@@ -35,7 +37,17 @@ The adapter maps repository resource types into the frontend contract (for examp
 
 The website constructs GitHub links from each canonical file path. It uses `url`, then `isbn_url`, then `amazon_url` as the external source where available. Missing creators, external links, images, and optional text are omitted gracefully. No summaries, claims, classifications, possible patches, or reflection prompts are invented.
 
-The repository currently contains 79 valid resource records. Most have intentionally cautious seed text rather than curated editorial descriptions, so detail screens retain their provenance and review status.
+The repository currently contains 79 valid resource records. The public Knowledge Base is a presentation-ready subset derived at runtime; it does not rewrite, promote, or remove canonical records. A resource is public only when it:
+
+- is not marked `needs-review`;
+- has a non-empty title, a recognized source type, at least one awareness domain, and at least one tag;
+- has a valid external HTTP(S) source URL;
+- has creator metadata when its source type is book, music, or poetry; and
+- has non-placeholder external artwork when its source type is app, book, film, music, or video.
+
+With the current inventory, 42 records pass every gate and 37 remain repository-only. The generic seed rationale is omitted from visitor-facing pages instead of being presented as editorial guidance. English creator names are normalized only through explicit mappings in the generator; Russian and other localized records retain their canonical names, and unknown names are never transliterated or guessed.
+
+The visitor-facing detail view intentionally shows only the title, creator, type/language, domain, tags, any meaningful curated rationale, and source actions. Repository workflow fields such as status, evidence level, and source notes remain in generated data but are not shown as public editorial content.
 
 ## Paper
 
@@ -43,7 +55,7 @@ The repository does not currently contain a PDF. The website therefore downloads
 
 ## Contribution delivery
 
-The contribution form posts to `/api/contributions`, which validates the minimal payload and hands it to the delivery adapter in `lib/contributions.ts`. Submissions are delivered rather than stored; the website does not create profiles or add analytics around message content.
+The contribution form posts to `/api/contributions`, which validates the minimal payload and hands it to the delivery adapter in `lib/contributions.ts`. Submissions are delivered rather than stored in an application database; the website does not create accounts, behavioral profiles, or analytics around message content. In production, the Cloudflare Worker processes the request and Resend delivers the email. Cloudflare, Resend, and the receiving email provider may retain operational logs under their own policies. The application currently includes no advertising trackers, analytics scripts, tracking pixels, behavioral profiling, or non-essential cookie code. See `/privacy` for the visitor-facing disclosure.
 
 For production, copy `.env.example` to `.env.local` and configure:
 
@@ -76,4 +88,5 @@ For hosted social metadata, set `NEXT_PUBLIC_SITE_URL` to the production origin 
 - Remote cover URLs remain owned by their metadata sources and fall back to local artwork if loading fails.
 - The discover order is deterministic: English-language records first, then title order. There is no engagement ranking.
 - Saving, authentication, analytics, recommendations, and personalization are deliberately outside v1.
+- Self-Patching is a non-therapeutic developmental framework and does not replace psychological, psychiatric, medical, or other clinical services. Knowledge Base entries are exploratory resources, not individualized advice.
 - The paper is available as DOCX only; the site does not fabricate a PDF.
