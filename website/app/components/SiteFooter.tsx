@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { GITHUB_URL } from "@/lib/site";
+import { AnalyticsPreferencesButton } from "./YandexMetrica";
 
 export function SiteFooter() {
   return (
@@ -9,7 +10,8 @@ export function SiteFooter() {
       <nav className="footer-links" aria-label="Footer navigation">
         <Link href="/privacy">Privacy</Link>
         <Link href="/important-note">Important Note</Link>
-        <a href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub ↗</a>
+        <AnalyticsPreferencesButton />
+        <a href={GITHUB_URL} target="_blank" rel="noreferrer" data-metrica-goal="open_github">GitHub ↗</a>
       </nav>
     </footer>
   );

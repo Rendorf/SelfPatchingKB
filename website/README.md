@@ -55,7 +55,15 @@ The repository does not currently contain a PDF. The website therefore downloads
 
 ## Contribution delivery
 
-The contribution form posts to `/api/contributions`, which validates the minimal payload and hands it to the delivery adapter in `lib/contributions.ts`. Submissions are delivered rather than stored in an application database; the website does not create accounts, behavioral profiles, or analytics around message content. In production, the Cloudflare Worker processes the request and Resend delivers the email. Cloudflare, Resend, and the receiving email provider may retain operational logs under their own policies. The application currently includes no advertising trackers, analytics scripts, tracking pixels, behavioral profiling, or non-essential cookie code. See `/privacy` for the visitor-facing disclosure.
+The contribution form posts to `/api/contributions`, which validates the minimal payload and hands it to the delivery adapter in `lib/contributions.ts`. Submissions are delivered rather than stored in an application database; the website does not create accounts or send message content to analytics. In production, the Cloudflare Worker processes the request and Resend delivers the email. Cloudflare, Resend, and the receiving email provider may retain operational logs under their own policies. See `/privacy` for the visitor-facing disclosure.
+
+## Optional analytics
+
+Yandex Metrica counter `111942690` is integrated behind an explicit Accept/Reject control. The tag and its Webvisor, click-map, link, bounce, page-view, and generic goal tracking remain unloaded until the visitor accepts. Rejection does not limit the site. Visitors can reopen Analytics preferences from the footer; revocation removes accessible first-party Yandex analytics state on a best-effort basis, reloads the page, and prevents future tag loads.
+
+The integration never sends contribution values, search terms, resource titles, resource IDs, or contact information as goal parameters. Contribution inputs are wrapped with Yandex's `ym-hide-content`, `ym-disable-keys`, and `ym-disable-submit` exclusions, and Knowledge Base search input has key recording disabled. No pre-consent `noscript` tracking pixel is rendered. Advanced Matching and Yandex Direct audiences are not enabled.
+
+`NEXT_PUBLIC_YANDEX_METRICA_ID` can override the production counter with another numeric ID. Set it to an empty value to disable the analytics controller and consent UI for that build. Goals used by the application must be created with the same identifiers in the Yandex Metrica dashboard: `explore_knowledge`, `download_paper`, `open_github`, `start_contribution`, `submit_contribution`, `open_resource`, `external_source`, `change_filter`, `change_language`, `scroll_50`, and `scroll_90`.
 
 For production, copy `.env.example` to `.env.local` and configure:
 
@@ -87,6 +95,6 @@ For hosted social metadata, set `NEXT_PUBLIC_SITE_URL` to the production origin 
 
 - Remote cover URLs remain owned by their metadata sources and fall back to local artwork if loading fails.
 - The discover order is deterministic: English-language records first, then title order. There is no engagement ranking.
-- Saving, authentication, analytics, recommendations, and personalization are deliberately outside v1.
+- Saving, authentication, recommendations, personalization, and advertising-audience activation are deliberately outside v1. Optional consent-gated aggregate analytics are enabled as described above.
 - Self-Patching is a non-therapeutic developmental framework and does not replace psychological, psychiatric, medical, or other clinical services. Knowledge Base entries are exploratory resources, not individualized advice.
 - The paper is available as DOCX only; the site does not fabricate a PDF.

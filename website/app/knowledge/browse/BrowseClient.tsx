@@ -8,6 +8,7 @@ import { FilterSheet } from "@/app/components/FilterSheet";
 import { ResourceDetail } from "@/app/components/ResourceDetail";
 import { ResourceVisual } from "@/app/components/ResourceVisual";
 import { domainLabels, labelLanguage, labelTag, typeLabels, type SelfPatchingResource } from "@/lib/resources";
+import { trackMetricaGoal } from "@/lib/yandex-metrica";
 
 const initialFilters: FilterState = { domain: "all", language: "all", type: "all", tag: "all" };
 
@@ -46,7 +47,7 @@ export function BrowseClient({ resources }: { resources: SelfPatchingResource[] 
         <label className="search-field">
           <span className="sr-only">Search resources</span>
           <span aria-hidden="true">⌕</span>
-          <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search titles, creators, or tags" />
+          <input className="ym-disable-keys" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search titles, creators, or tags" />
         </label>
         <div className="browse-desktop-filters"><FilterControls resources={resources} value={filters} onChange={setFilters} /></div>
         <button ref={filterTriggerRef} className="browse-filter-button" type="button" onClick={() => setFiltersOpen(true)}>Filters</button>
@@ -58,7 +59,7 @@ export function BrowseClient({ resources }: { resources: SelfPatchingResource[] 
             const domain = resource.crossDomain ? "Cross-domain" : resource.domains.map((item) => domainLabels[item]).join(" · ");
             return (
               <article className="browse-card" key={resource.id}>
-                <button type="button" onClick={() => setSelected(resource)} aria-label={`Open details for ${resource.title}`}>
+                <button type="button" onClick={() => { trackMetricaGoal("open_resource"); setSelected(resource); }} aria-label={`Open details for ${resource.title}`}>
                   <ResourceVisual resource={resource} />
                   <div className="browse-card-copy">
                     <div className="resource-card-topline"><span>{typeLabels[resource.type]}</span><span>{labelLanguage(resource.language)}</span></div>

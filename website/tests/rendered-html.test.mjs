@@ -5,6 +5,15 @@ import { readFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 import test from "node:test";
 import { filterResources } from "../lib/resource-filters.ts";
+import {
+  isMetricaGoal,
+  parseMetricaConsent,
+  parseMetricaCounterId,
+  readMetricaConsent,
+  sanitizedPageUrl,
+  shouldLoadMetrica,
+  writeMetricaConsent,
+} from "../lib/yandex-metrica.ts";
 
 const port = 4399;
 const origin = `http://127.0.0.1:${port}`;
@@ -62,6 +71,8 @@ test("server-renders the Self-Patching landing page", async () => {
   assert.match(html, /\/ <!-- -->42/);
   assert.match(html, /href="\/privacy"/);
   assert.match(html, /href="\/important-note"/);
+  assert.match(html, /Analytics preferences/);
+  assert.doesNotMatch(html, /mc\.yandex\.ru|metrika\/tag\.js|\/watch\/111942690|<noscript/i);
   assert.doesNotMatch(html, /This record preserves a recommendation for later review/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/);
 });
@@ -139,10 +150,62 @@ test("renders the privacy and non-therapeutic disclosures", async () => {
   assert.match(privacyHtml, /Cloudflare Worker/);
   assert.match(privacyHtml, /through Resend/);
   assert.match(privacyHtml, /does not write contribution submissions to an application database/);
-  assert.match(privacyHtml, /does not currently include advertising trackers, analytics scripts, tracking pixels, behavioral profiling, or non-essential cookie code/);
+  assert.match(privacyHtml, /does not load until you select/);
+  assert.match(privacyHtml, /Contribution fields are masked from Session Replay/);
+  assert.match(privacyHtml, /does not enable Advanced Matching/);
+  assert.match(privacyHtml, /Analytics preferences/);
   assert.match(noteHtml, /non-therapeutic developmental framework/);
   assert.match(noteHtml, /not intended to replace psychological, psychiatric, medical, or other clinical services/);
   assert.match(noteHtml, /not individualized medical or psychological advice/);
+});
+
+test("Yandex Metrica helpers enforce configuration, consent, and sanitized events", () => {
+  assert.equal(parseMetricaCounterId(undefined), null);
+  assert.equal(parseMetricaCounterId(""), null);
+  assert.equal(parseMetricaCounterId("not-a-counter"), null);
+  assert.equal(parseMetricaCounterId("111942690"), 111942690);
+  assert.equal(parseMetricaConsent(null), "undecided");
+  assert.equal(parseMetricaConsent("unexpected"), "undecided");
+  assert.equal(parseMetricaConsent("granted"), "granted");
+  assert.equal(parseMetricaConsent("denied"), "denied");
+  assert.equal(shouldLoadMetrica(null, "granted"), false);
+  assert.equal(shouldLoadMetrica(111942690, "undecided"), false);
+  assert.equal(shouldLoadMetrica(111942690, "denied"), false);
+  assert.equal(shouldLoadMetrica(111942690, "granted"), true);
+  assert.equal(sanitizedPageUrl("https://selfpatching.com", "/knowledge"), "https://selfpatching.com/knowledge");
+  assert.equal(sanitizedPageUrl("https://selfpatching.com", "https://unsafe.example"), "https://selfpatching.com/");
+  assert.equal(isMetricaGoal("submit_contribution"), true);
+  assert.equal(isMetricaGoal("resource.book.private-title"), false);
+  const unavailableStorage = {
+    getItem() { throw new Error("storage unavailable"); },
+    setItem() { throw new Error("storage unavailable"); },
+  };
+  writeMetricaConsent("granted", unavailableStorage);
+  assert.equal(readMetricaConsent(unavailableStorage), "granted");
+  writeMetricaConsent("denied", unavailableStorage);
+  assert.equal(readMetricaConsent(unavailableStorage), "denied");
+});
+
+test("analytics source gates loading and excludes sensitive input", async () => {
+  const [controller, contribution, browse] = await Promise.all([
+    readFile(new URL("../app/components/YandexMetrica.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/components/ContributionExperience.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/knowledge/browse/BrowseClient.tsx", import.meta.url), "utf8"),
+  ]);
+
+  assert.match(controller, /shouldLoadMetrica\(counterId, consent\)/);
+  assert.match(controller, /consent !== "granted"/);
+  assert.match(controller, /webvisor: true/);
+  assert.match(controller, /clickmap: true/);
+  assert.match(controller, /accurateTrackBounce: true/);
+  assert.match(controller, /trackLinks: true/);
+  assert.match(controller, /sendTitle: false/);
+  assert.match(controller, /sanitizedPageUrl/);
+  assert.match(controller, /clearMetricaClientState/);
+  assert.doesNotMatch(controller, /<noscript|\/watch\/111942690/);
+  assert.match(contribution, /ym-hide-content ym-disable-submit/);
+  assert.ok((contribution.match(/ym-disable-keys/g) ?? []).length >= 7);
+  assert.match(browse, /className="ym-disable-keys" type="search"/);
 });
 
 test("an unknown language filter has a recoverable empty state", async () => {

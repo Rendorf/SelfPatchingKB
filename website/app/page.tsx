@@ -64,20 +64,21 @@ export default function Home() {
           </div>
 
           <div className="hero-actions">
-            <Link className="button button-primary" href="/knowledge">
+            <Link className="button button-primary" href="/knowledge" data-metrica-goal="explore_knowledge">
               Explore Knowledge Base <span aria-hidden="true">→</span>
             </Link>
             <a
               className="button button-secondary"
               href="/downloads/Self_Patching_Approach_v2.docx"
               download
+              data-metrica-goal="download_paper"
             >
               Download Paper <small>.docx</small> <span aria-hidden="true">↓</span>
             </a>
           </div>
           <p className="open-source-note">
             Open source and community driven
-            <a href={GITHUB_URL} target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+            <a href={GITHUB_URL} target="_blank" rel="noreferrer" data-metrica-goal="open_github">View on GitHub <span aria-hidden="true">↗</span></a>
           </p>
         </div>
 
@@ -104,7 +105,7 @@ export default function Home() {
             {previewResource && meaningfulWhyItMatters(previewResource) && (
               <div className="preview-note"><strong>Why it matters</strong><p>{meaningfulWhyItMatters(previewResource)}</p></div>
             )}
-            <Link href="/knowledge">Open discovery <span aria-hidden="true">→</span></Link>
+            <Link href="/knowledge" data-metrica-goal="explore_knowledge">Open discovery <span aria-hidden="true">→</span></Link>
           </div>
         </aside>
       </section>
@@ -143,7 +144,7 @@ export default function Home() {
             Move through one resource at a time, or search the full collection.
             No feeds optimized for attention. No likes, streaks, or popularity counters.
           </p>
-          <Link className="text-link" href="/knowledge">Enter the Knowledge Base <span aria-hidden="true">→</span></Link>
+          <Link className="text-link" href="/knowledge" data-metrica-goal="explore_knowledge">Enter the Knowledge Base <span aria-hidden="true">→</span></Link>
         </div>
       </section>
 
@@ -158,7 +159,7 @@ export default function Home() {
             currently provides the author&apos;s DOCX; a PDF has not yet been published.
           </p>
         </div>
-        <a className="button button-secondary" href="/downloads/Self_Patching_Approach_v2.docx" download>
+        <a className="button button-secondary" href="/downloads/Self_Patching_Approach_v2.docx" download data-metrica-goal="download_paper">
           Download .docx <span aria-hidden="true">↓</span>
         </a>
       </section>

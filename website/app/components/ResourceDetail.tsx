@@ -73,8 +73,8 @@ export function ResourceDetail({ resource, onClose }: { resource: SelfPatchingRe
           )}
           {whyItMatters && <section><h3>Why it matters</h3><p>{whyItMatters}</p></section>}
           <div className="detail-actions">
-            {resource.sourceUrl && <a className="button button-primary" href={resource.sourceUrl} target="_blank" rel="noreferrer">Visit external source ↗</a>}
-            {resource.githubUrl && <a className="button button-secondary" href={resource.githubUrl} target="_blank" rel="noreferrer">View on GitHub ↗</a>}
+            {resource.sourceUrl && <a className="button button-primary" href={resource.sourceUrl} target="_blank" rel="noreferrer" data-metrica-goal="external_source">Visit external source ↗</a>}
+            {resource.githubUrl && <a className="button button-secondary" href={resource.githubUrl} target="_blank" rel="noreferrer" data-metrica-goal="open_github">View on GitHub ↗</a>}
           </div>
           <p className="detail-curation-note">Inclusion means a resource may be useful for exploration; it does not imply agreement with every claim or perspective it contains.</p>
         </div>

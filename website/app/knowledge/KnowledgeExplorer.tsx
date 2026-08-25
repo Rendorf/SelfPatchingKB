@@ -8,6 +8,7 @@ import { FilterSheet } from "@/app/components/FilterSheet";
 import { ResourceDetail } from "@/app/components/ResourceDetail";
 import { ResourceVisual } from "@/app/components/ResourceVisual";
 import { domainLabels, labelTag, meaningfulWhyItMatters, typeLabels, type SelfPatchingResource } from "@/lib/resources";
+import { trackMetricaGoal } from "@/lib/yandex-metrica";
 
 const emptyFilters: FilterState = { domain: "all", language: "all", type: "all", tag: "all" };
 
@@ -139,8 +140,8 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
                   {current.tags.length > 0 && <div className="tag-row">{current.tags.slice(0, 4).map((tag) => <span key={tag}>{labelTag(tag)}</span>)}</div>}
                   {whyItMatters && <div className="card-why"><strong>Why it matters</strong><p>{whyItMatters}</p></div>}
                   <div className="discover-actions">
-                    <button className="button button-discover" type="button" onClick={() => setSelected(current)}>Explore <span aria-hidden="true">→</span></button>
-                    {current.sourceUrl && <a href={current.sourceUrl} target="_blank" rel="noreferrer">Source ↗</a>}
+                    <button className="button button-discover" type="button" onClick={() => { trackMetricaGoal("open_resource"); setSelected(current); }}>Explore <span aria-hidden="true">→</span></button>
+                    {current.sourceUrl && <a href={current.sourceUrl} target="_blank" rel="noreferrer" data-metrica-goal="external_source">Source ↗</a>}
                   </div>
                 </div>
               </div>

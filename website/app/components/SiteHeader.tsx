@@ -17,14 +17,15 @@ export function SiteHeader({ inverse = false }: { inverse?: boolean }) {
       <nav className="desktop-nav" aria-label="Main navigation">
         <Link href="/#about">About</Link>
         <Link href="/#paper">Paper</Link>
-        <Link href="/knowledge">Knowledge Base</Link>
+        <Link href="/knowledge" data-metrica-goal="explore_knowledge">Knowledge Base</Link>
         <Link href="/#contribute">Contribute</Link>
-        <a href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a href={GITHUB_URL} target="_blank" rel="noreferrer" data-metrica-goal="open_github">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
       <a
         className={`header-action ${inverse ? "header-action-light" : ""}`}
         href="/downloads/Self_Patching_Approach_v2.docx"
         download
+        data-metrica-goal="download_paper"
       >
         Download paper <span aria-hidden="true">↓</span>
       </a>
@@ -33,9 +34,9 @@ export function SiteHeader({ inverse = false }: { inverse?: boolean }) {
         <nav aria-label="Mobile navigation">
           <Link href="/#about">About</Link>
           <Link href="/#paper">Paper</Link>
-          <Link href="/knowledge">Knowledge Base</Link>
+          <Link href="/knowledge" data-metrica-goal="explore_knowledge">Knowledge Base</Link>
           <Link href="/#contribute">Contribute</Link>
-          <a href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href={GITHUB_URL} target="_blank" rel="noreferrer" data-metrica-goal="open_github">GitHub ↗</a>
         </nav>
       </details>
     </header>

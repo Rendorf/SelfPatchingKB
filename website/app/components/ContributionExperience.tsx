@@ -4,6 +4,7 @@ import Link from "next/link";
 import { FormEvent, useEffect, useRef, useState } from "react";
 import type { ContributionType } from "@/lib/contributions";
 import { GITHUB_URL } from "@/lib/site";
+import { trackMetricaGoal } from "@/lib/yandex-metrica";
 
 const contributionPaths = [
   {
@@ -52,6 +53,7 @@ export function ContributionExperience() {
   }, [focusVersion, formOpen]);
 
   function openForm(nextType: ContributionType) {
+    trackMetricaGoal("start_contribution");
     setType(nextType);
     setStatus("idle");
     setError("");
@@ -80,6 +82,7 @@ export function ContributionExperience() {
       form.reset();
       setType("feedback");
       setStatus("success");
+      trackMetricaGoal("submit_contribution");
     } catch (submissionError) {
       setError(submissionError instanceof Error ? submissionError.message : "Your contribution could not be sent.");
       setStatus("error");
@@ -120,7 +123,7 @@ export function ContributionExperience() {
               <span className="contribution-action">{path.action}</span>
             </button>
           ))}
-          <a className="contribution-card" href={GITHUB_URL} target="_blank" rel="noreferrer">
+          <a className="contribution-card" href={GITHUB_URL} target="_blank" rel="noreferrer" data-metrica-goal="open_github">
             <span className="contribution-index">04</span>
             <span className="contribution-card-copy">
               <strong>Contribute on GitHub</strong>
@@ -150,10 +153,10 @@ export function ContributionExperience() {
                 </div>
               </div>
             ) : (
-              <form onSubmit={submitContribution}>
+              <form className="ym-hide-content ym-disable-submit" onSubmit={submitContribution}>
                 <div className="form-field form-field-wide">
                   <label htmlFor="contribution-type">What would you like to share?</label>
-                  <select id="contribution-type" name="type" value={type} onChange={(event) => setType(event.target.value as ContributionType)}>
+                  <select className="ym-disable-keys" id="contribution-type" name="type" value={type} onChange={(event) => setType(event.target.value as ContributionType)}>
                     {Object.entries(typeLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
                   </select>
                 </div>
@@ -162,32 +165,32 @@ export function ContributionExperience() {
                   <>
                     <div className="form-field">
                       <label htmlFor="resource-title">Resource title <span>Optional</span></label>
-                      <input id="resource-title" name="resourceTitle" maxLength={240} autoComplete="off" />
+                      <input className="ym-disable-keys" id="resource-title" name="resourceTitle" maxLength={240} autoComplete="off" />
                     </div>
                     <div className="form-field">
                       <label htmlFor="resource-link">Link <span>Optional</span></label>
-                      <input id="resource-link" name="resourceLink" type="url" maxLength={1000} inputMode="url" placeholder="https://" />
+                      <input className="ym-disable-keys" id="resource-link" name="resourceLink" type="url" maxLength={1000} inputMode="url" placeholder="https://" />
                     </div>
                   </>
                 )}
 
                 <div className="form-field form-field-wide">
                   <label htmlFor="contribution-message">Your message</label>
-                  <textarea id="contribution-message" name="message" rows={6} minLength={3} maxLength={5000} required aria-describedby="message-requirement" />
+                  <textarea className="ym-disable-keys" id="contribution-message" name="message" rows={6} minLength={3} maxLength={5000} required aria-describedby="message-requirement" />
                   <span className="field-note" id="message-requirement">Required</span>
                 </div>
                 <div className="form-field">
                   <label htmlFor="contributor-name">Name <span>Optional</span></label>
-                  <input id="contributor-name" name="name" maxLength={120} autoComplete="name" />
+                  <input className="ym-disable-keys" id="contributor-name" name="name" maxLength={120} autoComplete="name" />
                 </div>
                 <div className="form-field">
                   <label htmlFor="contributor-email">Email <span>Optional</span></label>
-                  <input id="contributor-email" name="email" type="email" maxLength={254} autoComplete="email" aria-describedby="email-note" />
+                  <input className="ym-disable-keys" id="contributor-email" name="email" type="email" maxLength={254} autoComplete="email" aria-describedby="email-note" />
                   <span className="field-note" id="email-note">Useful if you would like a response.</span>
                 </div>
                 <div className="honeypot" aria-hidden="true">
                   <label htmlFor="contribution-website">Website</label>
-                  <input id="contribution-website" name="website" tabIndex={-1} autoComplete="off" />
+                  <input className="ym-disable-keys" id="contribution-website" name="website" tabIndex={-1} autoComplete="off" />
                 </div>
                 <div className="form-submit-row form-field-wide">
                   <button className="button button-primary" type="submit" disabled={status === "submitting"}>

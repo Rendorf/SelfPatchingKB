@@ -183,6 +183,19 @@ img { max-width: 100%; }
 .footer-principles span + span { padding-left: 25px; border-left: 1px solid #34404a; }
 .footer-links { display: flex; align-items: center; justify-content: flex-end; gap: 18px; }
 .footer-links a { color: #fff; }
+.footer-preferences { padding: 0; color: #fff; background: transparent; border: 0; font: inherit; cursor: pointer; }
+.footer-links a:hover, .footer-preferences:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Consent-gated analytics */
+.analytics-consent { position: fixed; z-index: 100; right: 24px; bottom: 24px; width: min(620px, calc(100% - 48px)); padding: 22px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: center; color: #e8efeb; background: rgba(4,10,15,.97); border: 1px solid rgba(255,255,255,.18); border-radius: 8px; box-shadow: 0 18px 55px rgba(0,0,0,.34); }
+.analytics-consent strong { color: #fff; font: 600 1.12rem var(--serif); }
+.analytics-consent p { margin: 7px 0 0; color: #bdc7cc; font-size: .76rem; line-height: 1.55; }
+.analytics-consent a { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.analytics-consent .analytics-current { color: #e0e7e3; }
+.analytics-actions { min-width: 165px; display: grid; gap: 8px; }
+.analytics-actions .button { min-height: 42px; padding: 10px 15px; font-size: .7rem; }
+.analytics-actions .button-secondary { color: #fff; border-color: rgba(255,255,255,.44); }
+.analytics-close { padding: 5px; color: #c7d0d4; background: transparent; border: 0; font-size: .67rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 
 /* Policy pages */
 .policy-shell { min-height: 100vh; background: var(--paper-light); }
@@ -388,6 +401,9 @@ img { max-width: 100%; }
   .footer-principles { flex-direction: column; gap: 12px; }
   .footer-principles span + span { padding-left: 0; border-left: 0; }
   .footer-links { justify-content: flex-start; flex-wrap: wrap; }
+  .analytics-consent { right: 18px; bottom: 18px; width: calc(100% - 36px); grid-template-columns: 1fr; gap: 16px; }
+  .analytics-actions { grid-template-columns: 1fr 1fr; }
+  .analytics-close { grid-column: 1 / -1; }
   .policy-page { width: calc(100% - 36px); padding: 72px 0 90px; }
   .policy-page-short { min-height: 0; }
 

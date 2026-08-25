@@ -2,6 +2,7 @@
 
 import { labelLanguage, labelTag, typeLabels, type SelfPatchingResource } from "@/lib/resources";
 import { filterResources, type ResourceFilters } from "@/lib/resource-filters";
+import { trackMetricaGoal } from "@/lib/yandex-metrica";
 
 export { filterResources };
 export type FilterState = ResourceFilters;
@@ -18,7 +19,10 @@ export function FilterControls({ resources, value, onChange, variant = "bar" }: 
     .sort((a, b) => labelLanguage(a).localeCompare(labelLanguage(b), "en"));
   const types = [...new Set(resources.map((resource) => resource.type))].sort();
   const tags = [...new Set(resources.flatMap((resource) => resource.tags))].sort();
-  const update = (key: keyof FilterState, nextValue: string) => onChange({ ...value, [key]: nextValue });
+  const update = (key: keyof FilterState, nextValue: string) => {
+    if (value[key] !== nextValue) trackMetricaGoal(key === "language" ? "change_language" : "change_filter");
+    onChange({ ...value, [key]: nextValue });
+  };
 
   if (variant === "sheet") {
     return (
