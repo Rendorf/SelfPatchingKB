@@ -11,12 +11,16 @@ Resources available in or assigned to `ru`.
 - [Lingualeo](../../artifacts/apps/lingualeo.md) — `app`; `mul`; `seed`
 - [SportWiki](../../artifacts/websites/sportwiki.md) — `website`; `ru`; `seed`
 - [TickTick](../../artifacts/apps/ticktick.md) — `app`; `mul`; `seed`
+- [Атомные привычки](../../artifacts/books/atomic-habits-ru.md) — `book`; `ru`; `curated`
 - [Введение в психоанализ](../../artifacts/books/introduction-to-psychoanalysis-ru.md) — `book`; `ru`; `seed`
 - [Внутренняя инженерия](../../artifacts/books/inner-engineering-ru.md) — `book`; `ru`; `seed`
+- [Ген юности. Заметно моложе уже через 3 месяца](../../artifacts/books/younger-you-ru.md) — `book`; `ru`; `curated`
 - [Гроф: Путешествие в поисках себя](../../artifacts/books/journey-in-search-of-self-ru.md) — `book`; `ru`; `seed`
+- [Жизненный план, или Революционная теория о том, почему мы стареем](../../artifacts/books/lifespan-ru.md) — `book`; `ru`; `curated`
 - [И в середине тебе станет легко](../../artifacts/books/and-in-the-middle-it-will-become-easy-ru.md) — `book`; `ru`; `seed`
 - [Иди до конца](../../artifacts/music/go-to-the-end.md) — `music`; `ru`; `seed`
 - [Как быть стоиком](../../artifacts/books/how-to-be-a-stoic-ru.md) — `book`; `ru`; `seed`
+- [Как привести дела в порядок](../../artifacts/books/getting-things-done-ru.md) — `book`; `ru`; `curated`
 - [Куда бы ты не шел ты уже там](../../artifacts/books/wherever-you-go-there-you-are-ru.md) — `book`; `ru`; `seed`
 - [Лекции Станислава Грофа в Москве](../../artifacts/videos/stanislav-grof-moscow-lectures.md) — `video`; `ru`; `seed`
 - [Лови Момент](../../artifacts/music/catch-the-moment.md) — `music`; `ru`; `seed`
@@ -24,9 +28,12 @@ Resources available in or assigned to `ru`.
 - [Медитация с изюмом](../../artifacts/videos/raisin-meditation.md) — `video`; `ru`; `seed`
 - [Непокоренный (Invictus)](../../artifacts/poetry/invictus.md) — `poetry`; `ru`; `seed`
 - [Непокоренный Дух](../../artifacts/music/unbroken-spirit.md) — `music`; `ru`; `seed`
+- [Парадокс Шимпанзе. Менеджмент мозга](../../artifacts/books/chimp-paradox-ru.md) — `book`; `ru`; `curated`
+- [Пять пороков команды. Притчи о лидерстве](../../artifacts/books/five-dysfunctions-of-a-team-ru.md) — `book`; `ru`; `curated`
 - [Размышления](../../artifacts/books/meditations-ru.md) — `book`; `ru`; `seed`
 - [Сапиенс](../../artifacts/books/sapiens-ru.md) — `book`; `ru`; `seed`
 - [Сверхъестественный Разум](../../artifacts/books/supernatural-mind-ru.md) — `book`; `ru`; `seed`
+- [Стоицизм на каждый день](../../artifacts/books/the-daily-stoic-ru.md) — `book`; `ru`; `curated`
 - [Стоицизм: история философии](../../artifacts/videos/stoicism-history-of-philosophy.md) — `video`; `ru`; `seed`
 - [Стоицизм: история человека](../../artifacts/videos/stoicism-history-of-a-person.md) — `video`; `ru`; `seed`
 - [Тавистокские лекции](../../artifacts/books/tavistock-lectures-ru.md) — `book`; `ru`; `seed`

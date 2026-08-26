@@ -5,5 +5,7 @@
 Resources tagged `behavior-change`.
 
 - [21 Day Mental Diet](../../artifacts/videos/twenty-one-day-mental-diet.md) — `video`; `en`; `seed`
+- [Atom odatlar](../../artifacts/books/atomic-habits-uz.md) — `book`; `uz`; `curated`
 - [Atomic Habits](../../artifacts/books/atomic-habits-en.md) — `book`; `en`; `seed`
+- [Атомные привычки](../../artifacts/books/atomic-habits-ru.md) — `book`; `ru`; `curated`
 - [Кайзен](../../artifacts/topics/kaizen.md) — `topic`; `zxx`; `seed`

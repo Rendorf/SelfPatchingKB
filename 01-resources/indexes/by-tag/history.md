@@ -6,4 +6,5 @@ Resources tagged `history`.
 
 - [Hayvanlardan Tanrılara: Sapiens](../../artifacts/books/sapiens-tr.md) — `book`; `tr`; `seed`
 - [Sapiens: A Brief History of Humankind](../../artifacts/books/sapiens-en.md) — `book`; `en`; `seed`
+- [Sapiens: Адамзаттың қысқаша тарихы](../../artifacts/books/sapiens-kk.md) — `book`; `kk`; `curated`
 - [Сапиенс](../../artifacts/books/sapiens-ru.md) — `book`; `ru`; `seed`

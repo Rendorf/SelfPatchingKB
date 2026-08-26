@@ -10,6 +10,8 @@ languages:
   - ru
   - az
   - tr
+  - uz
+  - kk
   - mul
   - und
   - zxx
@@ -69,7 +71,7 @@ Tags are intentionally narrower than domains and broad enough to connect several
 
 ## Languages
 
-- `en`, `ru`, `az`, `tr` — supported edition or content languages.
+- `en`, `ru`, `az`, `tr`, `uz`, `kk` — supported edition or content languages (English, Russian, Azerbaijani, Turkish, Uzbek, and Kazakh).
 - `mul` — one artifact natively supports several languages; list them in `available_languages`.
 - `und` — the language could not be verified.
 - `zxx` — the artifact or topic has no linguistic content.

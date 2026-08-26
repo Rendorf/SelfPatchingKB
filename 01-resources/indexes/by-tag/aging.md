@@ -6,3 +6,5 @@ Resources tagged `aging`.
 
 - [Lifespan](../../artifacts/books/lifespan-en.md) — `book`; `en`; `seed`
 - [Younger You](../../artifacts/books/younger-you-en.md) — `book`; `en`; `needs-review`
+- [Ген юности. Заметно моложе уже через 3 месяца](../../artifacts/books/younger-you-ru.md) — `book`; `ru`; `curated`
+- [Жизненный план, или Революционная теория о том, почему мы стареем](../../artifacts/books/lifespan-ru.md) — `book`; `ru`; `curated`

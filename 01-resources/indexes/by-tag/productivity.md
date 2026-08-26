@@ -7,6 +7,9 @@ Resources tagged `productivity`.
 - [7 навыков высокоэффективных людей](../../artifacts/books/seven-habits-of-highly-effective-people-ru.md) — `book`; `ru`; `seed`
 - [Focus ToDo (Pomodoro)](../../artifacts/apps/focus-todo.md) — `app`; `mul`; `seed`
 - [Getting Things Done](../../artifacts/books/getting-things-done-en.md) — `book`; `en`; `seed`
+- [Muvaffaqiyatli insonlarning 7 ko'nikmasi](../../artifacts/books/seven-habits-of-highly-effective-people-uz.md) — `book`; `uz`; `curated`
 - [The 7 Habits of Highly Effective People](../../artifacts/books/seven-habits-of-highly-effective-people-en.md) — `book`; `en`; `seed`
 - [The For](../../artifacts/apps/the-for.md) — `app`; `en`; `seed`
 - [TickTick](../../artifacts/apps/ticktick.md) — `app`; `mul`; `seed`
+- [Жасампаз жандардың 7 дағдысы](../../artifacts/books/seven-habits-of-highly-effective-people-kk.md) — `book`; `kk`; `curated`
+- [Как привести дела в порядок](../../artifacts/books/getting-things-done-ru.md) — `book`; `ru`; `curated`

@@ -5,3 +5,4 @@
 Resources tagged `teamwork`.
 
 - [The Five Dysfunctions of a Team](../../artifacts/books/five-dysfunctions-of-a-team-en.md) — `book`; `en`; `seed`
+- [Пять пороков команды. Притчи о лидерстве](../../artifacts/books/five-dysfunctions-of-a-team-ru.md) — `book`; `ru`; `curated`

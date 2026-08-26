@@ -7,12 +7,14 @@ import { FilterControls, filterResources, type FilterState } from "@/app/compone
 import { FilterSheet } from "@/app/components/FilterSheet";
 import { ResourceDetail } from "@/app/components/ResourceDetail";
 import { ResourceVisual } from "@/app/components/ResourceVisual";
-import { domainLabels, labelTag, meaningfulWhyItMatters, typeLabels, type SelfPatchingResource } from "@/lib/resources";
+import { meaningfulWhyItMatters, type SelfPatchingResource } from "@/lib/resources";
 import { trackMetricaGoal } from "@/lib/yandex-metrica";
+import { LocaleSelector, useI18n } from "@/lib/i18n";
 
 const emptyFilters: FilterState = { domain: "all", language: "all", type: "all", tag: "all" };
 
 export function KnowledgeExplorer({ resources, initialFilters }: { resources: SelfPatchingResource[]; initialFilters: FilterState }) {
+  const { t, labelDomain, labelTag, labelType } = useI18n();
   const [filters, setFilters] = useState(initialFilters);
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<SelfPatchingResource | null>(null);
@@ -96,31 +98,33 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
   };
 
   const domainText = current?.crossDomain
-    ? "Cross-domain"
-    : current?.domains.map((domain) => domainLabels[domain]).join(" · ");
+    ? t("domain.cross")
+    : current?.domains.map(labelDomain).join(" · ");
   const whyItMatters = current ? meaningfulWhyItMatters(current) : undefined;
 
   return (
     <main className="knowledge-shell" onWheel={onWheel} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
       <header className="knowledge-mobile-header">
         <Brand inverse />
-        <button ref={filterTriggerRef} type="button" onClick={() => setFiltersOpen(true)} aria-label="Open filters">Filters</button>
+        <LocaleSelector inverse compact />
+        <button ref={filterTriggerRef} type="button" onClick={() => setFiltersOpen(true)} aria-label={t("kb.openFilters")}>{t("kb.filters")}</button>
       </header>
 
       <aside className="knowledge-rail">
         <Brand inverse />
-        <nav aria-label="Knowledge Base navigation">
-          <Link className="active" href="/knowledge"><span aria-hidden="true">◉</span>Discover</Link>
-          <Link href="/knowledge/browse"><span aria-hidden="true">▦</span>Browse</Link>
-          <Link href="/"><span aria-hidden="true">ⓘ</span>About</Link>
+        <nav aria-label={t("kb.nav")}>
+          <Link className="active" href="/knowledge"><span aria-hidden="true">◉</span>{t("kb.discover")}</Link>
+          <Link href="/knowledge/browse"><span aria-hidden="true">▦</span>{t("kb.browse")}</Link>
+          <Link href="/"><span aria-hidden="true">ⓘ</span>{t("nav.about")}</Link>
         </nav>
+        <LocaleSelector inverse compact />
         <a className="rail-github" href="https://github.com/Rendorf/SelfPatchingKB" target="_blank" rel="noreferrer">GitHub ↗</a>
       </aside>
 
       <section className="discover-stage">
         <div className="discover-heading">
-          <div><p className="eyebrow">Swipe to discover. Pause to reflect.</p><h1>Knowledge Base</h1></div>
-          <Link href="/knowledge/browse">Browse all <span aria-hidden="true">↗</span></Link>
+          <div><p className="eyebrow">{t("kb.swipe")}</p><h1>{t("nav.knowledge")}</h1></div>
+          <Link href="/knowledge/browse">{t("kb.browseAll")} <span aria-hidden="true">↗</span></Link>
         </div>
         <FilterControls resources={resources} value={filters} onChange={changeFilters} />
 
@@ -130,30 +134,30 @@ export function KnowledgeExplorer({ resources, initialFilters }: { resources: Se
               <ResourceVisual resource={current} priority />
               <div className="discover-card-overlay">
                 <div className="resource-card-topline">
-                  <span>{typeLabels[current.type]}</span>
+                  <span>{labelType(current.type)}</span>
                   <span>{index + 1} / {filtered.length}</span>
                 </div>
                 <div className="discover-card-copy">
-                  <p className="resource-domain">{domainText || "Uncategorized"}</p>
+                  <p className="resource-domain">{domainText || t("domain.uncategorized")}</p>
                   <h2>{current.title}</h2>
                   {current.creators.length > 0 && <p className="resource-creator">{current.creators.join(", ")}</p>}
                   {current.tags.length > 0 && <div className="tag-row">{current.tags.slice(0, 4).map((tag) => <span key={tag}>{labelTag(tag)}</span>)}</div>}
-                  {whyItMatters && <div className="card-why"><strong>Why it matters</strong><p>{whyItMatters}</p></div>}
+                  {whyItMatters && <div className="card-why"><strong>{t("home.why")}</strong><p>{whyItMatters}</p></div>}
                   <div className="discover-actions">
-                    <button className="button button-discover" type="button" onClick={() => { trackMetricaGoal("open_resource"); setSelected(current); }}>Explore <span aria-hidden="true">→</span></button>
-                    {current.sourceUrl && <a href={current.sourceUrl} target="_blank" rel="noreferrer" data-metrica-goal="external_source">Source ↗</a>}
+                    <button className="button button-discover" type="button" onClick={() => { trackMetricaGoal("open_resource"); setSelected(current); }}>{t("kb.explore")} <span aria-hidden="true">→</span></button>
+                    {current.sourceUrl && <a href={current.sourceUrl} target="_blank" rel="noreferrer" data-metrica-goal="external_source">{t("kb.source")}</a>}
                   </div>
                 </div>
               </div>
             </article>
-            <div className="discover-controls" aria-label="Resource navigation">
-              <button type="button" onClick={previous} disabled={index === 0} aria-label="Previous resource">← <span>Previous</span></button>
-              <p><span aria-hidden="true">↑</span> Swipe up or use arrow keys</p>
-              <button type="button" onClick={next} disabled={index === filtered.length - 1} aria-label="Next resource"><span>Next</span> →</button>
+            <div className="discover-controls" aria-label={t("kb.resourceNav")}>
+              <button type="button" onClick={previous} disabled={index === 0} aria-label={t("kb.previous")}>← <span>{t("kb.previous")}</span></button>
+              <p><span aria-hidden="true">↑</span> {t("kb.swipeHint")}</p>
+              <button type="button" onClick={next} disabled={index === filtered.length - 1} aria-label={t("kb.next")}><span>{t("kb.next")}</span> →</button>
             </div>
           </div>
         ) : (
-          <div className="empty-state"><h2>No resources match these filters.</h2><p>Reset the filters to continue exploring.</p><button type="button" onClick={() => changeFilters(emptyFilters)}>Reset filters</button></div>
+          <div className="empty-state"><h2>{t("kb.none")}</h2><p>{t("kb.noneText")}</p><button type="button" onClick={() => changeFilters(emptyFilters)}>{t("kb.resetFilters")}</button></div>
         )}
       </section>
 

@@ -1,8 +1,9 @@
 "use client";
 
-import { labelLanguage, labelTag, typeLabels, type SelfPatchingResource } from "@/lib/resources";
+import { type AwarenessDomain, type SelfPatchingResource } from "@/lib/resources";
 import { filterResources, type ResourceFilters } from "@/lib/resource-filters";
 import { trackMetricaGoal } from "@/lib/yandex-metrica";
+import { useI18n } from "@/lib/i18n";
 
 export { filterResources };
 export type FilterState = ResourceFilters;
@@ -15,6 +16,7 @@ type Props = {
 };
 
 export function FilterControls({ resources, value, onChange, variant = "bar" }: Props) {
+  const { t, labelDomain, labelLanguage, labelTag, labelType } = useI18n();
   const languages = [...new Set(resources.map((resource) => resource.language ?? "unspecified"))]
     .sort((a, b) => labelLanguage(a).localeCompare(labelLanguage(b), "en"));
   const types = [...new Set(resources.map((resource) => resource.type))].sort();
@@ -28,7 +30,7 @@ export function FilterControls({ resources, value, onChange, variant = "bar" }: 
     return (
       <div className="filter-sheet-groups">
         <fieldset>
-          <legend>Domain</legend>
+          <legend>{t("filter.domain")}</legend>
           <div className="filter-choice-row">
             {["all", "physical", "intellectual", "existential", "cross"].map((domain) => (
               <button
@@ -37,15 +39,15 @@ export function FilterControls({ resources, value, onChange, variant = "bar" }: 
                 type="button"
                 onClick={() => update("domain", domain)}
               >
-                {domain === "all" ? "All" : domain === "cross" ? "Cross-domain" : labelTag(domain)}
+                {domain === "all" ? t("filter.all") : domain === "cross" ? t("domain.cross") : labelDomain(domain as AwarenessDomain)}
               </button>
             ))}
           </div>
         </fieldset>
         <fieldset>
-          <legend>Language</legend>
+          <legend>{t("filter.language")}</legend>
           <div className="filter-choice-row">
-            <button className={value.language === "all" ? "active" : ""} type="button" onClick={() => update("language", "all")}>All languages</button>
+            <button className={value.language === "all" ? "active" : ""} type="button" onClick={() => update("language", "all")}>{t("filter.allLanguages")}</button>
             {languages.map((language) => (
               <button className={value.language === language ? "active" : ""} key={language} type="button" onClick={() => update("language", language)}>
                 {labelLanguage(language)}
@@ -54,20 +56,20 @@ export function FilterControls({ resources, value, onChange, variant = "bar" }: 
           </div>
         </fieldset>
         <fieldset>
-          <legend>Type</legend>
+          <legend>{t("filter.type")}</legend>
           <div className="filter-choice-grid">
-            <button className={value.type === "all" ? "active" : ""} type="button" onClick={() => update("type", "all")}>All</button>
+            <button className={value.type === "all" ? "active" : ""} type="button" onClick={() => update("type", "all")}>{t("filter.all")}</button>
             {types.map((type) => (
               <button className={value.type === type ? "active" : ""} key={type} type="button" onClick={() => update("type", type)}>
-                {typeLabels[type]}
+                {labelType(type)}
               </button>
             ))}
           </div>
         </fieldset>
         <fieldset>
-          <legend>Tags</legend>
+          <legend>{t("filter.tags")}</legend>
           <div className="filter-choice-row filter-tags">
-            <button className={value.tag === "all" ? "active" : ""} type="button" onClick={() => update("tag", "all")}>All tags</button>
+            <button className={value.tag === "all" ? "active" : ""} type="button" onClick={() => update("tag", "all")}>{t("filter.allTags")}</button>
             {tags.map((tag) => (
               <button className={value.tag === tag ? "active" : ""} key={tag} type="button" onClick={() => update("tag", tag)}>{labelTag(tag)}</button>
             ))}
@@ -78,39 +80,39 @@ export function FilterControls({ resources, value, onChange, variant = "bar" }: 
   }
 
   return (
-    <div className="filter-bar" aria-label="Knowledge Base filters">
+    <div className="filter-bar" aria-label={t("kb.filters")}>
       <label>
-        <span className="sr-only">Domain</span>
+        <span className="sr-only">{t("filter.domain")}</span>
         <select value={value.domain} onChange={(event) => update("domain", event.target.value)}>
-          <option value="all">All domains</option>
-          <option value="physical">Physical</option>
-          <option value="intellectual">Intellectual</option>
-          <option value="existential">Existential</option>
-          <option value="cross">Cross-domain</option>
+          <option value="all">{t("filter.allDomains")}</option>
+          <option value="physical">{labelDomain("physical")}</option>
+          <option value="intellectual">{labelDomain("intellectual")}</option>
+          <option value="existential">{labelDomain("existential")}</option>
+          <option value="cross">{t("domain.cross")}</option>
         </select>
       </label>
       <label>
-        <span className="sr-only">Language</span>
+        <span className="sr-only">{t("filter.language")}</span>
         <select value={value.language} onChange={(event) => update("language", event.target.value)}>
-          <option value="all">All languages</option>
+          <option value="all">{t("filter.allLanguages")}</option>
           {languages.map((language) => <option value={language} key={language}>{labelLanguage(language)}</option>)}
         </select>
       </label>
       <label>
-        <span className="sr-only">Resource type</span>
+        <span className="sr-only">{t("filter.resourceType")}</span>
         <select value={value.type} onChange={(event) => update("type", event.target.value)}>
-          <option value="all">All types</option>
-          {types.map((type) => <option value={type} key={type}>{typeLabels[type]}</option>)}
+          <option value="all">{t("filter.allTypes")}</option>
+          {types.map((type) => <option value={type} key={type}>{labelType(type)}</option>)}
         </select>
       </label>
       <label>
-        <span className="sr-only">Tag</span>
+        <span className="sr-only">{t("filter.tag")}</span>
         <select value={value.tag} onChange={(event) => update("tag", event.target.value)}>
-          <option value="all">All tags</option>
+          <option value="all">{t("filter.allTags")}</option>
           {tags.map((tag) => <option value={tag} key={tag}>{labelTag(tag)}</option>)}
         </select>
       </label>
-      <button className="filter-reset" type="button" onClick={() => onChange({ domain: "all", language: "all", type: "all", tag: "all" })}>Reset</button>
+      <button className="filter-reset" type="button" onClick={() => onChange({ domain: "all", language: "all", type: "all", tag: "all" })}>{t("filter.reset")}</button>
     </div>
   );
 }

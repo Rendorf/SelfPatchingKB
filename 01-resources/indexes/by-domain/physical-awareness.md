@@ -13,6 +13,8 @@ Resources assigned to `physical-awareness`.
 - [My Name is Human](../../artifacts/music/my-name-is-human.md) — `music`; `en`; `seed`
 - [SportWiki](../../artifacts/websites/sportwiki.md) — `website`; `ru`; `seed`
 - [Younger You](../../artifacts/books/younger-you-en.md) — `book`; `en`; `needs-review`
+- [Ген юности. Заметно моложе уже через 3 месяца](../../artifacts/books/younger-you-ru.md) — `book`; `ru`; `curated`
+- [Жизненный план, или Революционная теория о том, почему мы стареем](../../artifacts/books/lifespan-ru.md) — `book`; `ru`; `curated`
 - [Иди до конца](../../artifacts/music/go-to-the-end.md) — `music`; `ru`; `seed`
 - [Йога для начинающих](../../artifacts/apps/yoga-for-beginners.md) — `app`; `und`; `seed`
 - [Лови Момент](../../artifacts/music/catch-the-moment.md) — `music`; `ru`; `seed`

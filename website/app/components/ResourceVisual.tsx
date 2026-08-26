@@ -2,8 +2,10 @@
 
 import { useState } from "react";
 import type { SelfPatchingResource } from "@/lib/resources";
+import { useI18n } from "@/lib/i18n";
 
 export function ResourceVisual({ resource, priority = false }: { resource: SelfPatchingResource; priority?: boolean }) {
+  const { labelType } = useI18n();
   const [failed, setFailed] = useState(false);
   const useImage = resource.image && resource.image !== "/resource-placeholder.svg" && !failed;
 
@@ -20,7 +22,7 @@ export function ResourceVisual({ resource, priority = false }: { resource: SelfP
         />
       ) : (
         <div className="resource-fallback" aria-hidden="true">
-          <span>{resource.sourceType}</span>
+          <span>{labelType(resource.type)}</span>
           <i /><i /><i />
         </div>
       )}
@@ -28,4 +30,3 @@ export function ResourceVisual({ resource, priority = false }: { resource: SelfP
     </div>
   );
 }
-

@@ -8,6 +8,7 @@ Resources tagged `human-potential`.
 - [Hayvanlardan Tanrılara: Sapiens](../../artifacts/books/sapiens-tr.md) — `book`; `tr`; `seed`
 - [My Name is Human](../../artifacts/music/my-name-is-human.md) — `music`; `en`; `seed`
 - [Sapiens: A Brief History of Humankind](../../artifacts/books/sapiens-en.md) — `book`; `en`; `seed`
+- [Sapiens: Адамзаттың қысқаша тарихы](../../artifacts/books/sapiens-kk.md) — `book`; `kk`; `curated`
 - [The Adventure of Self-Discovery](../../artifacts/books/journey-in-search-of-self-en.md) — `book`; `en`; `seed`
 - [Гроф: Путешествие в поисках себя](../../artifacts/books/journey-in-search-of-self-ru.md) — `book`; `ru`; `seed`
 - [Лекции Станислава Грофа в Москве](../../artifacts/videos/stanislav-grof-moscow-lectures.md) — `video`; `ru`; `seed`

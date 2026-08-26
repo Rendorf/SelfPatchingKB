@@ -37,6 +37,7 @@ Resources assigned to `existential-awareness`.
 - [Размышления](../../artifacts/books/meditations-ru.md) — `book`; `ru`; `seed`
 - [Револьвер](../../artifacts/films/revolver.md) — `film`; `und`; `needs-review`
 - [Сверхъестественный Разум](../../artifacts/books/supernatural-mind-ru.md) — `book`; `ru`; `seed`
+- [Стоицизм на каждый день](../../artifacts/books/the-daily-stoic-ru.md) — `book`; `ru`; `curated`
 - [Стоицизм: история философии](../../artifacts/videos/stoicism-history-of-philosophy.md) — `video`; `ru`; `seed`
 - [Стоицизм: история человека](../../artifacts/videos/stoicism-history-of-a-person.md) — `video`; `ru`; `seed`
 - [Тавистокские лекции](../../artifacts/books/tavistock-lectures-ru.md) — `book`; `ru`; `seed`

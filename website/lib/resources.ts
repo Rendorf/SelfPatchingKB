@@ -110,7 +110,10 @@ export const typeLabels: Record<ResourceType, string> = {
 export const languageLabels: Record<string, string> = {
   en: "English",
   ru: "Russian",
+  az: "Azerbaijani",
   tr: "Turkish",
+  uz: "Uzbek",
+  kk: "Kazakh",
   mul: "Multilingual",
   zxx: "Language-independent",
   und: "Not specified",

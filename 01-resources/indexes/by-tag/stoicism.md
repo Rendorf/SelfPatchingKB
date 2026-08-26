@@ -10,5 +10,6 @@ Resources tagged `stoicism`.
 - [The Daily Stoic](../../artifacts/books/the-daily-stoic-en.md) — `book`; `en`; `seed`
 - [Как быть стоиком](../../artifacts/books/how-to-be-a-stoic-ru.md) — `book`; `ru`; `seed`
 - [Размышления](../../artifacts/books/meditations-ru.md) — `book`; `ru`; `seed`
+- [Стоицизм на каждый день](../../artifacts/books/the-daily-stoic-ru.md) — `book`; `ru`; `curated`
 - [Стоицизм: история философии](../../artifacts/videos/stoicism-history-of-philosophy.md) — `video`; `ru`; `seed`
 - [Стоицизм: история человека](../../artifacts/videos/stoicism-history-of-a-person.md) — `video`; `ru`; `seed`

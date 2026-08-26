@@ -15,7 +15,8 @@ evidence_level: unassessed
 image: "https://covers.openlibrary.org/b/isbn/9781501191978-L.jpg?default=false"
 image_source: open-library-covers
 creators:
-  - "Девид Синклер"
+  - "David A. Sinclair"
+  - "Matthew D. LaPlante"
 isbn: "9781501191978"
 isbn_url: "https://openlibrary.org/isbn/9781501191978"
 amazon_url: "https://www.amazon.com/s?k=9781501191978"

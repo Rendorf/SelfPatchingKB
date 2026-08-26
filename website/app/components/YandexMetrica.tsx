@@ -16,6 +16,7 @@ import {
   trackMetricaGoal,
   writeMetricaConsent,
 } from "@/lib/yandex-metrica";
+import { useI18n } from "@/lib/i18n";
 
 const scriptId = "yandex-metrica-tag";
 
@@ -66,6 +67,7 @@ function initializeMetrica(counterId: number) {
 }
 
 export function AnalyticsPreferencesButton() {
+  const { t } = useI18n();
   if (!getMetricaCounterId()) return null;
   return (
     <button
@@ -73,12 +75,13 @@ export function AnalyticsPreferencesButton() {
       type="button"
       onClick={() => window.dispatchEvent(new Event(METRICA_PREFERENCES_EVENT))}
     >
-      Analytics preferences
+      {t("footer.analytics")}
     </button>
   );
 }
 
 export function YandexMetrica() {
+  const { t } = useI18n();
   const pathname = usePathname();
   const counterId = getMetricaCounterId();
   const consent = useSyncExternalStore(subscribeToConsent, readMetricaConsent, getServerConsent);
@@ -155,18 +158,17 @@ export function YandexMetrica() {
   return (
     <aside className="analytics-consent" role="dialog" aria-modal="false" aria-labelledby="analytics-consent-title">
       <div>
-        <strong id="analytics-consent-title">Optional analytics</strong>
+        <strong id="analytics-consent-title">{t("analytics.title")}</strong>
         <p>
-          Allow Yandex Metrica to measure visits and interactions using browser identifiers, click maps, and Session Replay.
-          Contribution and search text are excluded. <Link href="/privacy">Privacy details</Link>
+          {t("analytics.text")} <Link href="/privacy">{t("analytics.privacy")}</Link>
         </p>
-        {preferencesOpen && consent !== "undecided" && <p className="analytics-current">Current choice: {consent === "granted" ? "accepted" : "rejected"}.</p>}
+        {preferencesOpen && consent !== "undecided" && <p className="analytics-current">{t("analytics.current", { choice: consent === "granted" ? t("analytics.accepted") : t("analytics.rejected") })}</p>}
       </div>
       <div className="analytics-actions">
-        <button className="button button-primary" type="button" onClick={accept}>Accept analytics</button>
-        <button className="button button-secondary" type="button" onClick={reject}>Reject</button>
+        <button className="button button-primary" type="button" onClick={accept}>{t("analytics.accept")}</button>
+        <button className="button button-secondary" type="button" onClick={reject}>{t("analytics.reject")}</button>
         {preferencesOpen && consent !== "undecided" && (
-          <button className="analytics-close" type="button" onClick={() => setPreferencesOpen(false)}>Keep current choice</button>
+          <button className="analytics-close" type="button" onClick={() => setPreferencesOpen(false)}>{t("analytics.keep")}</button>
         )}
       </div>
     </aside>

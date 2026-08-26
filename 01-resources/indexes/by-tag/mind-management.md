@@ -10,3 +10,4 @@ Resources tagged `mind-management`.
 - [Когнитивные искажения](../../artifacts/topics/cognitive-biases.md) — `topic`; `zxx`; `seed`
 - [Области тьмы (Limitless)](../../artifacts/films/limitless.md) — `film`; `en`; `seed`
 - [Остров Проклятых](../../artifacts/films/shutter-island.md) — `film`; `en`; `seed`
+- [Парадокс Шимпанзе. Менеджмент мозга](../../artifacts/books/chimp-paradox-ru.md) — `book`; `ru`; `curated`

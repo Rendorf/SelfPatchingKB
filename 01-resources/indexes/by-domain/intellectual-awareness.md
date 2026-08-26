@@ -6,6 +6,7 @@ Resources assigned to `intellectual-awareness`.
 
 - [21 Day Mental Diet](../../artifacts/videos/twenty-one-day-mental-diet.md) — `video`; `en`; `seed`
 - [7 навыков высокоэффективных людей](../../artifacts/books/seven-habits-of-highly-effective-people-ru.md) — `book`; `ru`; `seed`
+- [Atom odatlar](../../artifacts/books/atomic-habits-uz.md) — `book`; `uz`; `curated`
 - [Atomic Habits](../../artifacts/books/atomic-habits-en.md) — `book`; `en`; `seed`
 - [Emotional Intelligence](../../artifacts/books/emotional-intelligence-en.md) — `book`; `en`; `seed`
 - [Focus ToDo (Pomodoro)](../../artifacts/apps/focus-todo.md) — `app`; `mul`; `seed`
@@ -14,17 +15,24 @@ Resources assigned to `intellectual-awareness`.
 - [Hayvanlardan Tanrılara: Sapiens](../../artifacts/books/sapiens-tr.md) — `book`; `tr`; `seed`
 - [Learning How to Learn](../../artifacts/courses/learning-how-to-learn.md) — `course`; `en`; `seed`
 - [Lingualeo](../../artifacts/apps/lingualeo.md) — `app`; `mul`; `seed`
+- [Muvaffaqiyatli insonlarning 7 ko'nikmasi](../../artifacts/books/seven-habits-of-highly-effective-people-uz.md) — `book`; `uz`; `curated`
 - [Sapiens: A Brief History of Humankind](../../artifacts/books/sapiens-en.md) — `book`; `en`; `seed`
+- [Sapiens: Адамзаттың қысқаша тарихы](../../artifacts/books/sapiens-kk.md) — `book`; `kk`; `curated`
 - [The 7 Habits of Highly Effective People](../../artifacts/books/seven-habits-of-highly-effective-people-en.md) — `book`; `en`; `seed`
 - [The Chimp Paradox](../../artifacts/books/chimp-paradox-en.md) — `book`; `en`; `seed`
 - [The Five Dysfunctions of a Team](../../artifacts/books/five-dysfunctions-of-a-team-en.md) — `book`; `en`; `seed`
 - [The For](../../artifacts/apps/the-for.md) — `app`; `en`; `seed`
 - [TickTick](../../artifacts/apps/ticktick.md) — `app`; `mul`; `seed`
+- [Атомные привычки](../../artifacts/books/atomic-habits-ru.md) — `book`; `ru`; `curated`
+- [Жасампаз жандардың 7 дағдысы](../../artifacts/books/seven-habits-of-highly-effective-people-kk.md) — `book`; `kk`; `curated`
 - [Кайзен](../../artifacts/topics/kaizen.md) — `topic`; `zxx`; `seed`
+- [Как привести дела в порядок](../../artifacts/books/getting-things-done-ru.md) — `book`; `ru`; `curated`
 - [Когнитивные искажения](../../artifacts/topics/cognitive-biases.md) — `topic`; `zxx`; `seed`
 - [Методы решения проблем](../../artifacts/topics/problem-solving-methods.md) — `topic`; `zxx`; `seed`
 - [Области тьмы (Limitless)](../../artifacts/films/limitless.md) — `film`; `en`; `seed`
 - [Остров Проклятых](../../artifacts/films/shutter-island.md) — `film`; `en`; `seed`
+- [Парадокс Шимпанзе. Менеджмент мозга](../../artifacts/books/chimp-paradox-ru.md) — `book`; `ru`; `curated`
+- [Пять пороков команды. Притчи о лидерстве](../../artifacts/books/five-dysfunctions-of-a-team-ru.md) — `book`; `ru`; `curated`
 - [Сапиенс](../../artifacts/books/sapiens-ru.md) — `book`; `ru`; `seed`
 - [Тойота Ката](../../artifacts/topics/toyota-kata.md) — `topic`; `zxx`; `seed`
 - [Эмоциональный интеллект](../../artifacts/books/emotional-intelligence-ru.md) — `book`; `ru`; `seed`

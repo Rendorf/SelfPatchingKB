@@ -5,5 +5,9 @@
 Resources tagged `habits`.
 
 - [7 навыков высокоэффективных людей](../../artifacts/books/seven-habits-of-highly-effective-people-ru.md) — `book`; `ru`; `seed`
+- [Atom odatlar](../../artifacts/books/atomic-habits-uz.md) — `book`; `uz`; `curated`
 - [Atomic Habits](../../artifacts/books/atomic-habits-en.md) — `book`; `en`; `seed`
+- [Muvaffaqiyatli insonlarning 7 ko'nikmasi](../../artifacts/books/seven-habits-of-highly-effective-people-uz.md) — `book`; `uz`; `curated`
 - [The 7 Habits of Highly Effective People](../../artifacts/books/seven-habits-of-highly-effective-people-en.md) — `book`; `en`; `seed`
+- [Атомные привычки](../../artifacts/books/atomic-habits-ru.md) — `book`; `ru`; `curated`
+- [Жасампаз жандардың 7 дағдысы](../../artifacts/books/seven-habits-of-highly-effective-people-kk.md) — `book`; `kk`; `curated`

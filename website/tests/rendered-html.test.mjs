@@ -5,6 +5,7 @@ import { readFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 import test from "node:test";
 import { filterResources } from "../lib/resource-filters.ts";
+import { resolveLocale, supportedLocales } from "../lib/locale.ts";
 import {
   isMetricaGoal,
   parseMetricaConsent,
@@ -68,7 +69,7 @@ test("server-renders the Self-Patching landing page", async () => {
   assert.match(html, /href="\/#contribute"/);
   assert.match(html, /A patch is a small adjustment you test in response to something you have noticed/);
   assert.match(html, /Notice a gap\. Choose a small patch\. Test it in life\. Review what happens\./);
-  assert.match(html, /\/ <!-- -->42/);
+  assert.match(html, /\/ <!-- -->53/);
   assert.match(html, /href="\/privacy"/);
   assert.match(html, /href="\/important-note"/);
   assert.match(html, /Analytics preferences/);
@@ -116,7 +117,7 @@ test("server-renders both Knowledge Base modes", async () => {
   assert.match(discoverHtml, /Swipe up or use arrow keys/);
   assert.match(discoverHtml, /Swipe to discover\. Pause to reflect\./);
   assert.match(browseHtml, /Search titles, creators, or tags/);
-  assert.match(browseHtml, /42<!-- --> <!-- -->resources/);
+  assert.match(browseHtml, /53<!-- --> <!-- -->resources/);
   assert.match(browseHtml, /The Knowledge Base is a curated collection of possible entry points for exploration/);
   assert.match(browseHtml, /Inclusion does not mean that every claim, method, or perspective within a resource is endorsed by Self-Patching/);
   for (const html of [discoverHtml, browseHtml]) {
@@ -125,6 +126,8 @@ test("server-renders both Knowledge Base modes", async () => {
     assert.match(html, /Russian/);
     assert.match(html, /Multilingual/);
     assert.match(html, /Turkish/);
+    assert.match(html, /Uzbek/);
+    assert.match(html, /Kazakh/);
     const visibleMarkup = html.split("</main>", 1)[0];
     assert.doesNotMatch(visibleMarkup, /This record preserves a recommendation for later review/);
   }
@@ -135,11 +138,11 @@ test("Discover initializes and composes language filters from the URL", async ()
   assert.equal(response.status, 200);
   const html = await response.text();
   assert.match(html, /<option value="ru" selected="">Russian<\/option>/);
-  assert.match(html, /<option value="intellectual" selected="">Intellectual<\/option>/);
+  assert.match(html, /<option value="intellectual" selected="">Intellectual Awareness<\/option>/);
   assert.match(html, /<option value="book" selected="">Book<\/option>/);
   assert.match(html, /<option value="productivity" selected="">Productivity<\/option>/);
   assert.match(html, /7 навыков высокоэффективных людей/);
-  assert.match(html, /1<!-- --> \/ <!-- -->1/);
+  assert.match(html, /1<!-- --> \/ <!-- -->2/);
 });
 
 test("renders the privacy and non-therapeutic disclosures", async () => {
@@ -235,10 +238,29 @@ test("language filtering is exact and handles missing metadata", () => {
   assert.deepEqual(filterResources(fixtures, { ...defaults, language: "unknown" }), []);
 });
 
+test("interface locale resolution supports persistence, browser fallback, and safe defaults", () => {
+  assert.deepEqual(supportedLocales, ["en", "ru", "uz", "kk"]);
+  assert.equal(resolveLocale("kk", ["en-US"]), "kk");
+  assert.equal(resolveLocale(null, ["uz-UZ", "en-US"]), "uz");
+  assert.equal(resolveLocale("stale", ["ru-RU"]), "ru");
+  assert.equal(resolveLocale("unknown", ["fr-FR"]), "en");
+});
+
+test("localized interface source covers every selectable language and persists the choice", async () => {
+  const source = await readFile(new URL("../lib/i18n.tsx", import.meta.url), "utf8");
+  for (const locale of ["en", "ru", "uz", "kk"]) {
+    assert.match(source, new RegExp(`const ${locale}(?:: Dictionary)? = \\{`));
+  }
+  assert.match(source, /selfpatching_ui_locale_v1/);
+  assert.match(source, /localStorage\.setItem/);
+  assert.match(source, /document\.documentElement\.lang = next/);
+  assert.match(source, /window\.dispatchEvent\(new Event\(CHANGE_EVENT\)\)/);
+});
+
 test("generated data reflects the canonical repository", async () => {
   const raw = await readFile(new URL("../app/data/resources.generated.json", import.meta.url), "utf8");
   const resources = JSON.parse(raw);
-  assert.equal(resources.length, 79);
+  assert.equal(resources.length, 90);
   assert.ok(resources.every((resource) => resource.id && resource.title && resource.type));
   assert.ok(resources.every((resource) => resource.githubUrl.includes("Rendorf/SelfPatchingKB")));
   assert.ok(resources.some((resource) => resource.tags.includes("meaning")));
@@ -246,6 +268,13 @@ test("generated data reflects the canonical repository", async () => {
     resources.find((resource) => resource.id === "resource.book.mans-search-for-meaning-en")?.creators,
     ["Viktor E. Frankl"],
   );
+  assert.deepEqual(
+    resources.find((resource) => resource.id === "resource.book.lifespan-en")?.creators,
+    ["David A. Sinclair", "Matthew D. LaPlante"],
+  );
+  assert.equal(resources.find((resource) => resource.id === "resource.book.atomic-habits-uz")?.language, "uz");
+  assert.equal(resources.find((resource) => resource.id === "resource.book.sapiens-kk")?.language, "kk");
+  assert.equal(resources.find((resource) => resource.id === "resource.book.atomic-habits-uz")?.sourceUrl, "https://asaxiy.uz/product/zheims-klir-atom-odatlar");
   assert.deepEqual(
     resources.find((resource) => resource.id === "resource.book.mans-search-for-meaning-ru")?.creators,
     ["Виктор Франкл"],
@@ -267,7 +296,7 @@ test("modal and gesture source keeps overlays isolated and keyboard-accessible",
   ]);
 
   assert.match(discoverSource, /selected \|\| filtersOpen/);
-  assert.match(discoverSource, /Swipe to discover\. Pause to reflect\./);
+  assert.match(discoverSource, /t\("kb\.swipe"\)/);
   assert.doesNotMatch(discoverSource, /Reels mechanics/);
   for (const source of [detailSource, filterSource]) {
     assert.match(source, /event\.key === "Escape"/);
@@ -279,5 +308,5 @@ test("modal and gesture source keeps overlays isolated and keyboard-accessible",
   for (const label of ["Repository type", "Evidence", "Source note", "Why it is here"]) {
     assert.doesNotMatch(detailSource, new RegExp(label));
   }
-  assert.match(detailSource, /Inclusion means a resource may be useful for exploration/);
+  assert.match(detailSource, /t\("detail\.note"\)/);
 });

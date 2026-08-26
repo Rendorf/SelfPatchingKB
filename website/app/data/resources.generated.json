@@ -411,9 +411,10 @@
     "id": "resource.book.lifespan-en",
     "slug": "book-lifespan-en",
     "title": "Lifespan",
-    "creator": "David Sinclair",
+    "creator": "David A. Sinclair",
     "creators": [
-      "David Sinclair"
+      "David A. Sinclair",
+      "Matthew D. LaPlante"
     ],
     "type": "book",
     "sourceType": "book",
@@ -652,9 +653,9 @@
     "id": "resource.book.seven-habits-of-highly-effective-people-en",
     "slug": "book-seven-habits-of-highly-effective-people-en",
     "title": "The 7 Habits of Highly Effective People",
-    "creator": "Steven Covey",
+    "creator": "Stephen R. Covey",
     "creators": [
-      "Steven Covey"
+      "Stephen R. Covey"
     ],
     "type": "book",
     "sourceType": "book",
@@ -1036,6 +1037,34 @@
     "source": "legacy-resource-catalog"
   },
   {
+    "id": "resource.book.atomic-habits-uz",
+    "slug": "book-atomic-habits-uz",
+    "title": "Atom odatlar",
+    "creator": "Jeyms Klir",
+    "creators": [
+      "Jeyms Klir"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "habits",
+      "behavior-change"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9789943231948-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified U",
+    "sourceUrl": "https://asaxiy.uz/product/zheims-klir-atom-odatlar",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/atomic-habits-uz.md",
+    "language": "uz",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
+  },
+  {
     "id": "resource.app.calisthenics-app",
     "slug": "app-calisthenics-app",
     "title": "Calisthenics app",
@@ -1189,6 +1218,62 @@
     "source": "legacy-resource-catalog"
   },
   {
+    "id": "resource.book.seven-habits-of-highly-effective-people-uz",
+    "slug": "book-seven-habits-of-highly-effective-people-uz",
+    "title": "Muvaffaqiyatli insonlarning 7 ko'nikmasi",
+    "creator": "Stiven R. Kovi",
+    "creators": [
+      "Stiven R. Kovi"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "habits",
+      "productivity"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9789943231757-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified U",
+    "sourceUrl": "https://akbt.tkti.uz/uz/books/17693",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/seven-habits-of-highly-effective-people-uz.md",
+    "language": "uz",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
+  },
+  {
+    "id": "resource.book.sapiens-kk",
+    "slug": "book-sapiens-kk",
+    "title": "Sapiens: Адамзаттың қысқаша тарихы",
+    "creator": "Юваль Ной Харари",
+    "creators": [
+      "Юваль Ной Харари"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "history",
+      "human-potential"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9786017943264-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified Ka",
+    "sourceUrl": "https://atyrau-edu.kz/fund/show/7b3c73f0-d3e4-46b0-864a-57b1dd53e5e2",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/sapiens-kk.md",
+    "language": "kk",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
+  },
+  {
     "id": "resource.website.sportwiki",
     "slug": "website-sportwiki",
     "title": "SportWiki",
@@ -1263,6 +1348,34 @@
     "source": "legacy-resource-catalog"
   },
   {
+    "id": "resource.book.atomic-habits-ru",
+    "slug": "book-atomic-habits-ru",
+    "title": "Атомные привычки",
+    "creator": "Джеймс Клир",
+    "creators": [
+      "Джеймс Клир"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "habits",
+      "behavior-change"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9785446112166-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified Russian edition of James Clear's Atomic Habits; ISBN and translation metadata are recorded by the National Electronic Library of Russia.",
+    "sourceUrl": "https://rusneb.ru/catalog/000199_000009_012226682/",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/atomic-habits-ru.md",
+    "language": "ru",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
+  },
+  {
     "id": "resource.book.introduction-to-psychoanalysis-ru",
     "slug": "book-introduction-to-psychoanalysis-ru",
     "title": "Введение в психоанализ",
@@ -1317,6 +1430,34 @@
     "source": "legacy-resource-catalog"
   },
   {
+    "id": "resource.book.younger-you-ru",
+    "slug": "book-younger-you-ru",
+    "title": "Ген юности. Заметно моложе уже через 3 месяца",
+    "creator": "Кара Фицджеральд",
+    "creators": [
+      "Кара Фицджеральд"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "aging",
+      "health"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9785041203122-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified Russian edition of Kara N. Fit",
+    "sourceUrl": "https://ndc.book24.ru/pim/products/images/a8/96/018f5f0c-d3b4-7b3b-89d9-fbcd9a27a896.pdf",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/younger-you-ru.md",
+    "language": "ru",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
+  },
+  {
     "id": "resource.book.journey-in-search-of-self-ru",
     "slug": "book-journey-in-search-of-self-ru",
     "title": "Гроф: Путешествие в поисках себя",
@@ -1340,6 +1481,63 @@
     "status": "seed",
     "evidenceLevel": "unassessed",
     "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.seven-habits-of-highly-effective-people-kk",
+    "slug": "book-seven-habits-of-highly-effective-people-kk",
+    "title": "Жасампаз жандардың 7 дағдысы",
+    "creator": "Стивен Р. Кови",
+    "creators": [
+      "Стивен Р. Кови"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "habits",
+      "productivity"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9786017943271-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified Ka",
+    "sourceUrl": "https://openu.kz/kz/book/zhasampaz-zhandardyng-7-dagdysy",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/seven-habits-of-highly-effective-people-kk.md",
+    "language": "kk",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
+  },
+  {
+    "id": "resource.book.lifespan-ru",
+    "slug": "book-lifespan-ru",
+    "title": "Жизненный план, или Революционная теория о том, почему мы стареем",
+    "creator": "Дэвид Синклер",
+    "creators": [
+      "Дэвид Синклер",
+      "Мэттью Лаплант"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "physical"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "aging",
+      "health"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9785907241183-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified Russian translation of Lifespan by David A. Sinclair and Matthew D. LaPlante in the St. Petersburg public library catalog.",
+    "sourceUrl": "https://www.gbs.spb.ru/ru/search/detail/?id=4530a75f064f459d54a5d1e6b90b875b",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/lifespan-ru.md",
+    "language": "ru",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
   },
   {
     "id": "resource.book.and-in-the-middle-it-will-become-easy-ru",
@@ -1495,6 +1693,33 @@
     "status": "seed",
     "evidenceLevel": "unassessed",
     "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.getting-things-done-ru",
+    "slug": "book-getting-things-done-ru",
+    "title": "Как привести дела в порядок",
+    "creator": "Дэвид Аллен",
+    "creators": [
+      "Дэвид Аллен"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "productivity"
+    ],
+    "image": "https://www.mann-ivanov-ferber.ru/assets/images/covers/97/16097/1.50x-thumb.png",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified revised Russian edition of David Allen's Getting Things Done in the official publisher catalog.",
+    "sourceUrl": "https://www.mann-ivanov-ferber.ru/catalog/product/gettingthingsdone/",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/getting-things-done-ru.md",
+    "language": "ru",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
   },
   {
     "id": "resource.topic.cognitive-biases",
@@ -1732,6 +1957,61 @@
     "source": "legacy-resource-catalog"
   },
   {
+    "id": "resource.book.chimp-paradox-ru",
+    "slug": "book-chimp-paradox-ru",
+    "title": "Парадокс Шимпанзе. Менеджмент мозга",
+    "creator": "Стив Питерс",
+    "creators": [
+      "Стив Питерс"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "mind-management",
+      "psychology"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9785699686506-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified Russian edition of Steve Peters's The Chimp Paradox in the official Eksmo catalog.",
+    "sourceUrl": "https://eksmo.ru/book/paradoks-shimpanze-menedzhment-mozga-ITD244808/",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/chimp-paradox-ru.md",
+    "language": "ru",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
+  },
+  {
+    "id": "resource.book.five-dysfunctions-of-a-team-ru",
+    "slug": "book-five-dysfunctions-of-a-team-ru",
+    "title": "Пять пороков команды. Притчи о лидерстве",
+    "creator": "Патрик Ленсиони",
+    "creators": [
+      "Патрик Ленсиони"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "intellectual"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "teamwork"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9785916576917-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified Russian edition of Patrick Lencioni's The Five Dysfunctions of a Team from the publisher's edition sample.",
+    "sourceUrl": "https://www.mann-ivanov-ferber.ru/assets/files/bookparts/arshipfable/new_new_new_five_read.pdf",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/five-dysfunctions-of-a-team-ru.md",
+    "language": "ru",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
+  },
+  {
     "id": "resource.book.meditations-ru",
     "slug": "book-meditations-ru",
     "title": "Размышления",
@@ -1836,6 +2116,35 @@
     "status": "seed",
     "evidenceLevel": "unassessed",
     "source": "legacy-resource-catalog"
+  },
+  {
+    "id": "resource.book.the-daily-stoic-ru",
+    "slug": "book-the-daily-stoic-ru",
+    "title": "Стоицизм на каждый день",
+    "creator": "Райан Холидей",
+    "creators": [
+      "Райан Холидей",
+      "Стивен Хансельман"
+    ],
+    "type": "book",
+    "sourceType": "book",
+    "domains": [
+      "existential"
+    ],
+    "crossDomain": false,
+    "tags": [
+      "stoicism",
+      "philosophy"
+    ],
+    "image": "https://covers.openlibrary.org/b/isbn/9785001693420-L.jpg?default=false",
+    "whyItMatters": "This record preserves a recommendation for later review; inclusion is not endorsement.",
+    "sourceNote": "Verified Russian translation of The Daily Stoic in the National Electronic Library of Russia.",
+    "sourceUrl": "https://rusneb.ru/catalog/000199_000009_010731733/",
+    "githubUrl": "https://github.com/Rendorf/SelfPatchingKB/blob/main/01-resources/artifacts/books/the-daily-stoic-ru.md",
+    "language": "ru",
+    "status": "curated",
+    "evidenceLevel": "unassessed",
+    "source": "language-edition-audit-2026-08-26"
   },
   {
     "id": "resource.video.stoicism-history-of-philosophy",

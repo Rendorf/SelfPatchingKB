@@ -15,7 +15,7 @@ evidence_level: unassessed
 image: "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg?default=false"
 image_source: open-library-covers
 creators:
-  - "харари"
+  - "Yuval Noah Harari"
 isbn: "9780062316097"
 isbn_url: "https://openlibrary.org/works/OL17075811W/Sapiens"
 amazon_url: "https://www.amazon.com/s?k=9780062316097"

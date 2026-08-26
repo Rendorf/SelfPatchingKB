@@ -16,6 +16,7 @@ Resources tagged `psychology`.
 - [Лекции Станислава Грофа в Москве](../../artifacts/videos/stanislav-grof-moscow-lectures.md) — `video`; `ru`; `seed`
 - [Логическая Пирамида Роберта Дилтса](../../artifacts/videos/dilts-logical-levels.md) — `video`; `ru`; `seed`
 - [Остров Проклятых](../../artifacts/films/shutter-island.md) — `film`; `en`; `seed`
+- [Парадокс Шимпанзе. Менеджмент мозга](../../artifacts/books/chimp-paradox-ru.md) — `book`; `ru`; `curated`
 - [Револьвер](../../artifacts/films/revolver.md) — `film`; `und`; `needs-review`
 - [Тавистокские лекции](../../artifacts/books/tavistock-lectures-ru.md) — `book`; `ru`; `seed`
 - [Человек и его символы](../../artifacts/books/man-and-his-symbols-ru.md) — `book`; `ru`; `seed`

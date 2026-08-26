@@ -15,7 +15,7 @@ evidence_level: unassessed
 image: "https://covers.openlibrary.org/b/isbn/9781982137274-L.jpg?default=false"
 image_source: open-library-covers
 creators:
-  - "Steven Covey"
+  - "Stephen R. Covey"
 isbn: "9781982137274"
 isbn_url: "https://openlibrary.org/isbn/9781982137274"
 amazon_url: "https://www.amazon.com/s?k=9781982137274"
