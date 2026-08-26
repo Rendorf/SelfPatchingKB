@@ -66,6 +66,12 @@ test("server-renders the Self-Patching landing page", async () => {
   assert.match(html, /Observe/);
   assert.match(html, /Contribute to Self-Patching/);
   assert.match(html, /Vusal Khalilov/);
+  const localeOptionPositions = ["en", "az", "ru", "uz", "kk"].map((locale) =>
+    html.indexOf(`<option value="${locale}"`),
+  );
+  assert.ok(localeOptionPositions.every((position) => position >= 0));
+  assert.deepEqual([...localeOptionPositions].sort((left, right) => left - right), localeOptionPositions);
+  assert.match(html, /Azərbaycanca/);
   assert.match(html, /href="\/#contribute"/);
   assert.match(html, /A patch is a small adjustment you test in response to something you have noticed/);
   assert.match(html, /Notice a gap\. Choose a small patch\. Test it in life\. Review what happens\./);
@@ -239,7 +245,9 @@ test("language filtering is exact and handles missing metadata", () => {
 });
 
 test("interface locale resolution supports persistence, browser fallback, and safe defaults", () => {
-  assert.deepEqual(supportedLocales, ["en", "ru", "uz", "kk"]);
+  assert.deepEqual(supportedLocales, ["en", "az", "ru", "uz", "kk"]);
+  assert.equal(resolveLocale("az", ["ru-RU"]), "az");
+  assert.equal(resolveLocale(null, ["az-Latn-AZ", "en-US"]), "az");
   assert.equal(resolveLocale("kk", ["en-US"]), "kk");
   assert.equal(resolveLocale(null, ["uz-UZ", "en-US"]), "uz");
   assert.equal(resolveLocale("stale", ["ru-RU"]), "ru");
@@ -248,9 +256,10 @@ test("interface locale resolution supports persistence, browser fallback, and sa
 
 test("localized interface source covers every selectable language and persists the choice", async () => {
   const source = await readFile(new URL("../lib/i18n.tsx", import.meta.url), "utf8");
-  for (const locale of ["en", "ru", "uz", "kk"]) {
-    assert.match(source, new RegExp(`const ${locale}(?:: Dictionary)? = \\{`));
+  for (const locale of ["en", "az", "ru", "uz", "kk"]) {
+    assert.match(source, new RegExp(`const ${locale}(?:: (?:Dictionary|Record<MessageKey, string>))? = \\{`));
   }
+  assert.match(source, /const az: Record<MessageKey, string> = \{/);
   assert.match(source, /selfpatching_ui_locale_v1/);
   assert.match(source, /localStorage\.setItem/);
   assert.match(source, /document\.documentElement\.lang = next/);
